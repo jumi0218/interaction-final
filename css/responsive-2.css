@@ -1,0 +1,3580 @@
+/* =====================================
+   RESPONSIVE.CSS
+   PC / Tablet / Mobile
+===================================== */
+
+
+/* =====================================
+   01. STORY 반응형
+===================================== */
+
+@media (max-width: 1200px) {
+
+    .story-heading {
+        gap: 16px;
+        margin-bottom: 60px;
+    }
+
+    .story-title {
+        font-size: 44px;
+    }
+
+    .dot {
+        width: 14px;
+        height: 14px;
+    }
+
+    .story-layout {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .story-side {
+        width: 100%;
+        max-width: 700px;
+        align-items: center;
+    }
+
+    .left-side,
+    .right-side {
+        align-items: center;
+    }
+
+    .story-poster-wrap {
+        width: 320px;
+        height: 470px;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .story-section {
+        padding: 50px 20px 70px;
+    }
+
+    .story-heading {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .story-title {
+        font-size: 34px;
+        text-align: center;
+        white-space: normal;
+    }
+
+    .dot-group {
+        gap: 8px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .dot {
+        width: 12px;
+        height: 12px;
+    }
+
+    .story-layout {
+        padding: 0;
+    }
+
+    .story-card-glass {
+        padding: 22px 24px;
+    }
+
+    .story-card-glass p {
+        font-size: 18px;
+    }
+
+    .story-poster-wrap {
+        width: 280px;
+        height: 410px;
+    }
+
+}
+
+
+/* =====================================
+   02. PC STORY 레이아웃
+===================================== */
+
+@media (min-width: 901px) {
+
+    .story-layout {
+        position: relative;
+        display: block;
+        width: 84%;
+        max-width: none;
+        aspect-ratio: 2.44 / 1;
+        margin: 0 auto;
+        padding: 0;
+    }
+
+    .story-side {
+        display: contents;
+    }
+
+    .story-card {
+        position: absolute;
+        z-index: 1;
+    }
+
+    .card-left.top-card {
+        top: 31%;
+        left: 1.4%;
+        width: 42%;
+        height: 26%;
+    }
+
+    .card-left.bottom-card {
+        top: 62%;
+        left: 4.8%;
+        width: 39%;
+        height: 18%;
+    }
+
+    .card-right.top-card {
+        top: 17%;
+        left: 56%;
+        width: 43%;
+        height: 19%;
+    }
+
+    .card-right.bottom-card {
+        top: 42%;
+        left: 56%;
+        width: 41%;
+        height: 27%;
+    }
+
+    .story-card::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-color: rgba(223, 255, 0, 0.72);
+        border-radius: 24px;
+        z-index: 0;
+    }
+
+    .card-left.top-card::before {
+        transform: translate(-12px, -8px) rotate(8deg);
+    }
+
+    .card-left.bottom-card::before {
+        transform: translate(-18px, 24px) rotate(-5deg);
+    }
+
+    .card-right.top-card::before {
+        transform: translate(12px, 0px) rotate(-5deg);
+    }
+
+    .card-right.bottom-card::before {
+        transform: translate(12px, 24px) rotate(5deg);
+    }
+
+    .story-card-glass {
+        position: relative;
+        z-index: 1;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(44, 44, 44, 0.71);
+        backdrop-filter: blur(3px);
+        -webkit-backdrop-filter: blur(3px);
+        border-radius: 24px;
+        border: 1px solid rgba(255, 255, 255, 0.06);
+        box-shadow: none;
+        display: flex;
+        align-items: center;
+        padding: 0 2.3vw;
+    }
+
+    .card-left .story-card-glass {
+        padding-right: 7vw;
+    }
+
+    .card-right .story-card-glass {
+        padding-left: 8.7vw;
+    }
+
+    .story-card-glass p {
+        font-family: var(--font-main);
+        font-weight: var(--font-book);
+        font-size: 1.23vw;
+        line-height: 1.55;
+        letter-spacing: -0.01em;
+    }
+
+    .story-poster-wrap {
+        position: absolute;
+        top: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 28%;
+        height: 100%;
+        z-index: 5;
+    }
+
+    .poster-yellow-bg {
+        background-color: transparent;
+        border-radius: 14px;
+    }
+
+    .poster-glass-frame {
+        width: 100%;
+        height: 100%;
+        padding: 0.6vw;
+        background-color: rgba(223, 255, 0, 0.20);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        border: 1px solid rgba(223, 255, 0, 0.2);
+        border-radius: 14px;
+        box-shadow: none;
+    }
+
+    .story-poster {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
+}
+
+
+/* =====================================
+   03. STILL CUT 반응형
+===================================== */
+
+@media (max-width: 1100px) {
+
+    .stillcut-layout {
+        width: 88%;
+    }
+
+    .top-left,
+    .top-right {
+        height: 240px;
+    }
+
+    .middle-1,
+    .middle-2,
+    .middle-3 {
+        height: 110px;
+    }
+
+    .bottom-left,
+    .bottom-right {
+        height: 220px;
+    }
+
+    .clock-overlay {
+        width: 260px;
+        height: 260px;
+        top: 70px;
+    }
+
+    .clock-center {
+        top: 74px;
+        width: 22px;
+        height: 22px;
+    }
+
+    .clock-hand {
+        top: 85px;
+    }
+
+    .hour-hand {
+        height: 110px;
+    }
+
+    .minute-hand {
+        height: 105px;
+    }
+
+    .second-hand {
+        height: 145px;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .stillcut-section {
+        padding: 70px 20px 90px;
+    }
+
+    .stillcut-layout {
+        width: 100%;
+    }
+
+    .stillcut-row {
+        grid-template-columns: 1fr !important;
+    }
+
+    .top-left,
+    .top-right,
+    .middle-1,
+    .middle-2,
+    .middle-3,
+    .bottom-left,
+    .bottom-right {
+        height: 220px;
+    }
+
+    .clock-overlay {
+        display: none;
+    }
+
+}
+
+
+/* 시계 위치 */
+
+.clock-overlay {
+    top: 90px;
+    left: 52.3%;
+}
+
+.clock-center {
+    top: 0;
+}
+
+.clock-hand {
+    top: 0;
+    margin-left: 0;
+}
+
+.second-hand {
+    width: 1.5px;
+}
+
+.stillcut-section {
+    overflow: visible;
+    z-index: 2;
+}
+
+.clock-overlay {
+    overflow: visible;
+    z-index: 5;
+}
+
+
+/* =====================================
+   04. INTRODUCTION 반응형
+===================================== */
+
+@media (max-width: 900px) {
+
+    .intro-heading {
+        gap: 10px;
+        max-width: 92%;
+    }
+
+    .intro-dots-line {
+        gap: 7px;
+    }
+
+    .intro-dots-line span {
+        width: 10px;
+        height: 10px;
+    }
+
+    .intro-title {
+        font-size: 26px;
+    }
+
+    .intro-bg,
+    .intro-bg-gradient {
+        max-width: 92%;
+    }
+
+    .intro-content {
+        max-width: 92%;
+        min-height: 760px;
+    }
+
+    .intro-clock {
+        width: 280px;
+        height: 280px;
+        top: 150px;
+    }
+
+    .clock-dot {
+        width: 8px;
+        height: 8px;
+        margin-left: -4px;
+        margin-top: -4px;
+    }
+
+    .intro-clock-dots .clock-dot:nth-child(1) {
+        transform: rotate(0deg) translateY(-136px);
+    }
+    .intro-clock-dots .clock-dot:nth-child(2) {
+        transform: rotate(15deg) translateY(-136px);
+    }
+    .intro-clock-dots .clock-dot:nth-child(3) {
+        transform: rotate(30deg) translateY(-136px);
+    }
+    .intro-clock-dots .clock-dot:nth-child(4) {
+        transform: rotate(45deg) translateY(-136px);
+    }
+    .intro-clock-dots .clock-dot:nth-child(5) {
+        transform: rotate(60deg) translateY(-136px);
+    }
+    .intro-clock-dots .clock-dot:nth-child(6) {
+        transform: rotate(75deg) translateY(-136px);
+    }
+    .intro-clock-dots .clock-dot:nth-child(7) {
+        transform: rotate(90deg) translateY(-136px);
+    }
+    .intro-clock-dots .clock-dot:nth-child(8) {
+        transform: rotate(105deg) translateY(-136px);
+    }
+    .intro-clock-dots .clock-dot:nth-child(9) {
+        transform: rotate(120deg) translateY(-136px);
+    }
+    .intro-clock-dots .clock-dot:nth-child(10) {
+        transform: rotate(135deg) translateY(-136px);
+    }
+    .intro-clock-dots .clock-dot:nth-child(11) {
+        transform: rotate(150deg) translateY(-136px);
+    }
+    .intro-clock-dots .clock-dot:nth-child(12) {
+        transform: rotate(165deg) translateY(-136px);
+    }
+    .intro-clock-dots .clock-dot:nth-child(13) {
+        transform: rotate(180deg) translateY(-136px);
+    }
+    .intro-clock-dots .clock-dot:nth-child(14) {
+        transform: rotate(195deg) translateY(-136px);
+    }
+    .intro-clock-dots .clock-dot:nth-child(15) {
+        transform: rotate(210deg) translateY(-136px);
+    }
+    .intro-clock-dots .clock-dot:nth-child(16) {
+        transform: rotate(225deg) translateY(-136px);
+    }
+    .intro-clock-dots .clock-dot:nth-child(17) {
+        transform: rotate(240deg) translateY(-136px);
+    }
+    .intro-clock-dots .clock-dot:nth-child(18) {
+        transform: rotate(255deg) translateY(-136px);
+    }
+    .intro-clock-dots .clock-dot:nth-child(19) {
+        transform: rotate(270deg) translateY(-136px);
+    }
+    .intro-clock-dots .clock-dot:nth-child(20) {
+        transform: rotate(285deg) translateY(-136px);
+    }
+    .intro-clock-dots .clock-dot:nth-child(21) {
+        transform: rotate(300deg) translateY(-136px);
+    }
+    .intro-clock-dots .clock-dot:nth-child(22) {
+        transform: rotate(315deg) translateY(-136px);
+    }
+    .intro-clock-dots .clock-dot:nth-child(23) {
+        transform: rotate(330deg) translateY(-136px);
+    }
+    .intro-clock-dots .clock-dot:nth-child(24) {
+        transform: rotate(345deg) translateY(-136px);
+    }
+
+    .top-left-text {
+        top: 105px;
+        left: 25px;
+        width: 200px;
+        font-size: 14px;
+    }
+
+    .top-right-text {
+        top: 210px;
+        right: 20px;
+        width: 215px;
+        font-size: 14px;
+    }
+
+    .bottom-left-text {
+        bottom: 30px;
+        left: 70px;
+        width: 250px;
+        font-size: 14px;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .intro-section {
+        padding-bottom: 60px;
+    }
+
+    .intro-heading {
+        flex-direction: column;
+        margin-top: 80px;
+        gap: 14px;
+    }
+
+    .intro-dots-line {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .intro-bg {
+        top: 140px;
+        height: calc(100% - 180px);
+    }
+
+    .top-gradient {
+        top: 140px;
+    }
+
+    .intro-content {
+        min-height: 950px;
+    }
+
+    .intro-clock {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        margin: 110px auto 0;
+    }
+
+    .intro-text {
+        position: relative;
+    }
+
+    .top-left-text,
+    .top-right-text,
+    .bottom-left-text {
+        top: auto;
+        right: auto;
+        bottom: auto;
+        left: auto;
+        width: 86%;
+        margin: 22px auto 0;
+        text-align: center;
+    }
+
+}
+
+
+/* INTRODUCTION 기본 레이아웃 */
+
+.intro-section {
+    position: relative;
+    width: 100%;
+    min-height: 980px;
+    overflow: hidden;
+    background-color: #000000;
+    padding: 0;
+}
+
+.intro-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    transform: none;
+    left: 0;
+    top: 0;
+    object-fit: cover;
+    object-position: center;
+    z-index: 0;
+}
+
+.intro-bg-gradient {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    max-width: none;
+    transform: none;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.top-gradient {
+    top: 0;
+    height: 220px;
+    background: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.82) 0%,
+        rgba(0, 0, 0, 0.45) 42%,
+        rgba(0, 0, 0, 0) 100%
+    );
+}
+
+.intro-heading {
+    position: relative;
+    z-index: 3;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 18px 28px 0;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 18px;
+}
+
+.intro-dots-line {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: 0;
+}
+
+.intro-dots-line span {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background-color: var(--yellow);
+    flex-shrink: 0;
+}
+
+.intro-title {
+    font-family: var(--font-main);
+    font-weight: var(--font-book);
+    font-size: 30px;
+    line-height: 1;
+    color: #ffffff;
+    white-space: nowrap;
+}
+
+.intro-content {
+    position: relative;
+    z-index: 3;
+    width: 100%;
+    max-width: 1200px;
+    min-height: 820px;
+    margin: 0 auto;
+}
+
+.intro-text {
+    position: absolute;
+    color: #ffffff;
+    font-family: var(--font-main);
+    font-weight: var(--font-book);
+    font-size: 18px;
+    line-height: 1.55;
+    letter-spacing: -0.02em;
+}
+
+.top-left-text {
+    top: 185px;
+    left: 75px;
+    width: 255px;
+}
+
+.top-right-text {
+    top: 270px;
+    right: 85px;
+    width: 275px;
+}
+
+.bottom-left-text {
+    bottom: 85px;
+    left: 125px;
+    width: 360px;
+}
+
+.intro-clock {
+    position: absolute;
+    top: 170px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 340px;
+    height: 340px;
+}
+
+.clock-dot {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 10px;
+    height: 10px;
+    margin-left: -5px;
+    margin-top: -5px;
+    border-radius: 50%;
+    background-color: var(--yellow);
+}
+
+
+/* 시계 원형 점 24개 */
+
+.intro-clock-dots .clock-dot:nth-child(1) {
+    transform: rotate(0deg) translateY(-165px);
+}
+.intro-clock-dots .clock-dot:nth-child(2) {
+    transform: rotate(15deg) translateY(-165px);
+}
+.intro-clock-dots .clock-dot:nth-child(3) {
+    transform: rotate(30deg) translateY(-165px);
+}
+.intro-clock-dots .clock-dot:nth-child(4) {
+    transform: rotate(45deg) translateY(-165px);
+}
+.intro-clock-dots .clock-dot:nth-child(5) {
+    transform: rotate(60deg) translateY(-165px);
+}
+.intro-clock-dots .clock-dot:nth-child(6) {
+    transform: rotate(75deg) translateY(-165px);
+}
+.intro-clock-dots .clock-dot:nth-child(7) {
+    transform: rotate(90deg) translateY(-165px);
+}
+.intro-clock-dots .clock-dot:nth-child(8) {
+    transform: rotate(105deg) translateY(-165px);
+}
+.intro-clock-dots .clock-dot:nth-child(9) {
+    transform: rotate(120deg) translateY(-165px);
+}
+.intro-clock-dots .clock-dot:nth-child(10) {
+    transform: rotate(135deg) translateY(-165px);
+}
+.intro-clock-dots .clock-dot:nth-child(11) {
+    transform: rotate(150deg) translateY(-165px);
+}
+.intro-clock-dots .clock-dot:nth-child(12) {
+    transform: rotate(165deg) translateY(-165px);
+}
+.intro-clock-dots .clock-dot:nth-child(13) {
+    transform: rotate(180deg) translateY(-165px);
+}
+.intro-clock-dots .clock-dot:nth-child(14) {
+    transform: rotate(195deg) translateY(-165px);
+}
+.intro-clock-dots .clock-dot:nth-child(15) {
+    transform: rotate(210deg) translateY(-165px);
+}
+.intro-clock-dots .clock-dot:nth-child(16) {
+    transform: rotate(225deg) translateY(-165px);
+}
+.intro-clock-dots .clock-dot:nth-child(17) {
+    transform: rotate(240deg) translateY(-165px);
+}
+.intro-clock-dots .clock-dot:nth-child(18) {
+    transform: rotate(255deg) translateY(-165px);
+}
+.intro-clock-dots .clock-dot:nth-child(19) {
+    transform: rotate(270deg) translateY(-165px);
+}
+.intro-clock-dots .clock-dot:nth-child(20) {
+    transform: rotate(285deg) translateY(-165px);
+}
+.intro-clock-dots .clock-dot:nth-child(21) {
+    transform: rotate(300deg) translateY(-165px);
+}
+.intro-clock-dots .clock-dot:nth-child(22) {
+    transform: rotate(315deg) translateY(-165px);
+}
+.intro-clock-dots .clock-dot:nth-child(23) {
+    transform: rotate(330deg) translateY(-165px);
+}
+.intro-clock-dots .clock-dot:nth-child(24) {
+    transform: rotate(345deg) translateY(-165px);
+}
+
+
+@media (max-width: 900px) {
+
+    .intro-title {
+        font-size: 26px;
+    }
+
+    .intro-dots-line span {
+        width: 10px;
+        height: 10px;
+    }
+
+    .intro-content {
+        min-height: 900px;
+    }
+
+    .intro-clock {
+        width: 290px;
+        height: 290px;
+        top: 200px;
+    }
+
+    .top-left-text {
+        top: 190px;
+        left: 35px;
+        width: 220px;
+        font-size: 15px;
+    }
+
+    .top-right-text {
+        top: 290px;
+        right: 35px;
+        width: 240px;
+        font-size: 15px;
+    }
+
+    .bottom-left-text {
+        bottom: 60px;
+        left: 70px;
+        width: 280px;
+        font-size: 15px;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .intro-heading {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding-top: 24px;
+    }
+
+    .intro-title {
+        text-align: center;
+    }
+
+    .intro-content {
+        min-height: 980px;
+    }
+
+    .intro-clock {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        margin: 120px auto 0;
+    }
+
+    .intro-text {
+        position: relative;
+        top: auto;
+        right: auto;
+        bottom: auto;
+        left: auto;
+        width: 86%;
+        margin: 24px auto 0;
+        text-align: center;
+    }
+
+}
+
+
+.intro-section {
+    padding-top: 240px;
+    background-color: #000000;
+}
+
+.intro-heading {
+    margin-top: 0;
+    padding-top: 0;
+    padding-bottom: 30px;
+}
+
+.intro-bg {
+    top: 280px;
+    bottom: 0;
+    width: 100%;
+    height: calc(100% - 280px);
+    object-fit: cover;
+}
+
+.intro-heading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 28px;
+    width: 100%;
+    padding-left: 40px;
+    padding-right: 40px;
+    overflow: hidden;
+}
+
+.intro-dots-line {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: auto;
+    flex-shrink: 0;
+}
+
+.intro-dots-line span {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background-color: var(--yellow);
+    flex-shrink: 0;
+}
+
+.intro-title {
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+
+/* =====================================
+   05. 움직임 최소화
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .character-card,
+    .character-title,
+    .character-next:hover::before {
+        animation: none;
+        transition: none;
+    }
+
+}
+
+
+/* =====================================
+   06. RELATIONSHIPS 반응형
+===================================== */
+
+@media (max-width: 1200px) {
+
+    .relationship-title {
+        font-size: 48px;
+    }
+
+    .relationship-dots-line span {
+        width: 14px;
+        height: 14px;
+    }
+
+    .relationship-content {
+        min-height: 820px;
+    }
+
+    .relationship-clock {
+        transform: scale(0.88);
+        transform-origin: top left;
+    }
+
+    .relationship-label {
+        font-size: 24px;
+    }
+
+    .relationship-text {
+        font-size: 15px;
+    }
+
+}
+
+
+@media (max-width: 900px) {
+
+    .relationship-heading {
+        gap: 16px;
+        padding: 0 18px;
+    }
+
+    .relationship-dots-line {
+        gap: 8px;
+    }
+
+    .relationship-dots-line span {
+        width: 12px;
+        height: 12px;
+    }
+
+    .relationship-title {
+        font-size: 36px;
+    }
+
+    .relationship-content {
+        min-height: 1200px;
+    }
+
+    .relationship-highlight {
+        left: 15%;
+        top: 300px;
+        width: 72%;
+        height: 180px;
+    }
+
+    .photo-top {
+        left: 10%;
+        width: 56%;
+        height: 190px;
+    }
+
+    .photo-bottom {
+        left: 28%;
+        width: 62%;
+        height: 260px;
+        top: 590px;
+    }
+
+    .text-right {
+        left: 60%;
+        width: 230px;
+        font-size: 14px;
+    }
+
+    .text-left-bottom {
+        left: 10%;
+        width: 260px;
+        font-size: 14px;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .relationship-heading {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .relationship-dots-line {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .relationship-content {
+        min-height: 1300px;
+    }
+
+    .relationship-clock {
+        left: 50%;
+        top: 120px;
+        transform: translateX(-50%) scale(0.8);
+        transform-origin: top center;
+    }
+
+    .relationship-label {
+        left: 50%;
+        top: 300px;
+        transform: translateX(-50%);
+        text-align: center;
+    }
+
+    .relationship-highlight {
+        left: 12%;
+        top: 370px;
+        width: 76%;
+        height: 200px;
+    }
+
+    .photo-top,
+    .photo-bottom {
+        position: relative;
+        left: auto;
+        top: auto;
+        width: 84%;
+        margin: 0 auto 24px;
+    }
+
+    .photo-top {
+        margin-top: 370px;
+        height: 200px;
+    }
+
+    .photo-bottom {
+        height: 260px;
+    }
+
+    .text-right,
+    .text-left-bottom {
+        position: relative;
+        left: auto;
+        top: auto;
+        width: 84%;
+        margin: 0 auto 28px;
+    }
+
+    .relationship-path,
+    .relationship-node {
+        display: none;
+    }
+
+}
+
+
+.relationship-clock {
+    position: absolute;
+    left: 36%;
+    top: 225px;
+    width: 0;
+    height: 0;
+    transform: none;
+    overflow: visible;
+    z-index: 6;
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+    .relationship-more .relationship-clock-hand {
+        animation-play-state: paused;
+    }
+
+}
+
+
+.relationship-section,
+.relationship-more,
+.relationship-content {
+    overflow-x: clip;
+    overflow-y: visible;
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+    .film-end-hand {
+        animation-play-state: paused;
+    }
+
+}
+
+
+/* =====================================
+   07. PC에서 모바일 전용 요소 숨기기
+===================================== */
+
+.mobile-story-title,
+.mobile-story-copy,
+.mobile-character-heading,
+.mobile-timeline-title,
+.mobile-orbit-number {
+    display: none;
+}
+
+@media (width > 768px) {
+
+    .mobile-story-title,
+    .mobile-story-copy,
+    .mobile-character-heading,
+    .mobile-timeline-title,
+    .mobile-orbit-number {
+        display: none !important;
+    }
+
+}
+
+
+/* =====================================
+   08. 모바일 전용 디자인
+   화면 너비 768px 이하
+===================================== */
+
+@media (max-width: 768px) {
+
+    :root {
+        --mo-gutter: 5.13vw;
+        --mo-body: clamp(11px, 3.2vw, 19px);
+        --mo-heading: clamp(21px, 7.7vw, 44px);
+    }
+
+    html {
+        scroll-padding-top: 48px;
+        overflow-x: clip;
+    }
+
+    body {
+        overflow-x: clip;
+    }
+
+    main {
+        width: 100%;
+        min-width: 0;
+    }
+
+
+    /* =================================
+       MOBILE HEADER
+       헤더 높이와 로고 크기 수정
+    ================================= */
+
+    .header {
+    display: flex !important;
+    width: 100%;
+    height: 48px !important;
+    min-height: 0 !important;
+    padding: 0 16px !important;
+    box-sizing: border-box;
+
+    align-items: center;
+    justify-content: flex-start;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    }
+    /* 오른쪽 메뉴 버튼 숨기기 */
+
+    .header .navigation {
+        display: none !important;
+    }
+
+    /* 왼쪽 어바웃타임 로고 */
+
+    .header .header-logo {
+        font-size: 24px !important;
+        line-height: 1;
+        margin: 0;
+    }
+
+
+    /* =================================
+       MOBILE HERO
+    ================================= */
+
+    .hero {
+        height: 159vw;
+        min-height: 0;
+        max-height: none;
+    }
+
+    .hero-image {
+        object-fit: cover;
+        object-position: 50% center;
+    }
+
+    .hero-gradient {
+        height: 44%;
+    }
+
+    .hero-content {
+        left: var(--mo-gutter);
+        right: var(--mo-gutter);
+        bottom: 3.8vw;
+    }
+
+    .hero-title {
+        font-size: 16.5vw;
+        line-height: 1;
+        letter-spacing: -0.045em;
+        margin-bottom: 8vw;
+        white-space: nowrap;
+    }
+
+    .hero-description {
+        padding-left: 2.1vw;
+        border-left-width: 3px;
+        gap: 1.2vw;
+    }
+
+    .subtitle {
+        font-size: 3.8vw;
+        line-height: 1.25;
+        letter-spacing: -0.035em;
+    }
+
+    .director {
+        font-size: 2.8vw;
+    }
+
+
+    /* =================================
+       모바일 공통 제목 및 원형
+    ================================= */
+
+    .story-section .story-heading,
+    .intro-section .intro-heading,
+    .relationship-section .relationship-heading,
+    .time-journey-section .time-journey-heading {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        max-width: none;
+        padding: 0 2vw;
+        gap: 2vw;
+        overflow: hidden;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .story-heading .dot-group,
+    .intro-heading .intro-dots-line,
+    .relationship-heading .relationship-dots-line,
+    .time-journey-heading .time-journey-heading-dots {
+        display: block;
+        flex: 1 1 0;
+        min-width: 0;
+        width: auto;
+        height: 7px;
+        background: radial-gradient(
+            circle at center,
+            var(--yellow) 0 2.3px,
+            transparent 2.6px
+        ) 0 center / 10px 7px repeat-x;
+    }
+
+    .story-heading .dot-group span,
+    .story-heading .dot-group .dot,
+    .intro-heading .intro-dots-line span,
+    .relationship-heading .relationship-dots-line span,
+    .time-journey-heading .time-journey-heading-dots span {
+        display: none;
+    }
+
+    .story-heading .story-title,
+    .intro-heading .intro-title,
+    .relationship-heading .relationship-title,
+    .time-journey-heading .time-journey-title {
+        font-size: var(--mo-heading);
+        line-height: 1.05;
+        flex-shrink: 0;
+        letter-spacing: -0.04em;
+    }
+
+
+    /* =================================
+       MOBILE STORY
+    ================================= */
+
+    .story-section {
+        min-height: 0;
+        padding: 9vw 0 7vw;
+    }
+
+    .story-section .story-heading {
+        margin: 0 0 14vw;
+    }
+
+    .story-heading:has(.mobile-story-title) .story-title {
+        display: none;
+    }
+
+    .story-heading .mobile-story-title {
+        display: flex;
+        flex: 0 1 62%;
+        flex-direction: column;
+        font-size: 6.8vw;
+        line-height: 1.13;
+        letter-spacing: -0.045em;
+        font-weight: var(--font-book);
+        white-space: nowrap;
+    }
+
+    .mobile-story-title strong {
+        align-self: flex-end;
+        font-weight: var(--font-demi);
+    }
+
+    .story-heading:has(.mobile-story-title) .dot-group:first-child {
+        align-self: flex-start;
+        margin-top: 3.2vw;
+    }
+
+    .story-heading:has(.mobile-story-title) .dot-group:last-child {
+        align-self: flex-end;
+        margin-bottom: 2vw;
+    }
+
+    .story-section .story-layout {
+        display: grid;
+        grid-template-columns: 35% minmax(0, 1fr);
+        grid-template-rows: auto auto;
+        align-items: center;
+        gap: 0;
+        width: 90%;
+        max-width: none;
+        padding: 0;
+        margin: 0 auto;
+        aspect-ratio: auto;
+        isolation: isolate;
+    }
+
+    .story-layout::before {
+        content: "";
+        position: absolute;
+        left: 29%;
+        right: 0;
+        top: 9%;
+        bottom: 5%;
+        z-index: -1;
+        border: 1px solid rgba(255, 255, 255, .18);
+        border-radius: 11px;
+        background: rgba(44, 44, 44, .92);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+    }
+
+    .story-layout .story-poster-wrap {
+        position: relative;
+        left: auto;
+        top: auto;
+        transform: none;
+        grid-column: 1;
+        grid-row: 1 / 3;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 124 / 182;
+        margin: 0;
+        z-index: 3;
+    }
+
+    .story-layout .poster-glass-frame {
+        padding: 3px;
+        border-radius: 6px;
+    }
+
+    .story-layout .story-poster {
+        border-radius: 3px;
+    }
+
+    .story-layout .poster-yellow-bg {
+        border-radius: 6px;
+    }
+
+    .story-layout .story-side {
+        grid-column: 2;
+        width: 100%;
+        max-width: none;
+        align-items: stretch;
+        gap: 2vw;
+        padding: 2vw 3vw 2vw 4.5vw;
+    }
+
+    .story-layout .left-side {
+        grid-row: 1;
+        align-self: end;
+    }
+
+    .story-layout .right-side {
+        grid-row: 2;
+        align-self: start;
+    }
+
+    .story-layout .story-card {
+        position: relative;
+        inset: auto;
+        width: 100%;
+        height: auto;
+    }
+
+    .story-layout .story-card::before {
+        display: none;
+    }
+
+    .story-layout .story-card-glass {
+        display: block;
+        width: 100%;
+        height: auto;
+        padding: 0;
+        background: transparent;
+        border: 0;
+        box-shadow: none;
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+    }
+
+    .story-layout .story-card-glass p {
+        font-size: clamp(9px, 2.6vw, 16px);
+        line-height: 1.35;
+        letter-spacing: 0;
+    }
+
+    .story-layout:has(.mobile-story-copy) .story-side {
+        display: none;
+    }
+
+    .story-layout .mobile-story-copy {
+        display: block;
+        grid-column: 2;
+        grid-row: 1 / 3;
+        padding: 4.5vw 3vw 4.5vw 4.5vw;
+        font-size: clamp(9px, 2.55vw, 16px);
+        line-height: 1.32;
+    }
+
+    .mobile-story-copy p + p {
+        margin-top: 3.3vw;
+    }
+
+
+    /* =================================
+       MOBILE RATING
+    ================================= */
+
+    .rating-section {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12vw;
+        padding: 4vw var(--mo-gutter) 10vw;
+    }
+
+    .rating-section .rating-item {
+        width: 72%;
+        max-width: none;
+    }
+
+    .rating-section .rating-item:nth-of-type(2),
+    .rating-section .critics {
+        align-self: flex-end;
+    }
+
+    .rating-section .rating-score {
+        font-size: 19vw;
+        line-height: 1.05;
+        letter-spacing: 0.01em;
+        margin-bottom: 8vw;
+    }
+
+    .rating-section .rating-dots {
+        width: 100%;
+        gap: 0;
+        justify-content: space-between;
+        margin-bottom: 2.6vw;
+    }
+
+    .rating-section .rating-dots span {
+        width: 2.3vw;
+        height: 2.3vw;
+        flex-shrink: 0;
+    }
+
+    .rating-section .rating-name {
+        font-size: 4vw;
+        line-height: 1.25;
+        white-space: normal;
+    }
+
+
+    /* =================================
+       MOBILE STILL CUT
+    ================================= */
+
+    .stillcut-section {
+        min-height: 0;
+        padding: 24vw 0 8vw;
+        overflow: visible;
+    }
+
+    .stillcut-section .stillcut-layout {
+        width: 90%;
+        max-width: none;
+        margin: 0 auto;
+    }
+
+    .stillcut-section .stillcut-row {
+        gap: 2vw;
+        margin-bottom: 2vw;
+    }
+
+    .stillcut-section .row-top {
+        grid-template-columns: 1fr 2.05fr !important;
+    }
+
+    .stillcut-section .row-middle {
+        grid-template-columns: 1fr .69fr 1.3fr !important;
+    }
+
+    .stillcut-section .row-bottom {
+        grid-template-columns: 2.05fr 1fr !important;
+        margin-bottom: 0;
+    }
+
+    .stillcut-section .top-left,
+    .stillcut-section .top-right {
+        height: 31vw;
+    }
+
+    .stillcut-section .middle-1,
+    .stillcut-section .middle-2,
+    .stillcut-section .middle-3 {
+        height: 21vw;
+    }
+
+    .stillcut-section .bottom-left,
+    .stillcut-section .bottom-right {
+        height: 31vw;
+    }
+
+    .stillcut-section .stillcut-card {
+        border-radius: 4px;
+    }
+
+    .stillcut-section .clock-overlay {
+    display: block;
+    position: absolute;
+
+    top: 24vw;
+    left: 53%;
+
+    width: 0;
+    height: 0;
+
+    transform: none;
+    overflow: visible;
+
+    z-index: 100;
+    pointer-events: none;
+    }
+
+    .stillcut-section .clock-center {
+        left: 0;
+        top: 0;
+        width: 3vw;
+        height: 3vw;
+    }
+
+    .stillcut-section .clock-hand {
+        left: 0;
+        top: 0;
+        margin-left: 0;
+        transform-origin: 50% 0;
+    }
+
+    .stillcut-section .hour-hand {
+        width: 2.5px;
+        height: 10vw;
+        transform: translateX(-50%) rotate(205deg);
+        animation-name: moGalleryHour;
+    }
+
+    .stillcut-section .minute-hand {
+        width: 2.5px;
+        height: 14vw;
+        transform: translateX(-50%) rotate(132deg);
+        animation-name: moGalleryMinute;
+    }
+
+    .stillcut-section .second-hand {
+        width: 1px;
+        height: 20vw;
+        transform: translateX(-50%) rotate(25deg);
+        animation-name: moGallerySecond;
+    }
+
+    @keyframes moGalleryHour {
+        from {
+            transform: translateX(-50%) rotate(205deg);
+        }
+        to {
+            transform: translateX(-50%) rotate(565deg);
+        }
+    }
+
+    @keyframes moGalleryMinute {
+        from {
+            transform: translateX(-50%) rotate(132deg);
+        }
+        to {
+            transform: translateX(-50%) rotate(492deg);
+        }
+    }
+
+    @keyframes moGallerySecond {
+        from {
+            transform: translateX(-50%) rotate(25deg);
+        }
+        to {
+            transform: translateX(-50%) rotate(385deg);
+        }
+    }
+
+
+    /* =================================
+       MOBILE INTRODUCTION
+    ================================= */
+
+    .intro-section {
+        min-height: 0;
+        padding: 16vw 0 11vw;
+        isolation: isolate;
+    }
+
+    .intro-section .intro-top-blend {
+        height: 19vw;
+    }
+
+    .intro-section .intro-heading {
+        position: relative;
+        margin: 0 0 5vw;
+        z-index: 3;
+        padding-bottom: 0;
+    }
+
+    .intro-section .intro-bg {
+        position: absolute;
+        inset: auto;
+        top: 29vw;
+        left: 0;
+        width: 100%;
+        height: 88vw;
+        max-width: none;
+        transform: none;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .intro-section .intro-bg-gradient {
+        width: 100%;
+        max-width: none;
+        left: 0;
+        transform: none;
+    }
+
+    .intro-section .top-gradient {
+        top: 29vw;
+        bottom: auto;
+        height: 12vw;
+        z-index: 1;
+    }
+
+    .intro-section .bottom-gradient {
+        top: 94vw;
+        bottom: auto;
+        height: 23vw;
+        z-index: 1;
+    }
+
+    .intro-section .intro-content {
+        display: flex;
+        flex-direction: column;
+        gap: 13vw;
+        min-height: 0;
+        width: 100%;
+        max-width: none;
+        padding: 0 6.4vw;
+    }
+
+    .intro-section .intro-clock {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        width: 66vw;
+        height: 66vw;
+        margin: 9vw auto 9vw;
+        flex-shrink: 0;
+        order: -1;
+    }
+
+    .intro-section .clock-dot {
+        width: 1.9vw;
+        height: 1.9vw;
+        margin: -0.95vw 0 0 -0.95vw;
+    }
+
+    .intro-section .intro-clock-dots .clock-dot {
+        transform: rotate(
+            calc(var(--mo-dot-index) * 15deg)
+        ) translateY(-32vw) !important;
+    }
+
+    .intro-section .clock-dot:nth-child(1) {
+        --mo-dot-index: 0;
+    }
+    .intro-section .clock-dot:nth-child(2) {
+        --mo-dot-index: 1;
+    }
+    .intro-section .clock-dot:nth-child(3) {
+        --mo-dot-index: 2;
+    }
+    .intro-section .clock-dot:nth-child(4) {
+        --mo-dot-index: 3;
+    }
+    .intro-section .clock-dot:nth-child(5) {
+        --mo-dot-index: 4;
+    }
+    .intro-section .clock-dot:nth-child(6) {
+        --mo-dot-index: 5;
+    }
+    .intro-section .clock-dot:nth-child(7) {
+        --mo-dot-index: 6;
+    }
+    .intro-section .clock-dot:nth-child(8) {
+        --mo-dot-index: 7;
+    }
+    .intro-section .clock-dot:nth-child(9) {
+        --mo-dot-index: 8;
+    }
+    .intro-section .clock-dot:nth-child(10) {
+        --mo-dot-index: 9;
+    }
+    .intro-section .clock-dot:nth-child(11) {
+        --mo-dot-index: 10;
+    }
+    .intro-section .clock-dot:nth-child(12) {
+        --mo-dot-index: 11;
+    }
+    .intro-section .clock-dot:nth-child(13) {
+        --mo-dot-index: 12;
+    }
+    .intro-section .clock-dot:nth-child(14) {
+        --mo-dot-index: 13;
+    }
+    .intro-section .clock-dot:nth-child(15) {
+        --mo-dot-index: 14;
+    }
+    .intro-section .clock-dot:nth-child(16) {
+        --mo-dot-index: 15;
+    }
+    .intro-section .clock-dot:nth-child(17) {
+        --mo-dot-index: 16;
+    }
+    .intro-section .clock-dot:nth-child(18) {
+        --mo-dot-index: 17;
+    }
+    .intro-section .clock-dot:nth-child(19) {
+        --mo-dot-index: 18;
+    }
+    .intro-section .clock-dot:nth-child(20) {
+        --mo-dot-index: 19;
+    }
+    .intro-section .clock-dot:nth-child(21) {
+        --mo-dot-index: 20;
+    }
+    .intro-section .clock-dot:nth-child(22) {
+        --mo-dot-index: 21;
+    }
+    .intro-section .clock-dot:nth-child(23) {
+        --mo-dot-index: 22;
+    }
+    .intro-section .clock-dot:nth-child(24) {
+        --mo-dot-index: 23;
+    }
+
+    .intro-section .intro-clock .clock-number {
+        font-size: 1.8vw;
+    }
+
+    .intro-section .intro-clock .number-12 {
+        top: 3.8vw;
+    }
+
+    .intro-section .intro-clock .number-6 {
+        bottom: 3.8vw;
+    }
+
+    .intro-section .intro-clock .number-3 {
+        right: 3.8vw;
+    }
+
+    .intro-section .intro-clock .number-9 {
+        left: 3.8vw;
+    }
+
+    .intro-section .intro-clock-center {
+        width: 4.5vw;
+        height: 4.5vw;
+        margin: -2.25vw 0 0 -2.25vw;
+    }
+
+    .intro-section .intro-hand {
+        width: 3px;
+        margin-left: -1.5px;
+    }
+
+    .intro-section .hand-hour {
+        height: 15vw;
+    }
+
+    .intro-section .hand-minute {
+        height: 22vw;
+    }
+
+    .intro-section .hand-second {
+        width: 1px;
+        margin-left: -.5px;
+        height: 32vw;
+    }
+
+    .intro-section .intro-text {
+        position: relative;
+        inset: auto;
+        width: 100%;
+        max-width: none;
+        padding-left: 4.1vw;
+        font-size: var(--mo-body);
+        line-height: 1.4;
+        letter-spacing: 0;
+    }
+
+    .intro-section .intro-text::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: .48em;
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: var(--yellow);
+    }
+
+    .intro-section .top-left-text {
+        order: 1;
+    }
+
+    .intro-section .top-right-text {
+        order: 2;
+    }
+
+    .intro-section .bottom-left-text {
+        order: 3;
+    }
+
+
+    /* =================================
+       MOBILE CHARACTERS
+    ================================= */
+
+    .character-section {
+        padding: 4vw 0 18vw;
+    }
+
+    .character-section .mobile-character-heading {
+        display: flex;
+        align-items: center;
+        gap: 2vw;
+        justify-content: center;
+        font-size: var(--mo-heading);
+        font-weight: var(--font-book);
+        line-height: 1;
+        margin: 0 0 11vw;
+        letter-spacing: -0.04em;
+    }
+
+    .mobile-character-heading::before,
+    .mobile-character-heading::after {
+        content: "";
+        flex: 1;
+        height: 7px;
+        background: radial-gradient(
+            circle,
+            var(--yellow) 0 2.3px,
+            transparent 2.6px
+        ) 0 center / 10px 7px repeat-x;
+    }
+
+    .character-section .character-stage {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2vw;
+        width: 90%;
+        max-width: none;
+        height: auto;
+        min-height: 0;
+        aspect-ratio: auto;
+        padding-top: 7vw;
+        margin: 0 auto;
+    }
+
+    .character-section .character-stage .character-card {
+        position: relative;
+        inset: auto;
+        transform: none;
+        width: 100%;
+        height: auto;
+        filter: none;
+        opacity: 1;
+        z-index: auto;
+        border-radius: 0;
+        overflow: visible;
+        transition: none;
+        display: block;
+    }
+
+    .character-section .character-stage .character-card img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 2.15 / 1;
+        object-fit: cover;
+        border-radius: 4px;
+    }
+
+    .character-section .character-stage .character-card::after {
+        content: var(--mo-character-name);
+        display: block;
+        padding-top: 1vw;
+        color: white;
+        font-size: var(--mo-body);
+        line-height: 1.25;
+    }
+
+    .character-section .tim-card {
+        --mo-character-name: "Tim";
+        order: 0;
+    }
+
+    .character-section .mary-card {
+        --mo-character-name: "Mary";
+        order: 1;
+    }
+
+    .character-section .james-card {
+        --mo-character-name: "James";
+        order: 2;
+    }
+
+    .character-section .kitkat-card {
+        --mo-character-name: "Kit Kat";
+        order: 3;
+    }
+
+    .character-section .charlotte-card {
+        --mo-character-name: "Charlotte";
+        order: 4;
+    }
+
+    .character-section #char-tim:checked ~ .character-stage .tim-card,
+    .character-section #char-mary:checked ~ .character-stage .mary-card,
+    .character-section #char-james:checked ~ .character-stage .james-card,
+    .character-section #char-kitkat:checked ~ .character-stage .kitkat-card,
+    .character-section #char-charlotte:checked ~ .character-stage .charlotte-card {
+        grid-column: 1 / -1;
+        grid-row: 1;
+        order: -1;
+        margin-bottom: 7vw;
+    }
+
+    .character-section #char-tim:checked ~ .character-stage .tim-card img,
+    .character-section #char-mary:checked ~ .character-stage .mary-card img,
+    .character-section #char-james:checked ~ .character-stage .james-card img,
+    .character-section #char-kitkat:checked ~ .character-stage .kitkat-card img,
+    .character-section #char-charlotte:checked ~ .character-stage .charlotte-card img {
+        aspect-ratio: 1.56 / 1;
+    }
+
+    .character-section #char-tim:checked ~ .character-stage .tim-card::after,
+    .character-section #char-mary:checked ~ .character-stage .mary-card::after,
+    .character-section #char-james:checked ~ .character-stage .james-card::after,
+    .character-section #char-kitkat:checked ~ .character-stage .kitkat-card::after,
+    .character-section #char-charlotte:checked ~ .character-stage .charlotte-card::after {
+        display: none;
+    }
+
+    .character-section .character-stage .character-title {
+        position: absolute;
+        inset: 0 0 auto 0;
+        width: 100%;
+        height: 65vw;
+        transform: none;
+        z-index: 10;
+        pointer-events: none;
+        text-align: left;
+        animation: none;
+    }
+
+    .character-section .character-title h2 {
+        position: absolute;
+        top: 46%;
+        left: 5%;
+        max-width: 94%;
+        margin: 0;
+        font-size: 11vw;
+        line-height: 1;
+        transform: rotate(-18deg);
+        transform-origin: left center;
+    }
+
+    .character-section .character-title p {
+        position: absolute;
+        top: 0;
+        left: 1.5vw;
+        font-size: 4vw;
+        line-height: 1.2;
+    }
+
+    .character-section .character-stage .character-next,
+    .character-section .character-index {
+        display: none !important;
+    }
+
+
+    /* =================================
+       MOBILE RELATIONSHIPS
+    ================================= */
+
+    .relationship-section:not(.relationship-more) {
+        padding: 4vw 0 0;
+        min-height: 0;
+        background: linear-gradient(
+            to bottom,
+            #000 65%,
+            #111500 100%
+        );
+    }
+
+    .relationship-section .relationship-heading {
+        margin: 0 auto 9vw;
+    }
+
+    .relationship-section .relationship-heading .relationship-title {
+        font-size: 9.4vw;
+    }
+
+    .relationship-section.relationship-more {
+        padding: 0;
+        min-height: 0;
+        background: linear-gradient(
+            to bottom,
+            #111500 0%,
+            #394500 30%,
+            #758800 65%,
+            #a9c200 100%
+        );
+    }
+
+    .relationship-section .relationship-content,
+    .relationship-section.relationship-more .relationship-content {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto auto auto auto auto;
+        width: 100%;
+        max-width: none;
+        height: auto;
+        min-height: 0;
+        aspect-ratio: auto;
+        gap: 0;
+        margin: 0 auto;
+        padding: 0 var(--mo-gutter) 23vw;
+        background: transparent;
+        overflow: visible;
+        isolation: isolate;
+    }
+
+    .relationship-section .relationship-content .relationship-label {
+        position: relative;
+        inset: auto;
+        transform: none;
+        margin: 0 0 6vw 15vw;
+        align-self: center;
+        text-align: left;
+        grid-row: 1;
+        grid-column: 1;
+        font-size: 6.2vw;
+        font-weight: var(--font-demi);
+        line-height: 1.2;
+        z-index: 7;
+        white-space: normal;
+    }
+
+    .relationship-section .relationship-content .relationship-clock {
+        position: absolute;
+        left: 14.5vw;
+        top: 4vw;
+        width: 0;
+        height: 0;
+        transform: none;
+        z-index: 6;
+    }
+
+    .relationship-section .relationship-content .relationship-clock-center {
+        width: 2.4vw;
+        height: 2.4vw;
+        left: 0;
+        top: 0;
+        margin: 0;
+        transform: translate(-50%, -50%);
+    }
+
+    .relationship-section .relationship-content .relationship-clock-hand {
+        top: 0;
+        left: 0;
+        margin: 0;
+        transform-origin: 50% 0;
+    }
+
+    .relationship-section .relationship-content .relationship-clock .hand-a {
+        width: 2px;
+        height: 11vw;
+        transform: translateX(-50%) rotate(132deg);
+    }
+
+    .relationship-section .relationship-content .relationship-clock .hand-b {
+        width: 2px;
+        height: 8vw;
+        transform: translateX(-50%) rotate(205deg);
+    }
+
+    .relationship-section .relationship-content .relationship-clock .hand-c {
+        width: 1px;
+        height: 16vw;
+        transform: translateX(-50%) rotate(25deg);
+    }
+
+    .relationship-section .relationship-content .relationship-path,
+    .relationship-section .relationship-content .relationship-node,
+    .relationship-section .relationship-content .relationship-highlight {
+        display: none !important;
+    }
+
+    .relationship-section .relationship-content .relationship-photo {
+        position: relative;
+        inset: auto;
+        transform: none;
+        width: 89%;
+        height: auto;
+        aspect-ratio: 2.13 / 1;
+        margin: 0;
+        border-radius: 4px;
+        overflow: visible;
+        z-index: 2;
+        isolation: isolate;
+    }
+
+    .relationship-section .relationship-content .relationship-photo img {
+        position: relative;
+        z-index: 1;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 4px;
+    }
+
+    .relationship-section .relationship-content .photo-top {
+        grid-row: 2;
+        grid-column: 1;
+        justify-self: start;
+    }
+
+    .relationship-section .relationship-content .photo-bottom {
+        grid-row: 4;
+        grid-column: 1;
+        justify-self: end;
+    }
+
+    .relationship-section .relationship-content .relationship-photo::before {
+        content: "";
+        position: absolute;
+        width: 13vw;
+        height: 15vw;
+        bottom: 12%;
+        z-index: 0;
+        border-radius: 6px;
+        background: var(--yellow) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 70'%3E%3Cpath d='M18 49L39 10M18 49L51 56' stroke='black' stroke-width='2' fill='none'/%3E%3Ccircle cx='18' cy='49' r='4' fill='black'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+    }
+
+    .relationship-section .relationship-content .photo-top::before {
+        right: -12%;
+    }
+
+    .relationship-section .relationship-content .photo-bottom::before {
+        left: -12%;
+        transform: scaleX(-1);
+    }
+
+    .relationship-section .relationship-content .relationship-text {
+        position: relative;
+        inset: auto;
+        width: 100%;
+        max-width: none;
+        margin: 0;
+        padding: 0 0 0 4.1vw;
+        font-size: var(--mo-body);
+        line-height: 1.4;
+        letter-spacing: 0;
+        z-index: 3;
+    }
+
+    .relationship-section .relationship-content .relationship-text::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: .48em;
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: white;
+    }
+
+    .relationship-section .relationship-content .text-right {
+        grid-row: 3;
+        grid-column: 1;
+        margin-top: 5vw;
+        margin-bottom: 8vw;
+    }
+
+    .relationship-section .relationship-content .text-left-bottom {
+        grid-row: 5;
+        grid-column: 1;
+        margin-top: 5vw;
+    }
+
+    .relationship-section .relationship-content .relationship-text br {
+        display: none;
+    }
+
+    .relationship-section .relationship-content .relationship-text p + p {
+        margin-top: .3em;
+    }
+
+    .relationship-section.relationship-more .relationship-content:first-of-type .photo-top {
+        grid-row: 4;
+        justify-self: end;
+    }
+
+    .relationship-section.relationship-more .relationship-content:first-of-type .photo-bottom {
+        grid-row: 2;
+        justify-self: start;
+    }
+
+    .relationship-section.relationship-more .relationship-content:first-of-type .photo-top::before {
+        left: -12%;
+        right: auto;
+        transform: scaleX(-1);
+    }
+
+    .relationship-section.relationship-more .relationship-content:first-of-type .photo-bottom::before {
+        right: -12%;
+        left: auto;
+        transform: none;
+    }
+
+    .relationship-section.relationship-more .relationship-content:last-child {
+        padding-bottom: 10vw;
+    }
+
+
+    /* =================================
+       MOBILE TIMELINE
+    ================================= */
+
+    .time-journey-section {
+        padding: 0 0 15vw;
+    }
+
+    .time-journey-section .time-journey-top-blend {
+        height: 27vw;
+        background: linear-gradient(
+            to bottom,
+            #a9c200 0%,
+            #000 100%
+        );
+    }
+
+    .time-journey-section .time-journey-heading {
+        padding: 15vw 2vw 0;
+        gap: 4vw;
+    }
+
+    .time-journey-heading:has(.mobile-timeline-title) .time-journey-title {
+        display: none;
+    }
+
+    .time-journey-heading .mobile-timeline-title {
+        display: block;
+        font-size: 6.4vw;
+        font-weight: var(--font-demi);
+        line-height: 1;
+    }
+
+    .time-journey-heading:not(:has(.mobile-timeline-title)) .time-journey-title {
+        font-size: 4.6vw;
+    }
+
+    .time-journey-section .time-journey-stage {
+        width: 100%;
+        max-width: none;
+        height: 147vw;
+    }
+
+    .time-journey-section .time-orbit-dots {
+        width: 79vw;
+        height: 79vw;
+        left: 50%;
+        top: 56%;
+    }
+
+    .time-journey-section .time-orbit-dots span {
+        width: 2.3vw;
+        height: 2.3vw;
+        margin: -1.15vw 0 0 -1.15vw;
+        transform: rotate(
+            calc(var(--i) * 15deg)
+        ) translateY(-38vw);
+    }
+
+    .time-journey-section .time-orbit-number {
+        font-size: 1.3vw;
+        line-height: 1;
+    }
+
+    .time-journey-section .time-orbit-number.number-12 {
+        top: calc(56% - 33.8vw);
+        bottom: auto;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .time-journey-section .time-orbit-number.number-6 {
+        top: calc(56% + 33.8vw);
+        bottom: auto;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .time-journey-section .mobile-orbit-number {
+        display: block;
+        position: absolute;
+        top: 56%;
+        transform: translate(-50%, -50%);
+        color: white;
+        font-size: 1.3vw;
+        z-index: 5;
+    }
+
+    .time-journey-section .mobile-orbit-3 {
+        left: 83.8%;
+    }
+
+    .time-journey-section .mobile-orbit-9 {
+        left: 16.2%;
+    }
+
+    .time-journey-section .time-photo-orbit {
+        width: 64vw;
+        height: 48vw;
+        top: 56%;
+    }
+
+    .time-journey-section .time-photo-orbit .time-slot .time-card {
+        width: 40vw;
+        height: auto;
+        aspect-ratio: auto;
+        padding: 0;
+        background: transparent;
+        border-radius: 5px;
+    }
+
+    .time-journey-section .time-photo-orbit .time-card img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1.64 / 1;
+        object-fit: cover;
+        border-radius: 5px;
+    }
+
+
+    /* =================================
+       MOBILE TIMELINE DETAIL
+    ================================= */
+
+    .timeline-detail-section {
+        position: relative;
+        padding: 0;
+        margin: 0;
+        overflow: hidden;
+        isolation: isolate;
+    }
+
+    .timeline-detail-section .timeline-detail-visual {
+        width: 100%;
+        max-width: none;
+        height: 76vw;
+        margin: 0;
+    }
+
+    .timeline-detail-section .timeline-detail-visual > img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .timeline-detail-section .timeline-detail-header {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        gap: 2vw;
+        position: absolute;
+        inset: 0;
+        padding: 0 4vw;
+        margin: 0;
+        max-width: none;
+        width: 100%;
+        height: 76vw;
+        z-index: 5;
+        pointer-events: none;
+    }
+
+    .timeline-detail-section .timeline-detail-left h3 {
+        font-size: 6vw;
+        font-weight: var(--font-demi);
+        line-height: 1.1;
+    }
+
+    .timeline-detail-section .timeline-detail-right {
+        width: 100%;
+        max-width: none;
+    }
+
+    .timeline-detail-section .timeline-detail-right h4,
+    .timeline-detail-section .timeline-detail-right p {
+        font-size: clamp(8px, 1.65vw, 13px);
+        line-height: 1.45;
+    }
+
+    .timeline-detail-section .timeline-detail-right h4 {
+        margin-bottom: 1vw;
+    }
+
+    .timeline-detail-section .timeline-detail-top-fade {
+        height: 14vw;
+    }
+
+    .timeline-detail-section .timeline-detail-bottom-glow,
+    .timeline-detail-section.timeline-detail-last .timeline-detail-bottom-glow {
+        height: 26vw;
+        bottom: 0;
+        filter: none;
+        background: linear-gradient(
+            to bottom,
+            transparent 0%,
+            rgba(223, 255, 0, .35) 45%,
+            var(--yellow) 100%
+        );
+    }
+
+    .timeline-detail-section .timeline-dot,
+    .timeline-detail-section .timeline-num {
+        display: none;
+    }
+
+    .timeline-detail-section + .timeline-detail-section .timeline-detail-top-fade {
+        background: linear-gradient(
+            to bottom,
+            var(--yellow),
+            transparent
+        );
+    }
+
+
+    /* =================================
+       MOBILE FILM END
+    ================================= */
+
+    .film-end-section {
+        padding: 28vw 0 10vw;
+        margin-top: 0;
+    }
+
+    .film-end-section .film-end-gradient {
+        height: 25vw;
+        background: linear-gradient(
+            to bottom,
+            var(--yellow),
+            #000
+        );
+    }
+
+    .film-end-section .film-end-glass {
+        width: 84%;
+        aspect-ratio: 3.83 / 1;
+        border-radius: 12px;
+        transform: rotate(7deg);
+    }
+
+    .film-end-section .film-end-logo {
+        font-size: 10.8vw;
+    }
+
+    .film-end-section .film-end-clock {
+        left: 50%;
+        top: 78%;
+    }
+
+    .film-end-section .film-end-clock-center {
+        width: 3.3vw;
+        height: 3.3vw;
+    }
+
+    .film-end-section .film-end-hand.end-hour {
+        width: .7vw;
+        height: 11vw;
+        animation: none;
+        transform: translateX(-50%) rotate(100deg);
+    }
+
+    .film-end-section .film-end-hand.end-minute {
+        width: .7vw;
+        height: 15vw;
+        animation: none;
+        transform: translateX(-50%) rotate(28deg);
+    }
+
+    .film-end-section .film-end-hand.end-second {
+        width: 1px;
+        height: 22vw;
+        animation: none;
+        transform: translateX(-50%) rotate(-80deg);
+    }
+
+    .film-end-section .film-end-info {
+        width: 90%;
+        margin: 19vw auto 0;
+        grid-template-columns: 40% minmax(0, 1fr);
+        column-gap: 2%;
+        row-gap: 6vw;
+        font-size: var(--mo-body);
+        line-height: 1.4;
+    }
+
+    .film-end-section .film-end-info dd {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+}
+
+
+/* =====================================
+   09. 모바일 움직임 최소화
+===================================== */
+
+@media (max-width: 768px) and (prefers-reduced-motion: reduce) {
+
+    .time-journey-section .time-slot,
+    .time-journey-section .time-orbit-dots,
+    .stillcut-section .clock-hand {
+        animation-play-state: paused;
+    }
+
+}
+/* PC 화면에서 모바일 전용 요소 숨기기 */
+
+@media (min-width: 769px) {
+
+    .mobile-story-title,
+    .mobile-story-copy,
+    .mobile-character-heading,
+    .mobile-timeline-title,
+    .mobile-orbit-number {
+        display: none !important;
+    }
+
+}
+/* 모바일 헤더 설정 */
+
+@media (max-width: 768px) {
+
+    .header {
+        display: flex !important;
+        height: 48px !important;
+        padding: 0 16px !important;
+        align-items: center;
+        justify-content: flex-start;
+    }
+
+    .header .navigation {
+        display: none !important;
+    }
+
+    .header .header-logo {
+        font-size: 24px !important;
+    }
+
+}
+/* =========================================
+   STORY — PC / MOBILE 레이아웃 분리
+========================================= */
+
+
+/* =========================================
+   01. PC 레이아웃
+========================================= */
+
+@media (min-width: 769px) {
+
+    /* 모바일 전용 요소 숨기기 */
+
+    .mobile-story-title,
+    .mobile-story-copy,
+    .mobile-character-heading,
+    .mobile-timeline-title,
+    .mobile-orbit-number {
+        display: none !important;
+    }
+
+
+    /* PC 제목 */
+
+    .story-section .story-heading {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .story-section .story-title {
+        display: block;
+        white-space: nowrap;
+    }
+
+
+    /* 전체 스토리 레이아웃 */
+
+    .story-section .story-layout {
+        position: relative;
+        display: block;
+        width: 84%;
+        max-width: none;
+        aspect-ratio: 2.44 / 1;
+        height: auto;
+        margin: 0 auto;
+        padding: 0;
+    }
+
+
+    /* 좌우 그룹 배치 해제 */
+
+    .story-layout .story-side {
+        display: contents;
+    }
+
+
+    /* 사각형 공통 설정 */
+
+    .story-layout .story-card {
+        position: absolute;
+        z-index: 1;
+    }
+
+
+    /* 왼쪽 위 카드 */
+
+    .story-layout .card-left.top-card {
+        top: 31%;
+        left: 1.4%;
+        width: 42%;
+        height: 26%;
+    }
+
+
+    /* 왼쪽 아래 카드 */
+
+    .story-layout .card-left.bottom-card {
+        top: 62%;
+        left: 4.8%;
+        width: 39%;
+        height: 18%;
+    }
+
+
+    /* 오른쪽 위 카드 */
+
+    .story-layout .card-right.top-card {
+        top: 17%;
+        left: 56%;
+        width: 43%;
+        height: 19%;
+    }
+
+
+    /* 오른쪽 아래 카드 */
+
+    .story-layout .card-right.bottom-card {
+        top: 42%;
+        left: 56%;
+        width: 41%;
+        height: 27%;
+    }
+
+
+    /* 뒤쪽 노란색 사각형 */
+
+    .story-layout .story-card::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        display: block;
+        background-color: rgba(223, 255, 0, 0.72);
+        border-radius: 24px;
+        z-index: 0;
+    }
+
+    .card-left.top-card::before {
+        transform: translate(-12px, -8px) rotate(8deg);
+    }
+
+    .card-left.bottom-card::before {
+        transform: translate(-18px, 24px) rotate(-5deg);
+    }
+
+    .card-right.top-card::before {
+        transform: translate(12px, 0px) rotate(-5deg);
+    }
+
+    .card-right.bottom-card::before {
+        transform: translate(12px, 24px) rotate(5deg);
+    }
+
+
+    /* 앞쪽 유리 질감 사각형 */
+
+    .story-layout .story-card-glass {
+        position: relative;
+        display: flex;
+        align-items: center;
+
+        width: 100%;
+        height: 100%;
+
+        padding: 0 2.3vw;
+
+        background-color: rgba(44, 44, 44, 0.71);
+
+        backdrop-filter: blur(3px);
+        -webkit-backdrop-filter: blur(3px);
+
+        border-radius: 24px;
+        border: 1px solid rgba(255, 255, 255, 0.06);
+
+        box-shadow: none;
+        box-sizing: border-box;
+
+        z-index: 1;
+    }
+
+
+    /* 포스터에 글씨가 가려지지 않도록 여백 설정 */
+
+    .story-layout .card-left .story-card-glass {
+        padding-right: 7vw;
+    }
+
+    .story-layout .card-right .story-card-glass {
+        padding-left: 8.7vw;
+    }
+
+
+    /* 카드 안의 본문 */
+
+    .story-layout .story-card-glass p {
+        font-family: var(--font-main);
+        font-weight: var(--font-book);
+
+        font-size: 1.23vw;
+        line-height: 1.55;
+        letter-spacing: -0.01em;
+
+        color: #ffffff;
+    }
+
+
+    /* 가운데 포스터 */
+
+    .story-layout .story-poster-wrap {
+        position: absolute;
+
+        top: 0;
+        left: 50%;
+
+        transform: translateX(-50%);
+
+        width: 28%;
+        height: 100%;
+
+        margin: 0;
+        z-index: 5;
+    }
+
+
+    /* 포스터 배경 */
+
+    .story-layout .poster-yellow-bg {
+        background-color: transparent;
+        border-radius: 14px;
+    }
+
+
+    /* 포스터 프레임 */
+
+    .story-layout .poster-glass-frame {
+        width: 100%;
+        height: 100%;
+
+        padding: 0.6vw;
+
+        background-color: rgba(223, 255, 0, 0.20);
+
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+
+        border: 1px solid rgba(223, 255, 0, 0.2);
+        border-radius: 14px;
+
+        box-sizing: border-box;
+        box-shadow: none;
+    }
+
+
+    /* 포스터 이미지 */
+
+    .story-layout .story-poster {
+        display: block;
+        width: 100%;
+        height: 100%;
+
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
+
+    /* 모바일 통합 카드 배경 숨기기 */
+
+    .story-layout::before {
+        display: none;
+    }
+
+}
+
+
+/* =========================================
+   02. MOBILE 레이아웃
+========================================= */
+
+@media (max-width: 768px) {
+
+
+    /* STORY 전체 영역 */
+
+    .story-section {
+        width: 100%;
+        min-height: 0;
+
+        padding: 7vw 0 12vw;
+
+        background-color: #000000;
+        box-sizing: border-box;
+    }
+
+
+    /* 기존 PC 제목 숨기기 */
+
+    .story-section .story-title {
+        display: none !important;
+    }
+
+
+    /* 모바일 제목 레이아웃 */
+
+    .story-section .story-heading {
+        display: grid;
+
+        grid-template-columns: 1fr 54% 1fr;
+
+        align-items: center;
+        gap: 4vw;
+
+        width: 100%;
+        max-width: none;
+
+        margin: 0 0 14vw;
+        padding: 0;
+
+        overflow: hidden;
+    }
+
+
+    /* 모바일 전용 제목 */
+
+    .story-heading .mobile-story-title {
+        display: flex !important;
+        flex-direction: column;
+
+        width: 100%;
+
+        font-family: var(--font-main);
+        font-weight: var(--font-book);
+
+        font-size: 6.8vw;
+        line-height: 1.15;
+        letter-spacing: -0.045em;
+
+        white-space: nowrap;
+        color: #ffffff;
+    }
+
+
+    /* 첫 번째 줄 */
+
+    .mobile-story-title span {
+        align-self: flex-start;
+    }
+
+
+    /* 두 번째 줄 */
+
+    .mobile-story-title strong {
+        align-self: flex-end;
+        font-weight: var(--font-demi);
+    }
+
+
+    /* 제목 양쪽 노란 점 */
+
+    .story-section .story-heading .dot-group {
+        display: block;
+
+        width: 100%;
+        min-width: 0;
+        height: 1.7vw;
+
+        background: radial-gradient(
+            circle at center,
+            #dfff00 0 0.75vw,
+            transparent 0.8vw
+        ) left center / 2.6vw 1.7vw repeat-x;
+    }
+
+
+    /* 기존 점 숨기기 */
+
+    .story-heading .dot-group .dot {
+        display: none;
+    }
+
+
+    /* 왼쪽 점은 제목 첫 번째 줄에 배치 */
+
+    .story-heading .dot-group:first-child {
+        align-self: start;
+        margin-top: 2.5vw;
+    }
+
+
+    /* 오른쪽 점은 제목 두 번째 줄에 배치 */
+
+    .story-heading .dot-group:last-child {
+        align-self: end;
+        margin-bottom: 2.5vw;
+    }
+
+
+    /* =================================
+       모바일 포스터 + 줄거리 배치
+    ================================= */
+
+    .story-section .story-layout {
+
+        position: relative;
+
+        display: grid;
+
+        grid-template-columns: 35% minmax(0, 1fr);
+        grid-template-rows: auto;
+
+        align-items: center;
+
+        width: 90%;
+        max-width: none;
+        height: auto;
+
+        aspect-ratio: auto;
+
+        margin: 0 auto;
+        padding: 0;
+        gap: 0;
+
+        isolation: isolate;
+    }
+
+
+    /* 기존 PC용 카드 4개 숨기기 */
+
+    .story-layout .story-side,
+    .story-layout .story-card {
+        display: none !important;
+    }
+
+
+    /* 뒤쪽 회색 통합 카드 */
+
+    .story-section .story-layout::before {
+        content: "";
+
+        display: block;
+        position: absolute;
+
+        left: 29%;
+        right: 0;
+
+        top: 10%;
+        bottom: 5%;
+
+        border-radius: 2.5vw;
+
+        background-color: rgba(44, 44, 44, 0.95);
+
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+
+        border: none;
+
+        z-index: -1;
+    }
+
+
+    /* 왼쪽 포스터 */
+
+    .story-layout .story-poster-wrap {
+
+        display: block;
+        position: relative;
+
+        top: auto;
+        left: auto;
+        transform: none;
+
+        grid-column: 1;
+        grid-row: 1;
+
+        width: 100%;
+        height: auto;
+
+        aspect-ratio: 124 / 182;
+
+        margin: 0;
+        padding: 0;
+
+        z-index: 3;
+    }
+
+
+    /* 포스터 프레임 */
+
+    .story-layout .poster-glass-frame {
+        width: 100%;
+        height: 100%;
+
+        padding: 0.8vw;
+
+        background-color: rgba(223, 255, 0, 0.20);
+
+        border-radius: 1.4vw;
+        border: 1px solid rgba(223, 255, 0, 0.4);
+
+        box-sizing: border-box;
+    }
+
+
+    /* 포스터 이미지 */
+
+    .story-layout .story-poster {
+        display: block;
+
+        width: 100%;
+        height: 100%;
+
+        object-fit: cover;
+
+        border-radius: 0.7vw;
+    }
+
+
+    /* 오른쪽 통합 줄거리 */
+
+    .story-layout .mobile-story-copy {
+
+        display: block !important;
+
+        position: relative;
+
+        grid-column: 2;
+        grid-row: 1;
+
+        width: 100%;
+        min-width: 0;
+
+        padding: 4.5vw 3vw 4.5vw 4.5vw;
+
+        font-family: var(--font-main);
+        font-weight: var(--font-book);
+
+        font-size: 2.55vw;
+        line-height: 1.35;
+        letter-spacing: 0;
+
+        color: #ffffff;
+
+        box-sizing: border-box;
+
+        z-index: 2;
+    }
+
+
+    /* 줄거리 문단 간격 */
+
+    .mobile-story-copy p {
+        margin: 0;
+    }
+
+    .mobile-story-copy p + p {
+        margin-top: 3.3vw;
+    }
+
+
+    /* =================================
+       모바일 평점 영역
+    ================================= */
+
+    .rating-section {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+
+        gap: 12vw;
+
+        padding: 5vw 5.13vw 10vw;
+    }
+
+    .rating-section .rating-item {
+        width: 72%;
+        max-width: none;
+    }
+
+    .rating-section .rating-item:nth-of-type(2) {
+        align-self: flex-end;
+    }
+
+    .rating-section .rating-score {
+        font-size: 19vw;
+        line-height: 1.05;
+        margin-bottom: 8vw;
+    }
+
+    .rating-section .rating-dots {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        gap: 0;
+        margin-bottom: 2.6vw;
+    }
+
+    .rating-section .rating-dots span {
+        width: 2.3vw;
+        height: 2.3vw;
+        flex-shrink: 0;
+    }
+
+    .rating-section .rating-name {
+        font-size: 4vw;
+        line-height: 1.25;
+    }
+
+}
+/* PC INTRODUCTION 제목 및 도트 수정 */
+
+@media (min-width: 769px) {
+
+    .intro-section .intro-title {
+        font-size: 4vw;
+        line-height: 1;
+    }
+
+    .intro-section .intro-heading {
+        gap: 50px;
+        padding-left: 0;
+        padding-right: 0;
+        justify-content: center;
+        overflow: hidden;
+    }
+
+    .intro-section .intro-dots-line {
+        flex-shrink: 0;
+        gap: 12px;
+    }
+
+}
+/* =====================================
+   RELATIONSHIPS — 비율 유지
+   PC / TABLET
+===================================== */
+
+@media (min-width: 769px) {
+
+    /* 1500px 기준으로 모든 크기를 비례 조절 */
+
+    .relationship-section {
+        --rel-unit: min(0.0666667vw, 1px);
+    }
+
+
+    /* 전체 레이아웃 비율 유지 */
+
+    #relationships .relationship-content {
+        width: 100%;
+        max-width: 1500px;
+        height: auto;
+        min-height: 0;
+
+        aspect-ratio: 1500 / 900;
+
+        margin: 0 auto;
+    }
+
+
+    /* Tim & Mary 노란색 사각형 */
+
+    #relationships .relationship-highlight {
+        left: 21.5%;
+        top: calc(400 * var(--rel-unit));
+
+        width: 62%;
+        height: calc(235 * var(--rel-unit));
+
+        transform: rotate(15deg);
+        transform-origin: center center;
+    }
+
+
+    /* 위쪽 사진 */
+
+    #relationships .photo-top {
+        left: 14%;
+        top: calc(300 * var(--rel-unit));
+
+        width: 41%;
+        height: calc(215 * var(--rel-unit));
+    }
+
+
+    /* 아래쪽 사진 */
+
+    #relationships .photo-bottom {
+        left: 38%;
+        top: calc(555 * var(--rel-unit));
+
+        width: 46%;
+        height: calc(300 * var(--rel-unit));
+    }
+
+
+    /* 오른쪽 설명 */
+
+    #relationships .text-right {
+        left: 62.3%;
+        top: calc(310 * var(--rel-unit));
+        width: 20%;
+    }
+
+
+    /* 왼쪽 아래 설명 */
+
+    #relationships .text-left-bottom {
+        left: 14%;
+        top: calc(650 * var(--rel-unit));
+        width: 22.33%;
+    }
+
+
+    /* 본문 글자 크기 */
+
+    #relationships .relationship-text {
+        font-size: calc(16 * var(--rel-unit));
+    }
+
+
+    /* 관계 제목 */
+
+    #relationships .relationship-label {
+        left: 38%;
+        top: calc(164 * var(--rel-unit));
+        font-size: calc(28 * var(--rel-unit));
+    }
+
+
+    /* 시계 위치 */
+
+    #relationships .relationship-clock {
+        left: 36%;
+        top: calc(225 * var(--rel-unit));
+        transform: none;
+    }
+
+
+    /* 시계 중심 원 */
+
+    #relationships .relationship-clock-center {
+        width: calc(28 * var(--rel-unit));
+        height: calc(28 * var(--rel-unit));
+    }
+
+
+    /* 시계바늘 크기 */
+
+    #relationships .relationship-clock .hand-a {
+        width: calc(6 * var(--rel-unit));
+        height: calc(92 * var(--rel-unit));
+    }
+
+    #relationships .relationship-clock .hand-b {
+        width: calc(6 * var(--rel-unit));
+        height: calc(82 * var(--rel-unit));
+    }
+
+    #relationships .relationship-clock .hand-c {
+        width: calc(2 * var(--rel-unit));
+        height: calc(110 * var(--rel-unit));
+    }
+
+
+    /* 위쪽 점선 */
+
+    #relationships .path-top-horizontal {
+        left: 36%;
+        top: calc(223 * var(--rel-unit));
+
+        width: calc(23.75% + 14 * var(--rel-unit));
+        height: calc(219 * var(--rel-unit));
+    }
+
+
+    /* 아래쪽 점선 */
+
+    #relationships .path-bottom-left-horizontal {
+        left: 14%;
+        top: calc(500 * var(--rel-unit));
+
+        width: 21%;
+        height: calc(112 * var(--rel-unit));
+    }
+
+
+    /* 점선 끝의 흰색 원 */
+
+    #relationships .node-top-right {
+        left: calc(59.75% + 12 * var(--rel-unit));
+        top: calc(442 * var(--rel-unit));
+    }
+
+    #relationships .node-bottom-left {
+        left: 14%;
+        top: calc(610 * var(--rel-unit));
+    }
+
+
+    /* =================================
+       TIM & JAMES / TIM & KIT KAT
+    ================================= */
+
+    .relationship-section.relationship-more
+    .relationship-content {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+
+        aspect-ratio: 800 / 536;
+
+        margin: 0 auto;
+    }
+
+
+    /* 뒤쪽 노란색 사각형 비율 유지 */
+
+    .relationship-section.relationship-more
+    .relationship-highlight {
+
+        left: 20%;
+        top: min(30vw, 450px);
+
+        width: 62%;
+        height: 23%;
+
+        transform: rotate(15deg);
+        transform-origin: center center;
+    }
+
+
+    /* 사진 모서리 비례 조절 */
+
+    .relationship-section .relationship-photo {
+        border-radius: 1vw;
+    }
+
+
+    /* 흰색 원 비례 조절 */
+
+    .relationship-section .relationship-node {
+        width: calc(20 * var(--rel-unit)) !important;
+        height: calc(20 * var(--rel-unit)) !important;
+    }
+
+
+    /* 점선 곡률 비례 조절 */
+
+    .relationship-section .path-top-horizontal {
+        border-top-right-radius:
+            calc(38 * var(--rel-unit)) !important;
+    }
+
+    .relationship-section .path-bottom-left-horizontal {
+        border-bottom-right-radius:
+            calc(38 * var(--rel-unit)) !important;
+    }
+
+}
+/* =====================================
+   PC HEADER — 기존 디자인 유지
+===================================== */
+
+@media (min-width: 769px) {
+
+    .header {
+        position: fixed;
+        height: 52px !important;
+        padding: 0 5.8% !important;
+        display: flex !important;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .header .header-logo {
+        font-size: 26px !important;
+    }
+
+    .header .navigation {
+        display: flex !important;
+        gap: 27px;
+    }
+
+    .header .navigation a {
+        font-size: 14px;
+        padding: 5px 13px;
+    }
+
+}
+
+
+/* =====================================
+   MOBILE HEADER — 크기 축소
+===================================== */
+
+@media (max-width: 768px) {
+
+    .header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+
+        height: 36px !important;
+        padding: 0 16px !important;
+
+        display: flex !important;
+        justify-content: flex-start;
+        align-items: center;
+
+        z-index: 100;
+    }
+
+    .header .header-logo {
+        font-size: 20px !important;
+    }
+
+    .header .navigation {
+        display: none !important;
+    }
+
+}

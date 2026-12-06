@@ -3,25 +3,20 @@
 
 <head>
 
-    <!-- 문자 인코딩 설정 : 글자가 깨지지 않게 함 -->
     <meta charset="UTF-8">
 
-    <!-- 브라우저 화면 크기에 맞게 페이지 설정 -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- 브라우저 탭에 표시되는 제목 -->
     <title>About Time</title>
 
-    <!-- 어도비 아방가르드 웹폰트 불러오기 -->
     <link rel="stylesheet" href="https://use.typekit.net/pnp0afw.css">
 
-    <!-- 내가 만든 CSS 파일 연결하기 -->
     <link rel="stylesheet" href="./css/reset.css">
     <link rel="stylesheet" href="./css/common.css">
     <link rel="stylesheet" href="./css/layout.css">
     <link rel="stylesheet" href="./css/component.css">
     <link rel="stylesheet" href="./css/utility.css">
-    <link rel="stylesheet" href="./css/responsive.css">
+    <link rel="stylesheet" href="./css/responsive-2.css">
 
 </head>
 
@@ -132,6 +127,12 @@
                     Tim’s journey <strong>Through Time</strong>
                 </h2>
 
+                <!-- 모바일 전용 STORY 제목 -->
+                <h2 class="mobile-story-title">
+                    <span>Tim’s journey</span>
+                    <strong>Through Time</strong>
+                </h2>
+
                 <!-- 오른쪽 점 그룹 -->
                 <div class="dot-group">
                     <span class="dot"></span>
@@ -190,6 +191,13 @@
                         <img src="./images/poster1.png" alt="About Time Poster" class="story-poster">
                     </div>
 
+                </div>
+
+                <!-- 모바일 전용 STORY 설명 -->
+                <div class="mobile-story-copy">
+                    <p>At 21, Tim discovers that the men in his family can travel through time. He uses this gift to change his past, find love, and create a perfect life.</p>
+                    <p>But over time, he learns that not every moment needs to be changed.</p>
+                    <p>Through love, family, and loss, Tim discovers the beauty of everyday life.</p>
                 </div>
 
                 <!-- 오른쪽 텍스트 카드들 -->
@@ -421,7 +429,7 @@
         <!-- =================================
         06. INTRODUCTION 섹션
         ================================== -->
-        <section class="intro-section" id="timeline">
+        <section class="intro-section" id="introduction">
 
             <!-- 위 화면의 노란 배경이 자연스럽게 이어지도록 하는 상단 그라데이션 -->
             <div class="intro-top-blend"></div>
@@ -548,6 +556,9 @@
         ===================================== -->
 
         <section class="character-section" id="characters">
+
+            <!-- 모바일 전용 등장인물 제목 -->
+            <h2 class="mobile-character-heading"><span>Charac<strong>ters</strong></span></h2>
 
             <!-- 현재 선택된 인물을 기억하는 라디오 버튼 -->
             <!-- checked는 처음 화면에 TIM이 나오도록 설정 -->
@@ -953,6 +964,9 @@
                     Tim’s journey <strong>Through Time</strong>
                 </h2>
 
+                <!-- 모바일 전용 타임라인 제목 -->
+                <h2 class="mobile-timeline-title">Timeline</h2>
+
                 <div class="time-journey-heading-dots">
                     <span></span><span></span><span></span><span></span><span></span>
                     <span></span><span></span><span></span><span></span><span></span>
@@ -995,6 +1009,8 @@
                 <!-- 12 / 6 숫자 -->
                 <div class="time-orbit-number number-12">12</div>
                 <div class="time-orbit-number number-6">6</div>
+                <span class="mobile-orbit-number mobile-orbit-3" aria-hidden="true">3</span>
+                <span class="mobile-orbit-number mobile-orbit-9" aria-hidden="true">9</span>
 
                 <!-- 사진 공전 그룹 -->
                 <div class="time-photo-orbit">
@@ -1100,7 +1116,7 @@
         마지막 영화 정보 섹션
         ===================================== -->
 
-        <section class="film-end-section">
+        <footer class="film-end-section">
 
             <!-- 상단 노란색 그라데이션 -->
             <div class="film-end-gradient"></div>
@@ -1157,7 +1173,7 @@
 
             </dl>
 
-        </section>
+        </footer>
 
 
 
