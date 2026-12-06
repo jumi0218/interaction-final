@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- 문자 인코딩 설정 : 글자가 깨지지 않게 함 -->
+    <meta charset="UTF-8">
+
+    <!-- 브라우저 화면 크기에 맞게 페이지 설정 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- 브라우저 탭에 표시되는 제목 -->
+    <title>About Time</title>
+
+    <!-- 어도비 아방가르드 웹폰트 불러오기 -->
+    <link rel="stylesheet" href="https://use.typekit.net/pnp0afw.css">
+
+    <!-- 내가 만든 CSS 파일 연결하기 -->
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/common.css">
+    <link rel="stylesheet" href="./css/layout.css">
+    <link rel="stylesheet" href="./css/component.css">
+    <link rel="stylesheet" href="./css/utility.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- =========================
+         01. 상단 헤더 영역
+    ========================== -->
+
+    <header class="header">
+
+        <!-- 왼쪽 어바웃타임 로고 -->
+        <!-- about은 Book, Time은 Demi 서체 적용 -->
+        <a href="#film" class="header-logo">
+            about <strong>Time</strong>
+        </a>
+
+        <!-- 오른쪽 내비게이션 메뉴 -->
+        <!-- href는 클릭했을 때 이동할 영역의 이름 -->
+        <nav class="navigation">
+            <a href="#film">FILM</a>
+            <a href="#story">STORY</a>
+            <a href="#characters">CHARACTERS</a>
+            <a href="#timeline">TIMELINE</a>
+            <a href="#gallery">GALLERY</a>
+        </nav>
+
+    </header>
+
+
+    <!-- =========================
+         02. 메인 콘텐츠 영역
+    ========================== -->
+
+    <main>
+
+        <!-- 첫 번째 영화 소개 화면 -->
+        <section class="hero" id="film">
+
+           <!-- 메인 배경 이미지 -->
+            <img
+                src="./images/background%201.png"
+                alt="About Time 영화 이미지"
+                class="hero-image"
+            >
+
+            <!-- 이미지 하단에 겹쳐지는 검정 그라데이션 사각형 -->
+            <div class="hero-gradient"></div>
+
+
+            <!-- 이미지 위에 배치되는 전체 텍스트 영역 -->
+            <div class="hero-content">
+
+                <!-- 메인 어바웃타임 로고 -->
+                <h1 class="hero-title">
+                    about <strong>Time</strong>
+                </h1>
+
+                <!-- 노란색 세로선과 영화 설명 영역 -->
+                <div class="hero-description">
+
+                    <!-- 영화 소개 문구 -->
+                    <p class="subtitle">
+                        A JOURNEY THROUGH TIME,
+                        <strong>LOVE &amp; LIFE.</strong>
+                    </p>
+
+                    <!-- 감독 이름 -->
+                    <p class="director">
+                        Director : Richard Curtis
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =========================
+        03. STORY 섹션
+        첫 화면 아래에 바로 이어지는 두 번째 화면
+        ========================= -->
+        <section class="story-section" id="story">
+
+            <!-- 제목 영역 -->
+            <div class="story-heading">
+
+                <!-- 왼쪽 점 그룹 -->
+                <div class="dot-group">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+
+                <!-- 가운데 제목 -->
+                <h2 class="story-title">
+                    Tim’s journey <strong>Through Time</strong>
+                </h2>
+
+                <!-- 오른쪽 점 그룹 -->
+                <div class="dot-group">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+
+            </div>
+
+            <!-- 스토리 전체 레이아웃 -->
+            <div class="story-layout">
+
+                <!-- 왼쪽 텍스트 카드들 -->
+                <div class="story-side left-side">
+
+                    <div class="story-card card-left top-card">
+                        <div class="story-card-glass">
+                            <p>
+                                At the age of 21, Tim discovers that the men in his
+                                family have the extraordinary ability to travel
+                                through time.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="story-card card-left bottom-card">
+                        <div class="story-card-glass">
+                            <p>
+                                With this gift, he tries to change his past,
+                                find love, and create a perfect life.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- 가운데 포스터 -->
+                <div class="story-poster-wrap">
+
+                    <!-- 포스터 뒤 노란 배경 -->
+                    <div class="poster-yellow-bg"></div>
+
+                    <!-- 유리질감 느낌 박스 -->
+                    <div class="poster-glass-frame">
+                        <img src="./images/poster1.png" alt="About Time Poster" class="story-poster">
+                    </div>
+
+                </div>
+
+                <!-- 오른쪽 텍스트 카드들 -->
+                <div class="story-side right-side">
+
+                    <div class="story-card card-right top-card">
+                        <div class="story-card-glass">
+                            <p>
+                                But as time goes by, he begins to realize that not
+                                every moment needs to be changed.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="story-card card-right bottom-card">
+                        <div class="story-card-glass">
+                            <p>
+                                Through love, family, and loss, Tim realizes
+                                that true happiness comes from appreciating
+                                the beauty of everyday moments.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+        <!-- =================================
+        04. 영화 평점 영역
+        ================================== -->
+
+        <section class="rating-section" id="rating">
+
+            <!-- IMDb 평점 -->
+            <label class="rating-item imdb">
+
+                <!-- 클릭할 때 상태가 바뀌는 체크박스 -->
+                <input type="checkbox" class="rating-toggle"
+                    aria-label="IMDb 평점 원형 채우기">
+
+                <!-- 평점 숫자 -->
+                <p class="rating-score">7.8/10</p>
+
+                <!-- 직접 만든 원형 20개 -->
+                <div class="rating-dots" aria-hidden="true">
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </div>
+
+                <!-- 평점 종류 -->
+                <p class="rating-name">IMDb Rating</p>
+
+            </label>
+
+
+            <!-- 로튼 토마토 평론가 평점 -->
+            <label class="rating-item critics">
+
+                <input type="checkbox" class="rating-toggle"
+                    aria-label="평론가 평점 원형 채우기">
+
+                <p class="rating-score">71%</p>
+
+                <!-- 직접 만든 원형 20개 -->
+                <div class="rating-dots" aria-hidden="true">
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </div>
+
+                <p class="rating-name">
+                    Rotten Tomatoes Critics
+                </p>
+
+            </label>
+
+
+            <!-- 로튼 토마토 관객 평점 -->
+            <label class="rating-item audience">
+
+                <input type="checkbox" class="rating-toggle"
+                    aria-label="관객 평점 원형 채우기">
+
+                <p class="rating-score">82 %</p>
+
+                <!-- 직접 만든 원형 20개 -->
+                <div class="rating-dots" aria-hidden="true">
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </div>
+
+                <p class="rating-name">
+                    Rotten Tomatoes Audience
+                </p>
+
+            </label>
+
+        </section>
+        <!-- =================================
+        05. STILL CUT / GALLERY 섹션
+        ================================== -->
+        <section class="stillcut-section" id="gallery">
+
+            <!-- 시계 바늘 영역 -->
+            <div class="clock-overlay">
+
+                <!-- 중심 노란 원 -->
+                <div class="clock-center"></div>
+
+                <!-- 시계 바늘 -->
+                <div class="clock-hand hour-hand"></div>
+                <div class="clock-hand minute-hand"></div>
+                <div class="clock-hand second-hand"></div>
+            </div>
+
+            <!-- 전체 이미지 레이아웃 -->
+            <div class="stillcut-layout">
+
+                <!-- 첫 번째 줄 -->
+                <div class="stillcut-row row-top">
+                    <div class="stillcut-card top-left">
+                        <img src="./images/stilcut1.png" alt="Still cut 1">
+                    </div>
+
+                    <div class="stillcut-card top-right">
+                        <img src="./images/stilcut2.png" alt="Still cut 2">
+                    </div>
+                </div>
+
+                <!-- 두 번째 줄 -->
+                <div class="stillcut-row row-middle">
+                    <div class="stillcut-card middle-1">
+                        <img src="./images/stilcut3.png" alt="Still cut 3">
+                    </div>
+
+                    <div class="stillcut-card middle-2">
+                        <img src="./images/stilcut4.png" alt="Still cut 4">
+                    </div>
+
+                    <div class="stillcut-card middle-3">
+                        <img src="./images/stilcut5.png" alt="Still cut 5">
+                    </div>
+                </div>
+
+                <!-- 세 번째 줄 -->
+                <div class="stillcut-row row-bottom">
+                    <div class="stillcut-card bottom-left">
+                        <img src="./images/stilcut6.png" alt="Still cut 6">
+                    </div>
+
+                    <div class="stillcut-card bottom-right">
+                        <img src="./images/stilcut7.png" alt="Still cut 7">
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+        <!-- =================================
+        06. INTRODUCTION 섹션
+        ================================== -->
+        <section class="intro-section" id="timeline">
+
+            <!-- 위 화면의 노란 배경이 자연스럽게 이어지도록 하는 상단 그라데이션 -->
+            <div class="intro-top-blend"></div>
+
+            <!-- 배경 이미지 -->
+            <img
+                src="./images/background2.png"
+                alt="About Time introduction background"
+                class="intro-bg"
+            >
+
+            <!-- 위아래 그라데이션 오버레이 -->
+            <div class="intro-bg-gradient top-gradient"></div>
+            <div class="intro-bg-gradient bottom-gradient"></div>
+
+            <!-- 상단 제목 + 점선 -->
+            <div class="intro-heading">
+
+                <div class="intro-dots-line">
+                    <span></span><span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span>
+                </div>
+
+                <h2 class="intro-title">
+                    intro<strong>duction</strong>
+                </h2>
+
+                <div class="intro-dots-line">
+                    <span></span><span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span>
+                </div>
+
+            </div>
+
+            <!-- 본문 영역 -->
+            <div class="intro-content">
+
+                <!-- 왼쪽 텍스트 -->
+                <div class="intro-text intro-text-left top-left-text">
+                    <p>
+                        At the age of 21, Tim Lake discovers that
+                        the men in his family can travel through
+                        time.
+                    </p>
+                </div>
+
+                <!-- 오른쪽 텍스트 -->
+                <div class="intro-text intro-text-right top-right-text">
+                    <p>
+                        Hoping to create a better life,
+                        he uses this gift to find love and build a
+                        happy future with Mary. But through love,
+                        family, and loss, Tim learns that time travel
+                        cannot change everything.
+                    </p>
+                </div>
+
+                <!-- 하단 왼쪽 텍스트 -->
+                <div class="intro-text intro-text-left bottom-left-text">
+                    <p>
+                        He eventually realizes that true happiness
+                        lies not in changing the past, but in appreciating
+                        every ordinary moment.
+                    </p>
+                </div>
+
+                <!-- 시계형 원형 그룹 -->
+                <div class="intro-clock">
+
+                    <!-- 24개 점 -->
+                    <div class="intro-clock-dots">
+                        <span class="clock-dot"></span>
+                        <span class="clock-dot"></span>
+                        <span class="clock-dot"></span>
+                        <span class="clock-dot"></span>
+                        <span class="clock-dot"></span>
+                        <span class="clock-dot"></span>
+                        <span class="clock-dot"></span>
+                        <span class="clock-dot"></span>
+                        <span class="clock-dot"></span>
+                        <span class="clock-dot"></span>
+                        <span class="clock-dot"></span>
+                        <span class="clock-dot"></span>
+                        <span class="clock-dot"></span>
+                        <span class="clock-dot"></span>
+                        <span class="clock-dot"></span>
+                        <span class="clock-dot"></span>
+                        <span class="clock-dot"></span>
+                        <span class="clock-dot"></span>
+                        <span class="clock-dot"></span>
+                        <span class="clock-dot"></span>
+                        <span class="clock-dot"></span>
+                        <span class="clock-dot"></span>
+                        <span class="clock-dot"></span>
+                        <span class="clock-dot"></span>
+                    </div>
+
+                    <!-- 시계 숫자 -->
+                    <span class="clock-number number-12">12</span>
+                    <span class="clock-number number-3">3</span>
+                    <span class="clock-number number-6">6</span>
+                    <span class="clock-number number-9">9</span>
+
+                    <!-- 시계 바늘 -->
+                    <div class="intro-clock-hands">
+                        <div class="intro-hand hand-hour"></div>
+                        <div class="intro-hand hand-minute"></div>
+                        <div class="intro-hand hand-second"></div>
+                        <div class="intro-clock-center"></div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =====================================
+        CHARACTERS 등장인물 소개 영역
+        ===================================== -->
+
+        <section class="character-section" id="characters">
+
+            <!-- 현재 선택된 인물을 기억하는 라디오 버튼 -->
+            <!-- checked는 처음 화면에 TIM이 나오도록 설정 -->
+
+            <input type="radio" name="character"
+                id="char-charlotte" aria-label="Charlotte">
+
+            <input type="radio" name="character"
+                id="char-mary" aria-label="Mary">
+
+            <input type="radio" name="character"
+                id="char-tim" aria-label="Tim Lake" checked>
+
+            <input type="radio" name="character"
+                id="char-james" aria-label="James">
+
+            <input type="radio" name="character"
+                id="char-kitkat" aria-label="Kit Kat">
+
+
+            <!-- 이미지와 텍스트 전체 배치 영역 -->
+            <div class="character-stage">
+
+
+                <!-- 등장인물 이미지 5개 -->
+
+                <!-- 첫 번째 : CHARLOTTE -->
+                <label for="char-charlotte"
+                    class="character-card charlotte-card">
+
+                    <img src="./images/chalotte.png" alt="Charlotte">
+
+                </label>
+
+
+                <!-- 두 번째 : MARY -->
+                <label for="char-mary"
+                    class="character-card mary-card">
+
+                    <img src="./images/mary.png" alt="Mary">
+
+                </label>
+
+
+                <!-- 세 번째 : TIM -->
+                <label for="char-tim"
+                    class="character-card tim-card">
+
+                    <img src="./images/tim.png" alt="Tim Lake">
+
+                </label>
+
+
+                <!-- 네 번째 : JAMES -->
+                <label for="char-james"
+                    class="character-card james-card">
+
+                    <img src="./images/james.png" alt="James">
+
+                </label>
+
+
+                <!-- 다섯 번째 : KIT KAT -->
+                <label for="char-kitkat"
+                    class="character-card kitkat-card">
+
+                    <img src="./images/kitkat.png" alt="Kit Kat">
+
+                </label>
+
+
+                <!-- =================================
+                    등장인물 이름 및 배우 이름
+                ================================== -->
+
+                <div class="character-title charlotte-title">
+                    <h2>CHAR<strong>LOTTE</strong></h2>
+                    <p>Margot <strong>Robbie</strong></p>
+                </div>
+
+                <div class="character-title mary-title">
+                    <h2>MA<strong>RY</strong></h2>
+                    <p>Rachel <strong>McAdams</strong></p>
+                </div>
+
+                <div class="character-title tim-title">
+                    <h2>TIM <strong>LAKE</strong></h2>
+                    <p>Domhnall <strong>Gleeson</strong></p>
+                </div>
+
+                <div class="character-title james-title">
+                    <h2>JA<strong>MES</strong></h2>
+                    <p>Bill <strong>Nighy</strong></p>
+                </div>
+
+                <div class="character-title kitkat-title">
+                    <h2>KIT <strong>KAT</strong></h2>
+                    <p>Lydia <strong>Wilson</strong></p>
+                </div>
+
+
+                <!-- =================================
+                    오른쪽 노란색 시계 버튼
+                    클릭하면 다음 인물로 이동
+                ================================== -->
+
+                <label for="char-mary"
+                    class="character-next next-charlotte">
+                    <span class="mini-clock-center"></span>
+                </label>
+
+                <label for="char-tim"
+                    class="character-next next-mary">
+                    <span class="mini-clock-center"></span>
+                </label>
+
+                <label for="char-james"
+                    class="character-next next-tim">
+                    <span class="mini-clock-center"></span>
+                </label>
+
+                <label for="char-kitkat"
+                    class="character-next next-james">
+                    <span class="mini-clock-center"></span>
+                </label>
+
+                <label for="char-charlotte"
+                    class="character-next next-kitkat">
+                    <span class="mini-clock-center"></span>
+                </label>
+
+            </div>
+
+        </section>
+        <!-- =================================
+        07. RELATIONSHIPS 섹션
+        ================================== -->
+        <section class="relationship-section" id="relationships">
+
+            <!-- 상단 제목 -->
+            <div class="relationship-heading">
+
+                <div class="relationship-dots-line">
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span>
+                </div>
+
+                <h2 class="relationship-title">
+                    Relation<strong>ships</strong>
+                </h2>
+
+                <div class="relationship-dots-line">
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span>
+                </div>
+
+            </div>
+
+            <!-- 전체 내용 영역 -->
+            <div class="relationship-content">
+
+                <!-- 노란 배경 사각형 -->
+                <div class="relationship-highlight"></div>
+
+                <!-- 시계 오브제 -->
+                <div class="relationship-clock">
+                    <div class="relationship-clock-hand hand-a"></div>
+                    <div class="relationship-clock-hand hand-b"></div>
+                    <div class="relationship-clock-hand hand-c"></div>
+                    <div class="relationship-clock-center"></div>
+                </div>
+
+                <!-- 관계 제목 -->
+                <div class="relationship-label">
+                    Tim &amp; Mary
+                </div>
+
+                <!-- 점선 경로 -->
+                <div class="relationship-path path-top-horizontal"></div>
+                <div class="relationship-path path-top-curve"></div>
+                <div class="relationship-path path-top-right-vertical"></div>
+                <div class="relationship-path path-bottom-left-horizontal"></div>
+                <div class="relationship-path path-bottom-left-curve"></div>
+                <div class="relationship-path path-bottom-left-vertical"></div>
+
+                <!-- 연결 점 -->
+                <div class="relationship-node node-top-left yellow"></div>
+                <div class="relationship-node node-top-right white"></div>
+                <div class="relationship-node node-bottom-left white"></div>
+
+                <!-- 위쪽 사진 -->
+                <div class="relationship-photo photo-top">
+                    <img src="./images/tim&mary1.png" alt="Tim and Mary scene 1">
+                </div>
+
+                <!-- 아래쪽 사진 -->
+                <div class="relationship-photo photo-bottom">
+                    <img src="./images/Tim &mary2.png" alt="Tim and Mary scene 2">
+                </div>
+
+                <!-- 오른쪽 설명 -->
+                <div class="relationship-text text-right">
+                    <p>
+                        At 21, Tim discovers his family's ability to
+                        travel through time. After moving to
+                        London, he meets Mary and falls in love.
+                    </p>
+                </div>
+
+                <!-- 왼쪽 아래 설명 -->
+                <div class="relationship-text text-left-bottom">
+                    <p>
+                        Through countless journeys into the past,
+                        he tries to create the perfect love story.
+                        <br><br>
+                        But eventually, he learns that true love is
+                        not about changing every moment, but
+                        about embracing life together.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- =====================================
+        RELATIONSHIPS 추가 영역
+        두 관계 소개 화면에 하나의 배경 적용
+        ===================================== -->
+
+        <section class="relationship-section relationship-more">
+
+
+            <!-- =================================
+                01. TIM & JAMES
+            ================================== -->
+
+            <article class="relationship-content">
+
+                <!-- 뒤쪽 노란색 시계 그래픽 -->
+                <div class="relationship-highlight"></div>
+
+                <!-- 회전하는 시계바늘과 중심 원 -->
+                <div class="relationship-clock">
+                    <div class="relationship-clock-hand hand-a"></div>
+                    <div class="relationship-clock-hand hand-b"></div>
+                    <div class="relationship-clock-hand hand-c"></div>
+                    <div class="relationship-clock-center"></div>
+                </div>
+
+                <!-- 관계 제목 -->
+                <h3 class="relationship-label">
+                    Tim <strong>&amp;</strong> JAMES
+                </h3>
+
+                <!-- 오른쪽으로 이어지는 점선 -->
+                <div class="relationship-path path-top-horizontal"></div>
+
+                <!-- 왼쪽 아래로 이어지는 점선 -->
+                <div class="relationship-path path-bottom-left-horizontal"></div>
+
+                <!-- 점선 끝에 위치하는 흰색 원형 -->
+                <div class="relationship-node node-top-right white"></div>
+                <div class="relationship-node node-bottom-left white"></div>
+
+                <!-- 위쪽 사진 -->
+                <div class="relationship-photo photo-top">
+                    <img src="./images/tim&james1.png"
+                        alt="Tim and James walking">
+                </div>
+
+                <!-- 아래쪽 사진 -->
+                <div class="relationship-photo photo-bottom">
+                    <img src="./images/tim&james2.png"
+                        alt="Tim and James at the beach">
+                </div>
+
+                <!-- 오른쪽 설명 -->
+                <div class="relationship-text text-right">
+                    <p>
+                        Tim shares a special bond with his father,
+                        James, who teaches him the secrets of
+                        time travel and the meaning of life.
+                    </p>
+                </div>
+
+                <!-- 왼쪽 아래 설명 -->
+                <div class="relationship-text text-left-bottom">
+                    <p>
+                        Through their conversations and journeys
+                        into the past, they build countless precious
+                        memories.
+                    </p>
+
+                    <br>
+
+                    <p>
+                        But Tim realizes that he cannot prevent
+                        every goodbye, even through time,
+                        and learns that love lasts beyond loss and
+                        separation.
+                    </p>
+                </div>
+
+            </article>
+
+
+
+            <!-- =================================
+            02. TIM & KIT KAT
+            ================================== -->
+
+            <article class="relationship-content">
+
+                <!-- 뒤쪽 노란색 시계 그래픽 -->
+                <div class="relationship-highlight"></div>
+
+                <!-- 회전하는 시계바늘과 중심 원 -->
+                <div class="relationship-clock">
+                    <div class="relationship-clock-hand hand-a"></div>
+                    <div class="relationship-clock-hand hand-b"></div>
+                    <div class="relationship-clock-hand hand-c"></div>
+                    <div class="relationship-clock-center"></div>
+                </div>
+
+                <!-- 관계 제목 -->
+                <h3 class="relationship-label">
+                    Tim <strong>&amp;</strong> Kit KAT
+                </h3>
+
+                <!-- 오른쪽 점선 -->
+                <div class="relationship-path path-top-horizontal"></div>
+
+                <!-- 왼쪽 아래 점선 -->
+                <div class="relationship-path path-bottom-left-horizontal"></div>
+
+                <!-- 흰색 연결 원형 -->
+                <div class="relationship-node node-top-right white"></div>
+                <div class="relationship-node node-bottom-left white"></div>
+
+                <!-- 위쪽 사진 -->
+                <div class="relationship-photo photo-top">
+                    <img src="./images/tim&kitkat1.png"
+                        alt="Tim and Kit Kat scene 1">
+                </div>
+
+                <!-- 아래쪽 사진 -->
+                <div class="relationship-photo photo-bottom">
+                    <img src="./images/tim&kitkat2.png"
+                        alt="Tim and Kit Kat scene 2">
+                </div>
+
+                <!-- 오른쪽 설명 -->
+                <div class="relationship-text text-right">
+                    <p>
+                        Tim and Kit Kat are siblings who share a
+                        close, loving, and playful relationship.
+                    </p>
+                </div>
+
+                <!-- 왼쪽 아래 설명 -->
+                <div class="relationship-text text-left-bottom">
+                    <p>
+                        Tim realizes that even with the power to
+                        travel through time, he cannot prevent
+                        every goodbye or change everything in life.
+                    </p>
+
+                    <br>
+
+                    <p>
+                        Through his father, he learns to accept loss
+                        and that true love never fades.
+                    </p>
+                </div>
+
+            </article>
+
+        </section>
+        <!-- =====================================
+        TIMELINE / Tim’s journey Through Time
+        ===================================== -->
+        <section class="time-journey-section" id="timeline">
+
+            <!-- 위쪽 자연스러운 노란 그라데이션 -->
+            <div class="time-journey-top-blend"></div>
+
+            <!-- 제목 -->
+            <div class="time-journey-heading">
+
+                <div class="time-journey-heading-dots">
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span>
+                </div>
+
+                <h2 class="time-journey-title">
+                    Tim’s journey <strong>Through Time</strong>
+                </h2>
+
+                <div class="time-journey-heading-dots">
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span><span></span>
+                    <span></span><span></span><span></span><span></span>
+                </div>
+
+            </div>
+
+            <!-- 메인 스테이지 -->
+            <div class="time-journey-stage">
+
+                <!-- 24개 노란 도트 원 -->
+                <div class="time-orbit-dots">
+                    <span style="--i:0"></span>
+                    <span style="--i:1"></span>
+                    <span style="--i:2"></span>
+                    <span style="--i:3"></span>
+                    <span style="--i:4"></span>
+                    <span style="--i:5"></span>
+                    <span style="--i:6"></span>
+                    <span style="--i:7"></span>
+                    <span style="--i:8"></span>
+                    <span style="--i:9"></span>
+                    <span style="--i:10"></span>
+                    <span style="--i:11"></span>
+                    <span style="--i:12"></span>
+                    <span style="--i:13"></span>
+                    <span style="--i:14"></span>
+                    <span style="--i:15"></span>
+                    <span style="--i:16"></span>
+                    <span style="--i:17"></span>
+                    <span style="--i:18"></span>
+                    <span style="--i:19"></span>
+                    <span style="--i:20"></span>
+                    <span style="--i:21"></span>
+                    <span style="--i:22"></span>
+                    <span style="--i:23"></span>
+                </div>
+
+                <!-- 12 / 6 숫자 -->
+                <div class="time-orbit-number number-12">12</div>
+                <div class="time-orbit-number number-6">6</div>
+
+                <!-- 사진 공전 그룹 -->
+                <div class="time-photo-orbit">
+
+                    <!-- 1. 맨 위 -->
+                    <div class="time-slot slot-1">
+                        <div class="time-card">
+                            <img src="./images/time 1.png" alt="Time scene 1">
+                        </div>
+                    </div>
+
+                    <!-- 2. 두번째 줄 왼쪽 -->
+                    <div class="time-slot slot-2">
+                        <div class="time-card">
+                            <img src="./images/time 2.png" alt="Time scene 2">
+                        </div>
+                    </div>
+
+                    <!-- 3. 두번째 줄 오른쪽 -->
+                    <div class="time-slot slot-3">
+                        <div class="time-card">
+                            <img src="./images/time 5.png" alt="Time scene 5">
+                        </div>
+                    </div>
+
+                    <!-- 4. 세번째 줄 왼쪽 -->
+                    <div class="time-slot slot-4">
+                        <div class="time-card">
+                            <img src="./images/time 3.png" alt="Time scene 3">
+                        </div>
+                    </div>
+
+                    <!-- 5. 세번째 줄 오른쪽 -->
+                    <div class="time-slot slot-5">
+                        <div class="time-card">
+                            <img src="./images/time 4.png" alt="Time scene 4">
+                        </div>
+                    </div>
+
+                    <!-- 6. 마지막 아래 -->
+                    <div class="time-slot slot-6">
+                        <div class="time-card">
+                            <img src="./images/time 5.png" alt="Time scene 5 again">
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+        <!-- =====================================
+        TIMELINE DETAIL 01
+        ===================================== -->
+        <section class="timeline-detail-section timeline-detail-last">
+
+            <!-- 상단 텍스트 영역 -->
+            <div class="timeline-detail-header">
+                <div class="timeline-detail-left">
+                    <h3>The discovery</h3>
+                </div>
+
+                <div class="timeline-detail-right">
+                    <h4>시간여행의 비밀</h4>
+                    <p>
+                        21살이 된 팀은 아버지 제임스에게 집안 남자들에게
+                        과거로 돌아가는 능력이 있다는 사실을 듣는다.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 이미지 메인 영역 -->
+            <div class="timeline-detail-visual">
+
+                <!-- 메인 이미지 -->
+                <img src="./images/discovery.png" alt="The discovery scene">
+
+                <!-- 위쪽 검정 그라데이션 -->
+                <div class="timeline-detail-top-fade"></div>
+
+                <!-- 아래쪽 노란 그라데이션 -->
+                <div class="timeline-detail-bottom-glow"></div>
+
+                <!-- 장식용 노란 도트 -->
+                <span class="timeline-dot dot-1"></span>
+                <span class="timeline-dot dot-2"></span>
+                <span class="timeline-dot dot-3"></span>
+                <span class="timeline-dot dot-4"></span>
+                <span class="timeline-dot dot-5"></span>
+                <span class="timeline-dot dot-6"></span>
+                <span class="timeline-dot dot-7"></span>
+                <span class="timeline-dot dot-8"></span>
+                <span class="timeline-dot dot-9"></span>
+                <span class="timeline-dot dot-10"></span>
+                <span class="timeline-dot dot-11"></span>
+                <span class="timeline-dot dot-12"></span>
+
+                <!-- 숫자 -->
+                <span class="timeline-num num-6">6</span>
+            </div>
+        </section>
+
+        <!-- =====================================
+        마지막 영화 정보 섹션
+        ===================================== -->
+
+        <section class="film-end-section">
+
+            <!-- 상단 노란색 그라데이션 -->
+            <div class="film-end-gradient"></div>
+
+            <!-- 기울어진 유리 질감 카드 -->
+            <div class="film-end-glass">
+
+                <!-- 어바웃타임 로고 -->
+                <h2 class="film-end-logo">
+                    about <strong>Time</strong>
+                </h2>
+
+                <!-- 검은색 시계 -->
+                <div class="film-end-clock">
+
+                    <!-- 시침 -->
+                    <span class="film-end-hand end-hour"></span>
+
+                    <!-- 분침 -->
+                    <span class="film-end-hand end-minute"></span>
+
+                    <!-- 초침 -->
+                    <span class="film-end-hand end-second"></span>
+
+                    <!-- 시계 중심 원 -->
+                    <span class="film-end-clock-center"></span>
+
+                </div>
+
+            </div>
+
+
+            <!-- 영화 기본 정보 -->
+
+            <dl class="film-end-info">
+
+                <dt>Genre</dt>
+                <dd>Romance, Comedy, Drama, Fantasy</dd>
+
+                <dt>Running Time</dt>
+                <dd>123 Minutes</dd>
+
+                <dt>Release Year</dt>
+                <dd>2013</dd>
+
+                <dt>Country of Origin</dt>
+                <dd>United Kingdom</dd>
+
+                <dt>Director</dt>
+                <dd>Richard Curtis</dd>
+
+                <dt>Original Language</dt>
+                <dd>English</dd>
+
+            </dl>
+
+        </section>
+
+
+
+
+                <!-- 이후 CHARACTERS 영역 추가 예정 -->
+
+                <!-- 이후 TIMELINE 영역 추가 예정 -->
+
+                <!-- 이후 GALLERY 영역 추가 예정 -->
+
+            </main>
+
+</body>
+
+</html>

@@ -1,0 +1,60 @@
+/* =====================================
+   common.css
+   공통 컬러·서체 변수, 기본 글꼴과 페이지 설정
+===================================== */
+/* =====================================
+   01. 공통 디자인 변수 설정
+
+   피그마의 컬러 스타일, 텍스트 스타일처럼
+   반복해서 사용하는 값을 미리 지정하는 영역
+===================================== */
+
+:root {
+
+    /* 기본 색상 */
+    --yellow: #dfff00;
+    --white: #ffffff;
+    --black: #000000;
+
+    /* 전체 웹사이트에 사용할 아방가르드 서체 */
+    --font-main: itc-avant-garde-gothic-pro, sans-serif;
+
+    /* 서체 굵기 */
+    --font-book: 300;
+    --font-demi: 600;
+
+    /* 화면 좌우 여백 */
+    --side-margin: 5.8%;
+
+    /* 헤더 높이 */
+    --header-height: 52px;
+}
+
+html {
+
+    /* 메뉴 클릭 시 부드럽게 스크롤 이동 */
+    scroll-behavior: smooth;
+
+    /* 이동한 콘텐츠가 고정 헤더에 가려지지 않게 함 */
+    scroll-padding-top: var(--header-height);
+}
+
+body {
+
+    /* 웹사이트 전체 배경색 */
+    background-color: var(--black);
+
+    /* 기본 글씨 색상 */
+    color: var(--white);
+
+    /* 기본 서체 및 굵기 */
+    font-family: var(--font-main);
+    font-weight: var(--font-book);
+    font-style: normal;
+}
+
+/* 강조하는 글씨는 Demi 서체 사용 */
+strong {
+    font-weight: var(--font-demi);
+}
+

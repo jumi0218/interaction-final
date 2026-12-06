@@ -1,0 +1,2986 @@
+/* =====================================
+   component.css
+   카드, 포스터, 버튼, 시계, 점선, 사진 캐러셀 등 개별 디자인
+===================================== */
+/* -------------------------------------
+   03-1. 헤더 왼쪽 로고
+------------------------------------- */
+
+.header-logo {
+
+    /* 아방가르드 Book */
+    font-family: var(--font-main);
+    font-weight: var(--font-book);
+
+    /* 글씨 크기 */
+    font-size: 26px;
+
+    /* 형광 노란색 */
+    color: var(--yellow);
+
+    /* 글자 사이 간격 */
+    letter-spacing: -1.2px;
+
+    /* 줄 높이 */
+    line-height: 1;
+
+    /* 로고가 두 줄로 나뉘지 않도록 설정 */
+    white-space: nowrap;
+}
+
+/* 로고에서 Time에만 Demi 적용 */
+.header-logo strong {
+    font-weight: var(--font-demi);
+}
+
+.navigation a {
+
+    /* 메뉴 글씨 서체 및 크기 */
+    font-family: var(--font-main);
+    font-weight: var(--font-demi);
+    font-size: 14px;
+
+    /* 메뉴 글씨 색상 */
+    color: var(--white);
+
+    /* 반투명 검정색 버튼 배경 */
+    background-color: rgba(0, 0, 0, 0.18);
+
+    /* 버튼 내부 여백 : 상하 5px, 좌우 13px */
+    padding: 5px 13px;
+
+    /* 버튼 모서리를 둥글게 설정 */
+    border-radius: 30px;
+
+    /* 줄 높이 */
+    line-height: 1;
+
+    /* 메뉴 이름이 줄바꿈되지 않도록 설정 */
+    white-space: nowrap;
+
+    /* 마우스를 올렸을 때 부드럽게 색상 변화 */
+    transition: background-color 0.3s,
+                color 0.3s;
+}
+
+/* 메뉴에 마우스를 올렸을 때 */
+.navigation a:hover {
+    background-color: var(--yellow);
+    color: var(--black);
+}
+
+/* -------------------------------------
+   04-1. 메인 배경 이미지
+------------------------------------- */
+
+.hero-image {
+
+    /* 메인 화면의 왼쪽 상단부터 배치 */
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    /* 메인 화면 전체를 채우도록 설정 */
+    width: 100%;
+    height: 100%;
+
+    /* 이미지 비율을 유지하면서 화면 채우기 */
+    object-fit: cover;
+
+    /* 이미지 중앙을 기준으로 배치 */
+    object-position: center;
+
+    /* 가장 뒤쪽 레이어 */
+    z-index: 0;
+}
+
+/* -------------------------------------
+   04-2. 하단 검정 그라데이션
+------------------------------------- */
+
+.hero-gradient {
+
+    /* 이미지 위에 사각형처럼 겹쳐서 배치 */
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    /* 그라데이션 사각형 크기 */
+    width: 100%;
+    height: 25%;
+
+    /* 아래쪽 검정색 100%에서 위쪽 투명도 0% */
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 1) 0%,
+        rgba(0, 0, 0, 0) 100%
+    );
+
+    /* 이미지보다 앞쪽 레이어 */
+    z-index: 1;
+
+    /* 마우스 클릭을 방해하지 않도록 설정 */
+    pointer-events: none;
+}
+
+/* -------------------------------------
+   05-1. 메인 어바웃타임 로고
+------------------------------------- */
+
+.hero-title {
+
+    /* 아방가르드 Book 서체 */
+    font-family: var(--font-main);
+    font-weight: var(--font-book);
+
+    /* 화면 너비에 비례하여 글씨 크기 설정 */
+    font-size: 7.6vw;
+
+    /* 줄 높이 */
+    line-height: 1.05;
+
+    /* 글자 사이 간격 */
+    letter-spacing: -0.045em;
+
+    /* 글씨 색상 */
+    color: var(--white);
+
+    /* 아래 설명 영역과의 간격 */
+    margin-bottom: 20px;
+}
+
+/* Time에만 아방가르드 Demi 적용 */
+.hero-title strong {
+    font-weight: var(--font-demi);
+      /* Time 글자 사이 간격 조절 */
+    letter-spacing: 0.01em;
+}
+
+/* -------------------------------------
+   05-2. 영화 설명 영역
+------------------------------------- */
+
+.hero-description {
+
+    /* 왼쪽 노란색 세로선 */
+    border-left: 4px solid var(--yellow);
+
+    /* 노란색 선과 글씨 사이 간격 */
+    padding-left: 21px;
+
+    /* 설명 글씨를 세로로 배치 */
+    display: flex;
+    flex-direction: column;
+
+    /* 두 줄의 텍스트 사이 간격 */
+    gap: 8px;
+}
+
+/* -------------------------------------
+   05-3. 영화 소개 문구
+------------------------------------- */
+
+.subtitle {
+
+    /* 아방가르드 Book 서체 */
+    font-family: var(--font-main);
+    font-weight: var(--font-book);
+
+    /* 화면 너비에 비례하는 글씨 크기 */
+    font-size: 1.43vw;
+
+    /* 줄 높이 및 자간 */
+    line-height: 1.2;
+    letter-spacing: -0.05em;
+}
+
+/* LOVE & LIFE 부분만 Demi 서체 */
+.subtitle strong {
+    font-weight: var(--font-demi);
+}
+
+/* -------------------------------------
+   05-4. 감독 이름
+------------------------------------- */
+
+.director {
+
+    /* 아방가르드 Book 서체 */
+    font-family: var(--font-main);
+    font-weight: var(--font-book);
+
+    /* 글씨 크기 */
+    font-size: 13px;
+
+    /* 줄 높이 및 자간 */
+    line-height: 1;
+    letter-spacing: -0.04em;
+}
+
+/* STORY 메인 제목 */
+.story-title {
+    font-family: var(--font-main);
+    font-weight: var(--font-book);
+    font-size: 58px;
+    line-height: 1;
+    letter-spacing: -0.04em;
+    color: var(--white);
+    white-space: nowrap;
+}
+
+.story-title strong {
+    font-weight: var(--font-demi);
+}
+
+/* -------------------------------------
+   06-3. 카드 공통
+------------------------------------- */
+
+.story-card {
+    position: relative;
+    width: 100%;
+}
+
+/* 카드 뒤쪽 노란색 배경 */
+.story-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(223, 255, 0, 0.75);
+    border-radius: 22px;
+    z-index: 0;
+}
+
+/* 왼쪽 카드 뒤 배경 기울기 */
+.card-left.top-card::before {
+    transform: skewX(-10deg) rotate(4deg) scale(1.03);
+}
+
+.card-left.bottom-card::before {
+    transform: skewX(-10deg) rotate(-4deg) scale(1.03);
+}
+
+/* 오른쪽 카드 뒤 배경 기울기 */
+.card-right.top-card::before {
+    transform: skewX(-10deg) rotate(-4deg) scale(1.03);
+}
+
+.card-right.bottom-card::before {
+    transform: skewX(-10deg) rotate(4deg) scale(1.03);
+}
+
+/* 앞쪽 유리질감 박스 */
+.story-card-glass {
+    position: relative;
+    z-index: 1;
+    background: rgba(44, 44, 44, 0.71);
+    border-radius: 22px;
+    padding: 26px 34px;
+    color: var(--white);
+
+    /* 유리질감 느낌 */
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    /* 가장자리 살짝 밝게 */
+    border: 1px solid rgba(255, 255, 255, 0.06);
+
+    /* 부드러운 그림자 */
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+}
+
+.story-card-glass p {
+    font-family: var(--font-main);
+    font-weight: var(--font-book);
+    font-size: 1.05vw;
+    line-height: 1.5;
+    letter-spacing: -0.01em;
+}
+
+/* 포스터 뒤 노란 배경 */
+.poster-yellow-bg {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(223, 255, 0, 0.38);
+    border-radius: 18px;
+    z-index: 0;
+}
+
+/* 포스터 감싸는 유리질감 프레임 */
+.poster-glass-frame {
+    position: relative;
+    z-index: 1;
+
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+
+    border-radius: 18px;
+    background: rgba(223, 255, 0, 0.16);
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(223, 255, 0, 0.18);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
+}
+
+/* 실제 포스터 이미지 */
+.story-poster {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 12px;
+}
+
+/* =====================================
+   평점 원형 순차적 애니메이션
+===================================== */
+
+/* 원형 하나가 색상을 변경하는 데 걸리는 시간 */
+.rating-dots span {
+    transition: background-color 0.08s ease;
+}
+
+/* 원형마다 0.08초씩 시간 차이를 줌 */
+/* 왼쪽부터 오른쪽으로 순차적으로 색상이 변경됨 */
+
+.rating-dots span:nth-child(1) {
+    transition-delay: 0.00s;
+}
+
+.rating-dots span:nth-child(2) {
+    transition-delay: 0.08s;
+}
+
+.rating-dots span:nth-child(3) {
+    transition-delay: 0.16s;
+}
+
+.rating-dots span:nth-child(4) {
+    transition-delay: 0.24s;
+}
+
+.rating-dots span:nth-child(5) {
+    transition-delay: 0.32s;
+}
+
+.rating-dots span:nth-child(6) {
+    transition-delay: 0.40s;
+}
+
+.rating-dots span:nth-child(7) {
+    transition-delay: 0.48s;
+}
+
+.rating-dots span:nth-child(8) {
+    transition-delay: 0.56s;
+}
+
+.rating-dots span:nth-child(9) {
+    transition-delay: 0.64s;
+}
+
+.rating-dots span:nth-child(10) {
+    transition-delay: 0.72s;
+}
+
+.rating-dots span:nth-child(11) {
+    transition-delay: 0.80s;
+}
+
+.rating-dots span:nth-child(12) {
+    transition-delay: 0.88s;
+}
+
+.rating-dots span:nth-child(13) {
+    transition-delay: 0.96s;
+}
+
+.rating-dots span:nth-child(14) {
+    transition-delay: 1.04s;
+}
+
+.rating-dots span:nth-child(15) {
+    transition-delay: 1.12s;
+}
+
+.rating-dots span:nth-child(16) {
+    transition-delay: 1.20s;
+}
+
+.rating-dots span:nth-child(17) {
+    transition-delay: 1.28s;
+}
+
+.rating-dots span:nth-child(18) {
+    transition-delay: 1.36s;
+}
+
+.rating-dots span:nth-child(19) {
+    transition-delay: 1.44s;
+}
+
+.rating-dots span:nth-child(20) {
+    transition-delay: 1.52s;
+}
+
+/* 개별 평점 그룹 */
+
+.rating-item {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 20.2vw;
+    cursor: pointer;
+}
+
+/* 평점 숫자 디자인 */
+
+.rating-score {
+    font-family: itc-avant-garde-gothic-pro, sans-serif;
+    font-weight: 300;
+    font-size: 5.8vw;
+    letter-spacing: 0.01em;
+    line-height: 1;
+    color: #ffffff;
+    margin-bottom: 2.8vw;
+    white-space: nowrap;
+}
+
+/* 체크박스 숨기기 */
+
+.rating-toggle {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+/* 키보드로 선택했을 때 표시 */
+
+.rating-toggle:focus-visible ~ .rating-score {
+    outline: 1px solid #dfff00;
+    outline-offset: 6px;
+}
+
+/* 원형들을 가로로 나열 */
+
+.rating-dots {
+    display: flex;
+    align-items: center;
+    gap: 0.3vw;
+    margin-bottom: 12px;
+}
+
+/* 각각의 원형 디자인 */
+
+.rating-dots span {
+    display: block;
+
+    /* 원형 크기 */
+    width: 0.73vw;
+    height: 0.73vw;
+
+    /* 완전한 원형 만들기 */
+    border-radius: 50%;
+
+    /* 처음에는 회색 */
+    background-color: #929292;
+
+    flex-shrink: 0;
+
+    /* 색상 변경 애니메이션 */
+    transition: background-color 0.08s ease;
+}
+
+/* 평점 아래 설명 글씨 */
+
+.rating-name {
+    font-family: itc-avant-garde-gothic-pro, sans-serif;
+    font-weight: 300;
+    font-size: 1.2vw;
+    letter-spacing: -0.01em;
+    line-height: 1.3;
+    color: #ffffff;
+    white-space: nowrap;
+}
+
+/* =====================================
+   클릭하면 원형이 노란색으로 변경
+===================================== */
+
+/* IMDb : 기존 디자인의 원형 배치 */
+
+.imdb .rating-toggle:checked ~ .rating-dots
+span:nth-child(n+2):nth-child(-n+9),
+
+.imdb .rating-toggle:checked ~ .rating-dots
+span:nth-child(n+12):nth-child(-n+19) {
+    background-color: #dfff00;
+}
+
+/* 평론가 평점 : 14개 채우기 */
+
+.critics .rating-toggle:checked ~ .rating-dots
+span:nth-child(-n+14) {
+    background-color: #dfff00;
+}
+
+/* 관객 평점 : 16개 채우기 */
+
+.audience .rating-toggle:checked ~ .rating-dots
+span:nth-child(-n+16) {
+    background-color: #dfff00;
+}
+
+/* =====================================
+   왼쪽부터 오른쪽으로 순차적 애니메이션
+===================================== */
+
+.rating-dots span:nth-child(1)  { transition-delay: 0.00s; }
+
+.rating-dots span:nth-child(2)  { transition-delay: 0.08s; }
+
+.rating-dots span:nth-child(3)  { transition-delay: 0.16s; }
+
+.rating-dots span:nth-child(4)  { transition-delay: 0.24s; }
+
+.rating-dots span:nth-child(5)  { transition-delay: 0.32s; }
+
+.rating-dots span:nth-child(6)  { transition-delay: 0.40s; }
+
+.rating-dots span:nth-child(7)  { transition-delay: 0.48s; }
+
+.rating-dots span:nth-child(8)  { transition-delay: 0.56s; }
+
+.rating-dots span:nth-child(9)  { transition-delay: 0.64s; }
+
+.rating-dots span:nth-child(10) { transition-delay: 0.72s; }
+
+.rating-dots span:nth-child(11) { transition-delay: 0.80s; }
+
+.rating-dots span:nth-child(12) { transition-delay: 0.88s; }
+
+.rating-dots span:nth-child(13) { transition-delay: 0.96s; }
+
+.rating-dots span:nth-child(14) { transition-delay: 1.04s; }
+
+.rating-dots span:nth-child(15) { transition-delay: 1.12s; }
+
+.rating-dots span:nth-child(16) { transition-delay: 1.20s; }
+
+.rating-dots span:nth-child(17) { transition-delay: 1.28s; }
+
+.rating-dots span:nth-child(18) { transition-delay: 1.36s; }
+
+.rating-dots span:nth-child(19) { transition-delay: 1.44s; }
+
+.rating-dots span:nth-child(20) { transition-delay: 1.52s; }
+
+/* 개별 이미지 박스 */
+.stillcut-card {
+    position: relative;
+    border-radius: 4px;
+    overflow: hidden;
+    background-color: rgba(0, 0, 0, 0.18);
+}
+
+/* 이미지 */
+.stillcut-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* =====================================
+   시계 오버레이 수정본
+   노란 원 중심에서 자연스럽게 바늘이 뻗도록 수정
+===================================== */
+
+.clock-overlay {
+    position: absolute;
+
+    /* 전체 gallery 섹션 기준 위치 */
+    top: 90px;
+    left: 52.3%;
+    transform: translateX(-50%);
+
+    width: 900px;
+    height: 420px;
+
+    z-index: 5;
+    pointer-events: none;
+}
+
+/* 중심 노란 원 */
+.clock-center {
+    position: absolute;
+
+    /* clock-overlay 안에서 중심점 위치 */
+    left: 50%;
+    top: 132px;
+    transform: translate(-50%, -50%);
+
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background-color: var(--yellow);
+
+    z-index: 10;
+}
+
+/* 모든 바늘 공통 */
+.clock-hand {
+    position: absolute;
+    left: 50%;
+    top: 132px;
+
+    /* 바늘 시작점을 중심 원에 맞춤 */
+    transform-origin: 50% 0%;
+
+    background-color: #ffffff;
+    border-radius: 999px;
+
+    z-index: 8;
+}
+
+/* 시침 - 오른쪽 위 짧은 바늘 */
+.hour-hand {
+    width: 6px;
+    height: 115px;
+
+    transform: translateX(-50%) rotate(25deg);
+    animation: hourSpin 18s linear infinite;
+}
+
+/* 분침 - 왼쪽 위 짧은 바늘 */
+.minute-hand {
+    width: 6px;
+    height: 125px;
+
+    transform: translateX(-50%) rotate(-42deg);
+    animation: minuteSpin 10s linear infinite;
+}
+
+/* 초침 - 아래 왼쪽으로 길게 뻗는 바늘 */
+.second-hand {
+    width: 1.5px;
+    height: 235px;
+
+    transform: translateX(-50%) rotate(196deg);
+    animation: secondSpin 4s linear infinite;
+}
+
+/* -------------------------------------
+   15-1. 위 섹션과 자연스럽게 이어지는 상단 그라데이션
+------------------------------------- */
+
+.intro-top-blend {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 145px;
+    background: linear-gradient(
+        to bottom,
+        rgba(223, 255, 0, 1) 0%,
+        rgba(223, 255, 0, 0) 100%
+    );
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* -------------------------------------
+   15-2. 배경 이미지
+------------------------------------- */
+
+.intro-bg {
+    position: absolute;
+    top: 90px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 1000px;
+    height: calc(100% - 120px);
+    object-fit: cover;
+    object-position: center;
+    z-index: 0;
+}
+
+/* 배경 위/아래 그라데이션 */
+.intro-bg-gradient {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 1000px;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.top-gradient {
+    top: 90px;
+    height: 160px;
+    background: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.82) 0%,
+        rgba(0, 0, 0, 0) 100%
+    );
+}
+
+.bottom-gradient {
+    bottom: 80px;
+    height: 180px;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.88) 0%,
+        rgba(0, 0, 0, 0) 100%
+    );
+}
+
+.intro-title {
+    font-family: var(--font-main);
+    font-weight: var(--font-book);
+    font-size: 32px;
+    line-height: 1;
+    color: #ffffff;
+    white-space: nowrap;
+}
+
+.intro-title strong {
+    font-weight: var(--font-demi);
+}
+
+.intro-dots-line {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.intro-dots-line span {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: var(--yellow);
+    flex-shrink: 0;
+}
+
+/* -------------------------------------
+   15-5. 텍스트 박스
+------------------------------------- */
+
+.intro-text {
+    position: absolute;
+    color: #ffffff;
+    font-family: var(--font-main);
+    font-weight: var(--font-book);
+    font-size: 16px;
+    line-height: 1.55;
+    letter-spacing: -0.02em;
+}
+
+.top-left-text {
+    top: 135px;
+    left: 70px;
+    width: 245px;
+}
+
+.top-right-text {
+    top: 205px;
+    right: 55px;
+    width: 255px;
+}
+
+.bottom-left-text {
+    bottom: 55px;
+    left: 120px;
+    width: 310px;
+}
+
+/* -------------------------------------
+   15-6. 시계형 원형 그룹
+------------------------------------- */
+
+.intro-clock {
+    position: absolute;
+    top: 130px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 330px;
+    height: 330px;
+}
+
+/* 24개 점을 담는 영역 */
+.intro-clock-dots {
+    position: absolute;
+    inset: 0;
+}
+
+/* 개별 점 기본 스타일 */
+.clock-dot {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 10px;
+    height: 10px;
+    margin-left: -5px;
+    margin-top: -5px;
+    border-radius: 50%;
+    background-color: var(--yellow);
+}
+
+/* 24개 점 각각 원형 배치 */
+.intro-clock-dots .clock-dot:nth-child(1)  { transform: rotate(0deg)   translateY(-160px); }
+
+.intro-clock-dots .clock-dot:nth-child(2)  { transform: rotate(15deg)  translateY(-160px); }
+
+.intro-clock-dots .clock-dot:nth-child(3)  { transform: rotate(30deg)  translateY(-160px); }
+
+.intro-clock-dots .clock-dot:nth-child(4)  { transform: rotate(45deg)  translateY(-160px); }
+
+.intro-clock-dots .clock-dot:nth-child(5)  { transform: rotate(60deg)  translateY(-160px); }
+
+.intro-clock-dots .clock-dot:nth-child(6)  { transform: rotate(75deg)  translateY(-160px); }
+
+.intro-clock-dots .clock-dot:nth-child(7)  { transform: rotate(90deg)  translateY(-160px); }
+
+.intro-clock-dots .clock-dot:nth-child(8)  { transform: rotate(105deg) translateY(-160px); }
+
+.intro-clock-dots .clock-dot:nth-child(9)  { transform: rotate(120deg) translateY(-160px); }
+
+.intro-clock-dots .clock-dot:nth-child(10) { transform: rotate(135deg) translateY(-160px); }
+
+.intro-clock-dots .clock-dot:nth-child(11) { transform: rotate(150deg) translateY(-160px); }
+
+.intro-clock-dots .clock-dot:nth-child(12) { transform: rotate(165deg) translateY(-160px); }
+
+.intro-clock-dots .clock-dot:nth-child(13) { transform: rotate(180deg) translateY(-160px); }
+
+.intro-clock-dots .clock-dot:nth-child(14) { transform: rotate(195deg) translateY(-160px); }
+
+.intro-clock-dots .clock-dot:nth-child(15) { transform: rotate(210deg) translateY(-160px); }
+
+.intro-clock-dots .clock-dot:nth-child(16) { transform: rotate(225deg) translateY(-160px); }
+
+.intro-clock-dots .clock-dot:nth-child(17) { transform: rotate(240deg) translateY(-160px); }
+
+.intro-clock-dots .clock-dot:nth-child(18) { transform: rotate(255deg) translateY(-160px); }
+
+.intro-clock-dots .clock-dot:nth-child(19) { transform: rotate(270deg) translateY(-160px); }
+
+.intro-clock-dots .clock-dot:nth-child(20) { transform: rotate(285deg) translateY(-160px); }
+
+.intro-clock-dots .clock-dot:nth-child(21) { transform: rotate(300deg) translateY(-160px); }
+
+.intro-clock-dots .clock-dot:nth-child(22) { transform: rotate(315deg) translateY(-160px); }
+
+.intro-clock-dots .clock-dot:nth-child(23) { transform: rotate(330deg) translateY(-160px); }
+
+.intro-clock-dots .clock-dot:nth-child(24) { transform: rotate(345deg) translateY(-160px); }
+
+/* 시계 숫자 */
+.clock-number {
+    position: absolute;
+    font-family: var(--font-main);
+    font-weight: var(--font-book);
+    font-size: 14px;
+    color: #ffffff;
+    z-index: 4;
+}
+
+/* -------------------------------------
+   15-7. 시계 바늘
+------------------------------------- */
+
+.intro-clock-hands {
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+}
+
+.intro-hand {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform-origin: 50% 0%;
+    background-color: #ffffff;
+    border-radius: 999px;
+}
+
+/* 시침 */
+.hand-hour {
+    width: 6px;
+    height: 78px;
+    margin-left: -3px;
+    transform: rotate(42deg);
+    animation: introHourSpin 20s linear infinite;
+}
+
+/* 분침 */
+.hand-minute {
+    width: 6px;
+    height: 105px;
+    margin-left: -3px;
+    transform: rotate(-55deg);
+    animation: introMinuteSpin 10s linear infinite;
+}
+
+/* 초침 */
+.hand-second {
+    width: 2px;
+    height: 130px;
+    margin-left: -1px;
+    transform: rotate(205deg);
+    animation: introSecondSpin 4s linear infinite;
+}
+
+/* 중심 원 */
+.intro-clock-center {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 24px;
+    height: 24px;
+    margin-left: -12px;
+    margin-top: -12px;
+    border-radius: 50%;
+    background-color: var(--yellow);
+}
+
+/* 가운데 배지 */
+.intro-badge {
+    position: absolute;
+    top: 46%;
+    left: 61%;
+    transform: translate(-50%, -50%);
+    width: 62px;
+    height: 62px;
+    border-radius: 50%;
+    background-color: #f7f7f7;
+    border: 6px solid rgba(255, 255, 255, 0.45);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-family: var(--font-main);
+    font-weight: var(--font-demi);
+    font-size: 22px;
+    color: #222222;
+    z-index: 5;
+}
+
+/* =====================================
+   INTRO 섹션 수정본
+   - 박 제거
+   - 배경 사진 꽉 차게
+   - 위/아래 그라데이션 자연스럽게
+   - introduction 점 라인 끝까지 퍼지게
+===================================== */
+
+/* 박 배지 숨기기 */
+.intro-badge {
+    display: none;
+}
+
+/* 위 화면의 노란색이 자연스럽게 이어지는 부분 */
+.intro-top-blend {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 120px;
+    background: linear-gradient(
+        to bottom,
+        rgba(223, 255, 0, 1) 0%,
+        rgba(223, 255, 0, 0.45) 28%,
+        rgba(223, 255, 0, 0) 100%
+    );
+    z-index: 2;
+    pointer-events: none;
+}
+
+/* 아래쪽 검정 그라데이션 */
+.bottom-gradient {
+    bottom: 0;
+    height: 240px;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.95) 0%,
+        rgba(0, 0, 0, 0.6) 40%,
+        rgba(0, 0, 0, 0) 100%
+    );
+}
+
+.intro-title strong {
+    font-weight: var(--font-demi);
+}
+
+/* 24개 점 영역 */
+.intro-clock-dots {
+    position: absolute;
+    inset: 0;
+}
+
+/* 숫자 */
+.clock-number {
+    position: absolute;
+    font-family: var(--font-main);
+    font-weight: var(--font-book);
+    font-size: 14px;
+    color: #ffffff;
+    z-index: 4;
+}
+
+/* 시계 바늘 */
+.intro-clock-hands {
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+}
+
+.intro-hand {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform-origin: 50% 0%;
+    background-color: #ffffff;
+    border-radius: 999px;
+}
+
+/* 시침 */
+.hand-hour {
+    width: 6px;
+    height: 82px;
+    margin-left: -3px;
+    transform: rotate(42deg);
+    animation: introHourSpin 20s linear infinite;
+}
+
+/* 분침 */
+.hand-minute {
+    width: 6px;
+    height: 108px;
+    margin-left: -3px;
+    transform: rotate(-55deg);
+    animation: introMinuteSpin 10s linear infinite;
+}
+
+/* 초침 */
+.hand-second {
+    width: 2px;
+    height: 138px;
+    margin-left: -1px;
+    transform: rotate(195deg);
+    animation: introSecondSpin 4s linear infinite;
+}
+
+/* 중심 원 */
+.intro-clock-center {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 24px;
+    height: 24px;
+    margin-left: -12px;
+    margin-top: -12px;
+    border-radius: 50%;
+    background-color: var(--yellow);
+}
+
+/* 이전 화면의 노란색을 검정색으로 자연스럽게 연결 */
+
+.intro-top-blend {
+    top: 0;
+    height: 160px;
+
+    background: linear-gradient(
+        to bottom,
+        #dfff00 0%,
+        #000000 100%
+    );
+}
+
+/* 사진 위쪽을 검정색에서 자연스럽게 풀어주기 */
+
+.intro-section .top-gradient {
+    top: 280px;
+    height: 180px;
+
+    background: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 1) 0%,
+        rgba(0, 0, 0, 0) 100%
+    );
+}
+
+/* 사진 아래쪽도 검정색으로 자연스럽게 연결 */
+
+.intro-section .bottom-gradient {
+    bottom: 0;
+    height: 240px;
+
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 1) 0%,
+        rgba(0, 0, 0, 0) 100%
+    );
+}
+
+/* =====================================
+   시계 숫자 위치 수정
+   원형과 숫자가 겹치지 않도록 안쪽으로 이동
+===================================== */
+
+/* 숫자 공통 스타일 */
+.intro-clock .clock-number {
+    font-size: 12px;
+    line-height: 1;
+}
+
+/* 12 : 아래쪽으로 이동 */
+.intro-clock .number-12 {
+    top: 23px;
+}
+
+/* 3 : 왼쪽으로 이동 */
+.intro-clock .number-3 {
+    right: 23px;
+}
+
+/* 6 : 위쪽으로 이동 */
+.intro-clock .number-6 {
+    bottom: 23px;
+}
+
+/* 9 : 오른쪽으로 이동 */
+.intro-clock .number-9 {
+    left: 23px;
+}
+
+/* 실제 라디오 버튼은 화면에서 숨기기 */
+/* 클릭 상태를 기억하는 기능은 유지 */
+
+.character-section > input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+/* =====================================
+   등장인물 이미지 공통 디자인
+===================================== */
+
+.character-card {
+
+    /* 각각의 이미지를 자유롭게 배치 */
+    position: absolute;
+
+    /* 이미지들의 가로 중심 위치 */
+    left: 51.8%;
+
+    transform: translateX(-50%);
+
+    /* 선택된 위치에 따라 크기와 높이 변경 */
+    top: var(--card-top);
+    width: var(--card-width);
+    height: var(--card-height);
+
+    /* 사진의 밝기와 레이어 순서 */
+    filter: brightness(var(--card-brightness));
+    z-index: var(--card-layer);
+
+    /* 이미지 모서리 둥글기 */
+    border-radius: 8px;
+    overflow: hidden;
+
+    cursor: pointer;
+
+    /* 사진이 부드럽게 이동하고 커지는 효과 */
+    transition:
+        top 0.65s ease,
+        width 0.65s ease,
+        height 0.65s ease,
+        filter 0.65s ease;
+}
+
+/* 이미지가 사각형 전체를 채우도록 설정 */
+
+.character-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+/* =====================================
+   사진 위치 01 : 가장 위쪽
+   가장 작고 어두운 사진
+===================================== */
+
+#char-tim:checked ~ .character-stage .charlotte-card,
+#char-james:checked ~ .character-stage .mary-card,
+#char-kitkat:checked ~ .character-stage .tim-card,
+#char-charlotte:checked ~ .character-stage .james-card,
+#char-mary:checked ~ .character-stage .kitkat-card {
+
+    --card-top: 8.4%;
+    --card-width: 20%;
+    --card-height: 17%;
+    --card-brightness: 0.3;
+    --card-layer: 1;
+}
+
+/* =====================================
+   사진 위치 02 : 가운데 위쪽
+===================================== */
+
+#char-tim:checked ~ .character-stage .mary-card,
+#char-james:checked ~ .character-stage .tim-card,
+#char-kitkat:checked ~ .character-stage .james-card,
+#char-charlotte:checked ~ .character-stage .kitkat-card,
+#char-mary:checked ~ .character-stage .charlotte-card {
+
+    --card-top: 17.8%;
+    --card-width: 25.5%;
+    --card-height: 21%;
+    --card-brightness: 0.65;
+    --card-layer: 2;
+}
+
+/* =====================================
+   사진 위치 03 : 정중앙
+   가장 크고 밝은 메인 사진
+===================================== */
+
+#char-tim:checked ~ .character-stage .tim-card,
+#char-james:checked ~ .character-stage .james-card,
+#char-kitkat:checked ~ .character-stage .kitkat-card,
+#char-charlotte:checked ~ .character-stage .charlotte-card,
+#char-mary:checked ~ .character-stage .mary-card {
+
+    --card-top: 31.8%;
+    --card-width: 33.6%;
+    --card-height: 28.5%;
+    --card-brightness: 1;
+    --card-layer: 5;
+}
+
+/* =====================================
+   사진 위치 04 : 가운데 아래쪽
+===================================== */
+
+#char-tim:checked ~ .character-stage .james-card,
+#char-james:checked ~ .character-stage .kitkat-card,
+#char-kitkat:checked ~ .character-stage .charlotte-card,
+#char-charlotte:checked ~ .character-stage .mary-card,
+#char-mary:checked ~ .character-stage .tim-card {
+
+    --card-top: 53.3%;
+    --card-width: 25.5%;
+    --card-height: 21%;
+    --card-brightness: 0.65;
+    --card-layer: 2;
+}
+
+/* =====================================
+   사진 위치 05 : 가장 아래쪽
+===================================== */
+
+#char-tim:checked ~ .character-stage .kitkat-card,
+#char-james:checked ~ .character-stage .charlotte-card,
+#char-kitkat:checked ~ .character-stage .mary-card,
+#char-charlotte:checked ~ .character-stage .tim-card,
+#char-mary:checked ~ .character-stage .james-card {
+
+    --card-top: 67.8%;
+    --card-width: 20%;
+    --card-height: 16%;
+    --card-brightness: 0.3;
+    --card-layer: 1;
+}
+
+/* =====================================
+   등장인물 이름 디자인
+===================================== */
+
+.character-title {
+    position: absolute;
+
+    /* 제목의 위치 */
+    top: 23%;
+    left: 18%;
+
+    /* 제목을 왼쪽으로 기울이기 */
+    transform: rotate(-18deg);
+    transform-origin: left center;
+
+    /* 이미지보다 앞으로 배치 */
+    z-index: 10;
+
+    /* 처음에는 모든 제목 숨기기 */
+    display: none;
+
+    text-align: center;
+
+    /* 뒤쪽 이미지 클릭을 방해하지 않도록 설정 */
+    pointer-events: none;
+}
+
+/* 등장인물 이름 */
+
+.character-title h2 {
+    font-family: var(--font-main);
+
+    /* 아방가르드 Book */
+    font-weight: var(--font-book);
+
+    /* 큰 형광 노란색 제목 */
+    font-size: 7.4vw;
+    color: var(--yellow);
+
+    line-height: 1;
+    letter-spacing: -0.025em;
+
+    white-space: nowrap;
+
+    margin-bottom: 16px;
+}
+
+/* 제목 중 굵은 글씨 */
+
+.character-title h2 strong {
+    font-weight: var(--font-demi);
+    letter-spacing: 0;
+}
+
+/* 배우 이름 */
+
+.character-title p {
+    font-family: var(--font-main);
+    font-weight: var(--font-book);
+
+    font-size: 1.75vw;
+    color: #ffffff;
+
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+}
+
+/* 배우 이름의 굵은 부분 */
+
+.character-title p strong {
+    font-weight: var(--font-demi);
+}
+
+/* 선택된 인물의 제목만 표시 */
+
+#char-charlotte:checked ~ .character-stage .charlotte-title,
+#char-mary:checked ~ .character-stage .mary-title,
+#char-tim:checked ~ .character-stage .tim-title,
+#char-james:checked ~ .character-stage .james-title,
+#char-kitkat:checked ~ .character-stage .kitkat-title {
+
+    display: block;
+
+    /* 이름이 자연스럽게 나타나는 효과 */
+    animation: characterTitleFade 0.65s ease;
+}
+
+/* =====================================
+   오른쪽 노란색 시계 버튼
+===================================== */
+
+.character-next {
+    position: absolute;
+
+    /* 가운데 이미지 오른쪽에 배치 */
+    top: 52.8%;
+    left: 68.6%;
+
+    width: 3.9%;
+    height: 6.8%;
+
+    background-color: var(--yellow);
+
+    border-radius: 5px;
+
+    z-index: 6;
+    cursor: pointer;
+
+    /* 선택된 인물에 해당하는 버튼만 표시 */
+    display: none;
+
+    transition: background-color 0.3s ease;
+}
+
+/* 현재 인물의 다음 버튼만 보이게 설정 */
+
+#char-charlotte:checked ~ .character-stage .next-charlotte,
+#char-mary:checked ~ .character-stage .next-mary,
+#char-tim:checked ~ .character-stage .next-tim,
+#char-james:checked ~ .character-stage .next-james,
+#char-kitkat:checked ~ .character-stage .next-kitkat {
+
+    display: block;
+}
+
+/* 작은 시계 중심 원 */
+
+.mini-clock-center {
+    position: absolute;
+
+    top: 70%;
+    left: 35%;
+
+    transform: translate(-50%, -50%);
+
+    width: 14%;
+    aspect-ratio: 1;
+
+    border-radius: 50%;
+    background-color: #000000;
+
+    z-index: 3;
+}
+
+/* 시계바늘 공통 디자인 */
+
+.character-next::before,
+.character-next::after {
+    content: "";
+
+    position: absolute;
+
+    left: 35%;
+    top: 70%;
+
+    width: 2px;
+
+    background-color: #000000;
+
+    /* 두 바늘 모두 같은 중심에서 시작 */
+    transform-origin: center top;
+}
+
+/* 긴 시계바늘 */
+
+.character-next::before {
+    height: 60%;
+    transform: translateX(-50%) rotate(205deg);
+}
+
+/* 짧은 시계바늘 */
+
+.character-next::after {
+    height: 45%;
+    transform: translateX(-50%) rotate(-78deg);
+}
+
+/* 마우스를 올리면 시계 버튼 색상 변경 */
+
+.character-next:hover {
+    background-color: #ffffff;
+}
+
+/* 마우스를 올리면 작은 시계바늘 회전 */
+
+.character-next:hover::before {
+    animation: characterClockSpin 1.5s linear infinite;
+}
+
+/* 키보드로 인물을 선택할 때도 표시 */
+
+.character-section > input:focus-visible
+~ .character-stage .character-card {
+    outline: 1px solid var(--yellow);
+}
+
+.relationship-dots-line {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.relationship-dots-line span {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background-color: var(--yellow);
+    flex-shrink: 0;
+}
+
+.relationship-title {
+    font-family: var(--font-main);
+    font-weight: var(--font-book);
+    font-size: 64px;
+    line-height: 1;
+    letter-spacing: -0.04em;
+    color: #ffffff;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.relationship-title strong {
+    font-weight: var(--font-demi);
+}
+
+/* -------------------------------------
+   16-3. 노란 배경 사각형
+------------------------------------- */
+
+/* =====================================
+   RELATIONSHIPS 수정본
+   - 노란 사각형 형태/위치 수정
+   - 시계 중심축 수정
+===================================== */
+
+/* -------------------------------------
+   노란 배경 그래픽 수정
+------------------------------------- */
+.relationship-highlight {
+    position: absolute;
+    left: 23.5%;
+    top: 300px;
+    width: 60%;
+    height: 230px;
+
+    background-color: var(--yellow);
+
+    /* 기존처럼 그냥 회전 사각형이 아니라
+       약간 찌그러진 그래픽 형태로 보이게 */
+    clip-path: polygon(
+        0 20%,
+        58% 0%,
+        100% 22%,
+        92% 100%,
+        18% 86%
+    );
+
+    border-radius: 10px;
+    transform: rotate(10deg);
+    z-index: 1;
+}
+
+/* -------------------------------------
+   시계 전체 위치
+------------------------------------- */
+.relationship-clock {
+    position: absolute;
+    left: 28.2%;
+    top: 145px;
+    width: 170px;
+    height: 170px;
+    z-index: 6;
+}
+
+/* 중심 원 */
+.relationship-clock-center {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+
+    width: 28px;
+    height: 28px;
+
+    transform: translate(-50%, -50%);
+    margin: 0;
+
+    border-radius: 50%;
+    background-color: var(--yellow);
+}
+
+/* 모든 바늘 공통 */
+.relationship-clock-hand {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+
+    transform-origin: 50% 0%;
+    border-radius: 999px;
+    background-color: #ffffff;
+    margin: 0;
+}
+
+/* 왼쪽 위 바늘 */
+.relationship-clock .hand-a {
+    width: 6px;
+    height: 92px;
+
+    transform: translateX(-50%) rotate(-47deg);
+    animation: relHandA 12s linear infinite;
+}
+
+/* 오른쪽 위 바늘 */
+.relationship-clock .hand-b {
+    width: 6px;
+    height: 82px;
+
+    transform: translateX(-50%) rotate(23deg);
+    animation: relHandB 8s linear infinite;
+}
+
+/* 아래로 내려가는 얇은 바늘 */
+.relationship-clock .hand-c {
+    width: 2px;
+    height: 110px;
+
+    transform: translateX(-50%) rotate(198deg);
+    animation: relHandC 4s linear infinite;
+}
+
+/* -------------------------------------
+   16-5. 관계 제목
+------------------------------------- */
+
+.relationship-label {
+    position: absolute;
+    left: 38%;
+    top: 164px;
+    z-index: 6;
+
+    font-family: var(--font-main);
+    font-weight: var(--font-demi);
+    font-size: 28px;
+    color: #ffffff;
+    letter-spacing: -0.03em;
+}
+
+/* -------------------------------------
+   16-6. 점선 연결선
+------------------------------------- */
+
+.relationship-path {
+    position: absolute;
+    z-index: 3;
+    pointer-events: none;
+}
+
+.path-top-horizontal {
+    left: 36%;
+    top: 223px;
+    width: 20%;
+    border-top: 4px dashed #ffffff;
+}
+
+.path-top-curve {
+    left: 55.7%;
+    top: 223px;
+    width: 68px;
+    height: 76px;
+    border-top: 4px dashed #ffffff;
+    border-right: 4px dashed #ffffff;
+    border-top-right-radius: 32px;
+}
+
+.path-top-right-vertical {
+    left: 61.15%;
+    top: 295px;
+    height: 150px;
+    border-right: 4px dashed #ffffff;
+}
+
+.path-bottom-left-horizontal {
+    left: 14%;
+    top: 610px;
+    width: 21%;
+    border-top: 4px dashed #ffffff;
+}
+
+.path-bottom-left-curve {
+    left: 35%;
+    top: 475px;
+    width: 54px;
+    height: 139px;
+    border-right: 4px dashed #ffffff;
+    border-bottom: 4px dashed #ffffff;
+    border-bottom-right-radius: 36px;
+}
+
+.path-bottom-left-vertical {
+    left: 35%;
+    top: 330px;
+    height: 150px;
+    border-right: 4px dashed #ffffff;
+}
+
+/* -------------------------------------
+   16-7. 연결 점
+------------------------------------- */
+
+.relationship-node {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    z-index: 6;
+}
+
+.relationship-node.yellow {
+    background-color: var(--yellow);
+}
+
+.relationship-node.white {
+    background-color: #f2f2f2;
+}
+
+.node-top-left {
+    left: 34.3%;
+    top: 206px;
+}
+
+.node-top-right {
+    left: 59.75%;
+    top: 430px;
+}
+
+.node-bottom-left {
+    left: 12.7%;
+    top: 593px;
+}
+
+/* -------------------------------------
+   16-8. 사진
+------------------------------------- */
+
+.relationship-photo {
+    position: absolute;
+    border-radius: 18px;
+    overflow: hidden;
+    z-index: 2;
+    box-shadow: 0 0 0 rgba(0,0,0,0);
+}
+
+.relationship-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* 위쪽 사진 */
+.photo-top {
+    left: 14%;
+    top: 300px;
+    width: 41%;
+    height: 215px;
+    z-index: 4;
+}
+
+/* 아래쪽 사진 */
+.photo-bottom {
+    left: 38%;
+    top: 555px;
+    width: 46%;
+    height: 300px;
+    z-index: 4;
+}
+
+/* -------------------------------------
+   16-9. 텍스트
+------------------------------------- */
+
+.relationship-text {
+    position: absolute;
+    color: #ffffff;
+    font-family: var(--font-main);
+    font-weight: var(--font-book);
+    font-size: 16px;
+    line-height: 1.65;
+    letter-spacing: -0.02em;
+    z-index: 5;
+}
+
+.text-right {
+    left: 62.3%;
+    top: 310px;
+    width: 300px;
+}
+
+.text-left-bottom {
+    left: 14%;
+    top: 650px;
+    width: 335px;
+}
+
+/* =====================================
+   RELATIONSHIPS 시계 중심점 통일
+===================================== */
+
+/* 중복된 노란색 연결 원 숨기기 */
+.relationship-section .node-top-left {
+    display: none;
+}
+
+/* 노란색 중심 원 */
+.relationship-clock-center {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 28px;
+    height: 28px;
+
+    margin: 0;
+    transform: translate(-50%, -50%);
+
+    border-radius: 50%;
+    background-color: var(--yellow);
+
+    /* 시계바늘보다 앞에 배치 */
+    z-index: 10;
+}
+
+/* 모든 시계바늘의 시작점을 통일 */
+.relationship-clock-hand {
+    top: 0;
+    left: 0;
+    margin: 0;
+
+    transform-origin: 50% 0%;
+}
+
+/* 점선도 동일한 중심점에서 시작 */
+.path-top-horizontal {
+    left: 36%;
+    top: 223px;
+}
+
+/* =====================================
+   RELATIONSHIPS 오른쪽 점선 연결 수정
+===================================== */
+
+/* 가로선, 곡선, 세로선을 하나로 통합 */
+.relationship-section .path-top-horizontal {
+    position: absolute;
+
+    /* 노란색 시계 중심에서 시작 */
+    left: 36%;
+    top: 223px;
+
+    /* 오른쪽 흰색 원까지 연결 */
+    width: calc(23.75% + 14px);
+    height: 219px;
+
+    /* 가로선과 세로선을 하나로 연결 */
+    border: none;
+    border-top: 4px dashed #ffffff;
+    border-right: 4px dashed #ffffff;
+
+    /* 오른쪽 위 모서리를 부드러운 곡선으로 */
+    border-top-right-radius: 65px;
+
+    box-sizing: border-box;
+}
+
+/* 기존에 따로 만들었던 곡선과 세로선 숨기기 */
+.relationship-section .path-top-curve,
+.relationship-section .path-top-right-vertical {
+    display: none;
+}
+
+/* 점선 끝에 흰색 원의 중심 맞추기 */
+.relationship-section .node-top-right {
+    left: calc(59.75% + 12px);
+    top: 442px;
+
+    transform: translate(-50%, -50%);
+}
+
+/* =====================================
+   RELATIONSHIPS 왼쪽 하단 점선 수정
+===================================== */
+
+/* 세로선과 가로선을 하나의 곡선으로 연결 */
+.relationship-section .path-bottom-left-horizontal {
+    position: absolute;
+
+    /* 점선 위치 */
+    left: 14%;
+    top: 500px;
+
+    /* 점선 가로 및 세로 길이 */
+    width: 21%;
+    height: 112px;
+
+    /* 기존 테두리 초기화 */
+    border: none;
+
+    /* 오른쪽 세로선과 아래쪽 가로선 */
+    border-right: 4px dashed #ffffff;
+    border-bottom: 4px dashed #ffffff;
+
+    /* 오른쪽 아래 모서리를 부드럽게 연결 */
+    border-bottom-right-radius: 55px;
+
+    z-index: 3;
+}
+
+/* 기존에 따로 만들어진 점선 제거 */
+.relationship-section .path-bottom-left-curve,
+.relationship-section .path-bottom-left-vertical {
+    display: none;
+}
+
+/* 점선 끝에 흰색 원의 중심 맞추기 */
+.relationship-section .node-bottom-left {
+    left: 14%;
+    top: 610px;
+
+    transform: translate(-50%, -50%);
+}
+
+/* =====================================
+   RELATIONSHIPS 뒤쪽 노란 그래픽 수정
+===================================== */
+
+.relationship-section .relationship-highlight {
+    position: absolute;
+
+    /* 그래픽의 좌우 위치 */
+    left: 21.5%;
+
+    /* 기존보다 아래로 이동 */
+    top: 365px;
+
+    /* 길쭉한 직사각형 비율 */
+    width: 62%;
+    height: 235px;
+
+    /* 형광 노란색 */
+    background-color: var(--yellow);
+
+    /* 기존 다각형 형태 제거 */
+    clip-path: none;
+
+    /* 모서리는 살짝만 둥글게 */
+    border-radius: 5px;
+
+    /* 사각형 전체 회전 */
+    transform: rotate(15deg);
+
+    /* 사진 뒤쪽에 배치 */
+    z-index: 1;
+
+    /* 시계 모양을 뚫어내는 마스크 */
+    --clock-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 260' preserveAspectRatio='none'%3E%3Cmask id='m'%3E%3Crect width='1000' height='260' fill='white'/%3E%3Ccircle cx='845' cy='180' r='17' fill='black'/%3E%3Cpath d='M845 180 L923 28 M845 180 L958 203' stroke='black' stroke-width='8'/%3E%3Cpath d='M845 180 L607 139' stroke='black' stroke-width='2'/%3E%3C/mask%3E%3Crect width='1000' height='260' fill='white' mask='url(%23m)'/%3E%3C/svg%3E");
+
+    -webkit-mask: var(--clock-mask) center / 100% 100% no-repeat;
+    mask: var(--clock-mask) center / 100% 100% no-repeat;
+}
+
+/* -------------------------------------
+   03. 뒤쪽 노란색 직사각형 그래픽
+------------------------------------- */
+
+.relationship-more .relationship-highlight {
+
+    left: 20%;
+    top: 34%;
+
+    width: 62%;
+    height: 23%;
+
+    background-color: var(--yellow);
+
+    /* 기존의 다각형 효과 제거 */
+    clip-path: none;
+
+    /* 직사각형 모서리를 살짝 둥글게 */
+    border-radius: 5px;
+
+    /* 기존 피그마 디자인처럼 기울이기 */
+    transform: rotate(15deg);
+
+    z-index: 1;
+
+    /* 앞서 만든 시계 타공 마스크 재사용 */
+    -webkit-mask: var(--clock-mask) center / 100% 100% no-repeat;
+    mask: var(--clock-mask) center / 100% 100% no-repeat;
+}
+
+/* -------------------------------------
+   04. 위쪽 사진
+------------------------------------- */
+
+.relationship-more .photo-top {
+
+    position: absolute;
+
+    left: 14.4%;
+    top: 35%;
+
+    width: 41.8%;
+    height: 22.6%;
+
+    margin: 0;
+
+    border-radius: 1vw;
+
+    z-index: 4;
+}
+
+/* -------------------------------------
+   05. 아래쪽 사진
+------------------------------------- */
+
+.relationship-more .photo-bottom {
+
+    position: absolute;
+
+    left: 38.8%;
+    top: 61.2%;
+
+    width: 47.5%;
+    height: 31.3%;
+
+    margin: 0;
+
+    border-radius: 1vw;
+
+    z-index: 4;
+}
+
+/* 사진 비율을 유지하며 사각형에 맞게 채우기 */
+
+.relationship-more .relationship-photo img {
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+}
+
+/* -------------------------------------
+   06. 시계 전체 위치
+------------------------------------- */
+
+.relationship-more .relationship-clock {
+
+    position: absolute;
+
+    /* 모든 바늘과 점선이 만나는 기준점 */
+    left: 35.3%;
+    top: 28.3%;
+
+    width: 0;
+    height: 0;
+
+    transform: none;
+
+    overflow: visible;
+
+    z-index: 6;
+}
+
+/* 노란색 시계 중심 원 */
+
+.relationship-more .relationship-clock-center {
+
+    position: absolute;
+
+    left: 0;
+    top: 0;
+
+    width: 2.2vw;
+    height: 2.2vw;
+
+    margin: 0;
+
+    transform: translate(-50%, -50%);
+
+    border-radius: 50%;
+
+    background-color: var(--yellow);
+
+    z-index: 10;
+}
+
+/* -------------------------------------
+   07. 시계바늘 공통 설정
+------------------------------------- */
+
+.relationship-more .relationship-clock-hand {
+
+    position: absolute;
+
+    /* 세 바늘 모두 같은 위치에서 시작 */
+    top: 0;
+    left: 0;
+
+    margin: 0;
+
+    background-color: #ffffff;
+
+    /* 바늘의 시작점이 회전의 중심 */
+    transform-origin: center top;
+
+    border-radius: 0;
+}
+
+/* 분침 : 왼쪽 위 방향에서 시작 */
+
+.relationship-more .relationship-clock .hand-a {
+
+    width: 0.46vw;
+    height: 10.5vw;
+
+    margin: 0;
+
+    animation: relationshipMinute 12s linear infinite;
+}
+
+/* 시침 : 오른쪽 위 방향에서 시작 */
+
+.relationship-more .relationship-clock .hand-b {
+
+    width: 0.46vw;
+    height: 7.5vw;
+
+    margin: 0;
+
+    animation: relationshipHour 24s linear infinite;
+}
+
+/* 초침 : 얇고 길게 설정 */
+
+.relationship-more .relationship-clock .hand-c {
+
+    width: 1px;
+    height: 13vw;
+
+    margin: 0;
+
+    animation: relationshipSecond 5s linear infinite;
+}
+
+/* -------------------------------------
+   09. 관계 제목
+------------------------------------- */
+
+.relationship-more .relationship-label {
+
+    position: absolute;
+
+    left: 39%;
+    top: 21.5%;
+
+    margin: 0;
+
+    transform: none;
+
+    font-family: var(--font-main);
+    font-weight: var(--font-book);
+
+    font-size: 2.2vw;
+
+    letter-spacing: -0.025em;
+
+    color: #ffffff;
+
+    z-index: 7;
+
+    white-space: nowrap;
+}
+
+.relationship-more .relationship-label strong {
+
+    font-weight: var(--font-demi);
+}
+
+/* -------------------------------------
+   10. 오른쪽으로 이어지는 점선
+------------------------------------- */
+
+.relationship-more .path-top-horizontal {
+
+    position: absolute;
+
+    display: block;
+
+    /* 시계 중심 원과 동일한 시작점 */
+    left: 35.3%;
+    top: calc(28.3% - 1px);
+
+    width: calc(25.1% + 1px);
+    height: calc(16.4% + 1px);
+
+    border: none;
+
+    border-top: 2px dashed #ffffff;
+    border-right: 2px dashed #ffffff;
+
+    /* 오른쪽 위를 부드러운 곡선으로 */
+    border-radius: 0 4vw 0 0;
+
+    z-index: 3;
+}
+
+/* 오른쪽 점선 끝에 위치하는 흰색 원 */
+
+.relationship-more .node-top-right {
+
+    position: absolute;
+
+    display: block;
+
+    left: 60.4%;
+    top: 44.7%;
+
+    width: 2vw;
+    height: 2vw;
+
+    border-radius: 50%;
+
+    background-color: #ffffff;
+
+    transform: translate(-50%, -50%);
+
+    z-index: 6;
+}
+
+/* -------------------------------------
+   11. 왼쪽 아래로 이어지는 점선
+------------------------------------- */
+
+.relationship-more .path-bottom-left-horizontal {
+
+    position: absolute;
+
+    display: block;
+
+    left: 14.4%;
+    top: 57%;
+
+    width: 21.2%;
+    height: calc(10.3% + 1px);
+
+    border: none;
+
+    border-right: 2px dashed #ffffff;
+    border-bottom: 2px dashed #ffffff;
+
+    /* 오른쪽 아래를 부드러운 곡선으로 */
+    border-radius: 0 0 4vw 0;
+
+    z-index: 3;
+}
+
+/* 왼쪽 아래 점선 끝에 위치하는 흰색 원 */
+
+.relationship-more .node-bottom-left {
+
+    position: absolute;
+
+    display: block;
+
+    left: 14.4%;
+    top: 67.3%;
+
+    width: 2vw;
+    height: 2vw;
+
+    background-color: #ffffff;
+
+    border-radius: 50%;
+
+    transform: translate(-50%, -50%);
+
+    z-index: 6;
+}
+
+/* -------------------------------------
+   12. 본문 텍스트 공통 디자인
+------------------------------------- */
+
+.relationship-more .relationship-text {
+
+    position: absolute;
+
+    margin: 0;
+
+    font-family: var(--font-main);
+    font-weight: var(--font-book);
+
+    font-size: 1.25vw;
+
+    line-height: 1.6;
+
+    letter-spacing: -0.01em;
+
+    color: #ffffff;
+
+    text-align: left;
+
+    z-index: 5;
+}
+
+/* 오른쪽 설명 */
+
+.relationship-more .text-right {
+
+    left: 63%;
+    right: auto;
+
+    top: 36.2%;
+
+    width: 23%;
+}
+
+/* 왼쪽 아래 설명 */
+
+.relationship-more .text-left-bottom {
+
+    left: 14.4%;
+
+    top: 72.5%;
+
+    bottom: auto;
+
+    width: 23.5%;
+}
+
+/* =====================================
+   RELATIONSHIPS 노란색 사각형 위치 수정
+===================================== */
+
+/* Tim & Mary 노란색 사각형 아래로 이동 */
+.relationship-section .relationship-highlight {
+    top: 400px;
+}
+
+/* Tim & James, Tim & Kit Kat 노란색 사각형 아래로 이동 */
+.relationship-section.relationship-more .relationship-highlight {
+    top: 450px;
+}
+
+/* =====================================
+   RELATIONSHIPS 점선 스타일 통일
+   - 두번째 사진처럼 더 얇고 정리된 느낌
+===================================== */
+
+/* 위쪽 점선 */
+.relationship-section .path-top-horizontal,
+.relationship-more .path-top-horizontal {
+    border-top: 2px dashed #ffffff !important;
+    border-right: 2px dashed #ffffff !important;
+    border-left: none !important;
+    border-bottom: none !important;
+
+    /* 곡선도 조금 더 부드럽게 */
+    border-top-right-radius: 38px !important;
+
+    opacity: 0.95;
+}
+
+/* 아래쪽 점선 */
+.relationship-section .path-bottom-left-horizontal,
+.relationship-more .path-bottom-left-horizontal {
+    border-right: 2px dashed #ffffff !important;
+    border-bottom: 2px dashed #ffffff !important;
+    border-left: none !important;
+    border-top: none !important;
+
+    border-bottom-right-radius: 38px !important;
+
+    opacity: 0.95;
+}
+
+/* 흰색 끝 원도 두번째 사진처럼 조금 정리 */
+.relationship-section .node-top-right,
+.relationship-section .node-bottom-left,
+.relationship-more .node-top-right,
+.relationship-more .node-bottom-left {
+    width: 20px !important;
+    height: 20px !important;
+    background-color: #f4f4f4 !important;
+}
+
+/* 위쪽 노란색이 자연스럽게 풀리는 그라데이션 */
+.time-journey-top-blend {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+
+    /* 그라데이션이 풀리는 범위 */
+    height: 220px;
+
+    background: linear-gradient(
+        to bottom,
+        rgba(223, 255, 0, 0.55) 0%,
+        rgba(223, 255, 0, 0.30) 25%,
+        rgba(223, 255, 0, 0.08) 65%,
+        rgba(223, 255, 0, 0) 100%
+    );
+
+    pointer-events: none;
+    z-index: 1;
+}
+
+.time-journey-heading-dots {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.time-journey-heading-dots span {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background-color: var(--yellow);
+    flex-shrink: 0;
+}
+
+.time-journey-title {
+    font-family: var(--font-main);
+    font-weight: var(--font-book);
+    font-size: 64px;
+    line-height: 1;
+    letter-spacing: -0.04em;
+    color: #ffffff;
+    white-space: nowrap;
+    margin: 0;
+}
+
+.time-journey-title strong {
+    font-weight: var(--font-demi);
+}
+
+/* =====================================
+   24개 원형 도트
+===================================== */
+
+.time-orbit-dots {
+    position: absolute;
+    left: 50%;
+    top: 56%;
+    width: 720px;
+    height: 720px;
+    transform: translate(-50%, -50%);
+    animation: timeDotSpin 18s linear infinite;
+}
+
+.time-orbit-dots span {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 22px;
+    height: 22px;
+    margin-left: -11px;
+    margin-top: -11px;
+    border-radius: 50%;
+    background-color: var(--yellow);
+    transform: rotate(calc(var(--i) * 15deg)) translateY(-347px);
+}
+
+/* 숫자 */
+.time-orbit-number {
+    position: absolute;
+    left: 50%;
+    font-family: var(--font-main);
+    font-weight: var(--font-book);
+    font-size: 18px;
+    color: #ffffff;
+    transform: translateX(-50%);
+    z-index: 5;
+}
+
+/* 12 : 원 안쪽으로 이동 */
+.time-orbit-number.number-12 {
+    top: calc(56% - 300px);
+    bottom: auto;
+    transform: translate(-50%, -50%);
+}
+
+/* 6 : 원 안쪽으로 이동 */
+.time-orbit-number.number-6 {
+    top: calc(56% + 300px);
+    bottom: auto;
+    transform: translate(-50%, -50%);
+}
+
+/* =====================================
+   TIMELINE 원형 사진 캐러셀 수정
+===================================== */
+
+
+/* 사진 전체 영역 : 회전하지 않음 */
+
+.time-journey-section .time-photo-orbit {
+    position: absolute;
+
+    left: 50%;
+    top: 56%;
+
+    width: min(560px, 65vw);
+    height: min(560px, 65vw);
+
+    transform: translate(-50%, -50%) !important;
+
+    rotate: none !important;
+    animation: none !important;
+
+    z-index: 4;
+}
+
+/* 개별 사진의 위치 이동 */
+
+.time-photo-orbit .time-slot {
+    position: absolute;
+
+    width: 0;
+    height: 0;
+
+    /* 사진 배치에 사용했던 회전 완전히 제거 */
+    transform: none !important;
+    rotate: none !important;
+
+    animation: timelineSlide 18s ease-in-out infinite;
+
+    animation-delay: var(--delay, 0s);
+}
+
+/* 사진은 항상 수평 상태로 유지 */
+
+.time-photo-orbit .time-slot .time-card {
+    position: absolute;
+
+    left: 0;
+    top: 0;
+
+    width: min(370px, 30vw);
+    height: auto;
+
+    /* 사진 아래 불필요한 여백 제거 */
+    min-height: 0;
+    aspect-ratio: auto;
+    padding: 0;
+
+    border-radius: 12px;
+    overflow: hidden;
+
+    transform: translate(-50%, -50%) !important;
+
+    rotate: none !important;
+    animation: none !important;
+
+    background-color: transparent;
+}
+
+/* 실제 이미지 설정 */
+
+.time-photo-orbit .time-card img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    object-fit: cover;
+
+    transform: none !important;
+    rotate: none !important;
+    animation: none !important;
+}
+
+/* =====================================
+   사진별 시작 위치
+===================================== */
+
+.time-photo-orbit .slot-1 {
+    --delay: 0s;
+}
+
+.time-photo-orbit .slot-2 {
+    --delay: -15s;
+}
+
+.time-photo-orbit .slot-3 {
+    --delay: -3s;
+}
+
+.time-photo-orbit .slot-4 {
+    --delay: -12s;
+}
+
+.time-photo-orbit .slot-5 {
+    --delay: -6s;
+}
+
+.time-photo-orbit .slot-6 {
+    --delay: -9s;
+}
+
+.timeline-detail-left h3 {
+    margin: 0;
+    color: #ffffff;
+    font-family: var(--font-main);
+    font-weight: var(--font-book);
+    font-size: 22px;
+    line-height: 1.2;
+}
+
+.timeline-detail-right h4 {
+    margin: 0 0 10px 0;
+    color: #ffffff;
+    font-family: var(--font-main);
+    font-weight: var(--font-book);
+    font-size: 18px;
+    line-height: 1.35;
+}
+
+.timeline-detail-right p {
+    margin: 0;
+    color: #ffffff;
+    font-family: var(--font-main);
+    font-weight: var(--font-book);
+    font-size: 18px;
+    line-height: 1.55;
+    word-break: keep-all;
+}
+
+/* 메인 이미지 */
+.timeline-detail-visual > img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* 위쪽 검정 그라데이션 */
+.timeline-detail-top-fade {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 170px;
+    background: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 1) 0%,
+        rgba(0, 0, 0, 0.92) 22%,
+        rgba(0, 0, 0, 0.45) 65%,
+        rgba(0, 0, 0, 0) 100%
+    );
+    pointer-events: none;
+    z-index: 2;
+}
+
+/* 아래쪽 형광 노란 그라데이션 */
+.timeline-detail-bottom-glow {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 220px;
+    background: linear-gradient(
+        to top,
+        rgba(223, 255, 0, 0.95) 0%,
+        rgba(223, 255, 0, 0.78) 18%,
+        rgba(223, 255, 0, 0.38) 48%,
+        rgba(223, 255, 0, 0.12) 72%,
+        rgba(223, 255, 0, 0) 100%
+    );
+    filter: blur(8px);
+    pointer-events: none;
+    z-index: 2;
+}
+
+/* 노란 도트 공통 */
+.timeline-dot {
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--yellow);
+    z-index: 3;
+}
+
+/* 도트 위치 */
+.dot-1  { left: 7%;  top: 16%; }
+
+.dot-2  { left: 9.5%; top: 31%; }
+
+.dot-3  { left: 18%; top: 44%; }
+
+.dot-4  { left: 27%; top: 57%; }
+
+.dot-5  { left: 37%; top: 64%; }
+
+.dot-6  { left: 49%; top: 66%; }
+
+.dot-7  { left: 60%; top: 64%; }
+
+.dot-8  { left: 70.5%; top: 57%; }
+
+.dot-9  { left: 80%; top: 44%; }
+
+.dot-10 { left: 90%; top: 31%; }
+
+.dot-11 { left: 92.5%; top: 16%; }
+
+.dot-12 { left: 76%; top: 57%; }
+
+/* 숫자 */
+.timeline-num {
+    position: absolute;
+    color: #ffffff;
+    font-family: var(--font-main);
+    font-weight: var(--font-book);
+    font-size: 20px;
+    line-height: 1;
+    z-index: 4;
+}
+
+.num-6 {
+    left: 50%;
+    bottom: 37%;
+    transform: translateX(-50%);
+}
+
+/* -------------------------------------
+   01. 상단 노란색 그라데이션
+------------------------------------- */
+
+.film-end-gradient {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 8.5vw;
+
+    background: linear-gradient(
+        to bottom,
+        #dfff00 0%,
+        rgba(223, 255, 0, 0.85) 15%,
+        rgba(223, 255, 0, 0.35) 55%,
+        rgba(223, 255, 0, 0) 100%
+    );
+
+    pointer-events: none;
+}
+
+/* -------------------------------------
+   02. 기울어진 유리 질감 카드
+------------------------------------- */
+
+.film-end-glass {
+    position: relative;
+
+    width: 62.5%;
+
+    /* 원본 디자인의 직사각형 비율 */
+    aspect-ratio: 3.83 / 1;
+
+    margin: 0 auto;
+
+    /* 반투명 회색 유리 */
+    background-color: rgba(255, 255, 255, 0.20);
+
+    /* 유리 질감 */
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    /* 유리 가장자리의 얇은 테두리 */
+    border: 1px solid rgba(255, 255, 255, 0.23);
+
+    border-radius: 12px;
+
+    /* 오른쪽 아래 방향으로 기울이기 */
+    transform: rotate(7deg);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+
+    isolation: isolate;
+}
+
+/* 유리 표면의 은은한 빛 반사 */
+
+.film-end-glass::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        125deg,
+        rgba(255, 255, 255, 0.04) 0%,
+        transparent 45%,
+        rgba(255, 255, 255, 0.02) 100%
+    );
+
+    border-radius: inherit;
+
+    pointer-events: none;
+
+    z-index: 5;
+}
+
+/* -------------------------------------
+   03. 어바웃타임 로고
+------------------------------------- */
+
+.film-end-logo {
+    position: relative;
+
+    font-family: var(--font-main);
+    font-weight: var(--font-book);
+
+    font-size: 7.4vw;
+
+    line-height: 1;
+
+    letter-spacing: -0.045em;
+
+    color: var(--white);
+
+    white-space: nowrap;
+
+    margin: 0;
+
+    z-index: 2;
+}
+
+/* Time 부분만 Demi 서체 적용 */
+
+.film-end-logo strong {
+    font-weight: var(--font-demi);
+
+    letter-spacing: 0.01em;
+}
+
+/* -------------------------------------
+   04. 검은색 시계
+------------------------------------- */
+
+.film-end-clock {
+    position: absolute;
+
+    /* 카드 중앙보다 조금 아래에 배치 */
+    left: 50%;
+    top: 78%;
+
+    width: 0;
+    height: 0;
+
+    z-index: 4;
+
+    pointer-events: none;
+}
+
+/* 시계 중심 원 */
+
+.film-end-clock-center {
+    position: absolute;
+
+    left: 0;
+    top: 0;
+
+    width: 2.5vw;
+    height: 2.5vw;
+
+    transform: translate(-50%, -50%);
+
+    background-color: #000000;
+
+    border-radius: 50%;
+
+    z-index: 10;
+}
+
+/* -------------------------------------
+   05. 시계바늘 공통 설정
+------------------------------------- */
+
+.film-end-hand {
+    position: absolute;
+
+    left: 0;
+    bottom: 0;
+
+    background-color: #000000;
+
+    /* 모든 바늘이 하나의 중심에서 회전 */
+    transform-origin: 50% 100%;
+}
+
+/* 시침 */
+
+.film-end-hand.end-hour {
+    width: 0.55vw;
+    height: 8.2vw;
+    animation: none;
+    transform: translateX(-50%) rotate(100deg);
+}
+
+/* 분침 */
+
+.film-end-hand.end-minute {
+    width: 0.55vw;
+    height: 11.5vw;
+    animation: none;
+    transform: translateX(-50%) rotate(28deg);
+}
+
+/* 초침 */
+
+.film-end-hand.end-second {
+    width: 1.5px;
+    height: 16vw;
+    animation: none;
+    transform: translateX(-50%) rotate(-80deg);
+}
+
+/* 왼쪽 항목 제목 : Demi */
+
+.film-end-info dt {
+    font-weight: var(--font-demi);
+}
+
+/* 오른쪽 설명 : Book */
+
+.film-end-info dd {
+    font-weight: var(--font-book);
+
+    margin: 0;
+}
+
+/* 이미지 하단 노란색 그라데이션 */
+.timeline-detail-last .timeline-detail-bottom-glow {
+    height: 280px;
+
+    background: linear-gradient(
+        to bottom,
+        rgba(223, 255, 0, 0) 0%,
+        rgba(223, 255, 0, 0.4) 45%,
+        #dfff00 100%
+    );
+
+    filter: none;
+}
+
+.film-end-gradient {
+    height: 8.5vw;
+
+    background: linear-gradient(
+        to bottom,
+        #dfff00 0%,
+        #000000 100%
+    );
+}
+

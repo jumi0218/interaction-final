@@ -1,0 +1,1197 @@
+/* =====================================
+   responsive.css
+   화면 크기별 반응형 및 움직임 최소화 설정
+   기존 CSS에서 반응형 뒤에 추가한 일부 수정 규칙은
+   덮어쓰기 순서를 유지하기 위해 이 파일에 함께 배치했습니다.
+===================================== */
+/* =====================================
+   07. 간단한 반응형
+   화면이 좁아지면 세로 배치
+===================================== */
+
+@media (max-width: 1200px) {
+    .story-heading {
+        gap: 16px;
+        margin-bottom: 60px;
+    }
+
+    .story-title {
+        font-size: 44px;
+    }
+
+    .dot {
+        width: 14px;
+        height: 14px;
+    }
+
+    .story-layout {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .story-side {
+        width: 100%;
+        max-width: 700px;
+        align-items: center;
+    }
+
+    .left-side,
+    .right-side {
+        align-items: center;
+    }
+
+    .story-poster-wrap {
+        width: 320px;
+        height: 470px;
+    }
+}
+
+@media (max-width: 768px) {
+    .story-section {
+        padding: 50px 20px 70px;
+    }
+
+    .story-heading {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .story-title {
+        font-size: 34px;
+        text-align: center;
+        white-space: normal;
+    }
+
+    .dot-group {
+        gap: 8px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .dot {
+        width: 12px;
+        height: 12px;
+    }
+
+    .story-layout {
+        padding: 0;
+    }
+
+    .story-card-glass {
+        padding: 22px 24px;
+    }
+
+    .story-card-glass p {
+        font-size: 18px;
+    }
+
+    .story-poster-wrap {
+        width: 280px;
+        height: 410px;
+    }
+}
+
+/* =====================================
+   STORY 디자인 수정
+   피그마 원본과 동일한 겹침 구조 구현
+===================================== */
+
+/* PC 화면에서 적용 */
+@media (min-width: 901px) {
+
+    /* 전체 카드와 포스터를 배치할 기준 영역 */
+    .story-layout {
+        position: relative;
+        display: block;
+
+        width: 84%;
+        max-width: none;
+
+        /* 전체 레이아웃 비율 유지 */
+        aspect-ratio: 2.44 / 1;
+
+        margin: 0 auto;
+        padding: 0;
+    }
+
+    /* 기존 좌우 그룹의 가로·세로 정렬 해제 */
+    .story-side {
+        display: contents;
+    }
+
+    /* 사각형 위치를 각각 자유롭게 지정 */
+    .story-card {
+        position: absolute;
+        z-index: 1;
+    }
+
+
+    /* ---------------------------------
+       왼쪽 위 사각형
+    --------------------------------- */
+
+    .card-left.top-card {
+        top: 31%;
+        left: 1.4%;
+
+        width: 42%;
+        height: 26%;
+    }
+
+
+    /* ---------------------------------
+       왼쪽 아래 사각형
+    --------------------------------- */
+
+    .card-left.bottom-card {
+        top: 62%;
+        left: 4.8%;
+
+        width: 39%;
+        height: 18%;
+    }
+
+
+    /* ---------------------------------
+       오른쪽 위 사각형
+    --------------------------------- */
+
+    .card-right.top-card {
+        top: 17%;
+        left: 56%;
+
+        width: 43%;
+        height: 19%;
+    }
+
+
+    /* ---------------------------------
+       오른쪽 아래 사각형
+    --------------------------------- */
+
+    .card-right.bottom-card {
+        top: 42%;
+        left: 56%;
+
+        width: 41%;
+        height: 27%;
+    }
+
+
+    /* ---------------------------------
+       뒤쪽 노란색 사각형
+    --------------------------------- */
+
+    .story-card::before {
+        content: "";
+
+        position: absolute;
+        inset: 0;
+
+        /* 기존 형광 노란색에 불투명도 72% */
+        background-color: rgba(223, 255, 0, 0.72);
+
+        /* 사각형 모서리 둥글기 */
+        border-radius: 24px;
+
+        z-index: 0;
+    }
+
+
+    /* 왼쪽 위 노란색 사각형 회전 */
+    .card-left.top-card::before {
+        transform: translate(-12px, -8px)
+                   rotate(8deg);
+    }
+
+    /* 왼쪽 아래 노란색 사각형 회전 */
+    .card-left.bottom-card::before {
+        transform: translate(-18px, 24px)
+                   rotate(-5deg);
+    }
+
+    /* 오른쪽 위 노란색 사각형 회전 */
+    .card-right.top-card::before {
+        transform: translate(12px, 0px)
+                   rotate(-5deg);
+    }
+
+    /* 오른쪽 아래 노란색 사각형 회전 */
+    .card-right.bottom-card::before {
+        transform: translate(12px, 24px)
+                   rotate(5deg);
+    }
+
+
+    /* ---------------------------------
+       앞쪽 유리질감 사각형
+    --------------------------------- */
+
+    .story-card-glass {
+        position: relative;
+        z-index: 1;
+
+        width: 100%;
+        height: 100%;
+
+        /* #2c2c2c / 불투명도 71% */
+        background-color: rgba(44, 44, 44, 0.71);
+
+        /* 뒤쪽 노란 사각형이 비쳐 보이는 효과 */
+        backdrop-filter: blur(3px);
+        -webkit-backdrop-filter: blur(3px);
+
+        border-radius: 24px;
+
+        /* 유리의 얇은 외곽선 */
+        border: 1px solid rgba(255, 255, 255, 0.06);
+
+        /* 기존 그림자 제거 */
+        box-shadow: none;
+
+        /* 본문 세로 중앙 정렬 */
+        display: flex;
+        align-items: center;
+
+        padding: 0 2.3vw;
+    }
+
+
+    /* 왼쪽 글씨가 포스터에 가려지지 않도록 설정 */
+    .card-left .story-card-glass {
+        padding-right: 7vw;
+    }
+
+    /* 오른쪽 글씨가 포스터에 가려지지 않도록 설정 */
+    .card-right .story-card-glass {
+        padding-left: 8.7vw;
+    }
+
+
+    /* ---------------------------------
+       사각형 내부 본문 글씨
+    --------------------------------- */
+
+    .story-card-glass p {
+        font-family: var(--font-main);
+        font-weight: var(--font-book);
+
+        /* 화면 크기에 비례하는 글씨 크기 */
+        font-size: 1.23vw;
+
+        /* 행간 */
+        line-height: 1.55;
+
+        /* 기존보다 자연스러운 자간 */
+        letter-spacing: -0.01em;
+    }
+
+
+    /* ---------------------------------
+       가운데 포스터
+    --------------------------------- */
+
+    .story-poster-wrap {
+        position: absolute;
+
+        /* 화면 정중앙에 배치 */
+        top: 0;
+        left: 50%;
+        transform: translateX(-50%);
+
+        width: 28%;
+        height: 100%;
+
+        /* 모든 사각형보다 앞쪽에 배치 */
+        z-index: 5;
+    }
+
+
+    /* 포스터 뒤쪽 노란색 배경 */
+    .poster-yellow-bg {
+        background-color: transparent;
+        border-radius: 14px;
+    }
+
+
+    /* 포스터 뒤 노란색 유리 프레임 */
+    .poster-glass-frame {
+        width: 100%;
+        height: 100%;
+
+        /* 포스터 테두리 두께 */
+        padding: 0.6vw;
+
+        /* 어두운 반투명 노란색 */
+        background-color: rgba(223, 255, 0, 0.20);
+
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+
+        border: 1px solid rgba(223, 255, 0, 0.2);
+        border-radius: 14px;
+
+        box-shadow: none;
+    }
+
+
+    /* 실제 포스터 이미지 */
+    .story-poster {
+        width: 100%;
+        height: 100%;
+
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
+}
+
+/* =====================================
+   14. 반응형
+===================================== */
+
+@media (max-width: 1100px) {
+    .stillcut-layout {
+        width: 88%;
+    }
+
+    .top-left,
+    .top-right {
+        height: 240px;
+    }
+
+    .middle-1,
+    .middle-2,
+    .middle-3 {
+        height: 110px;
+    }
+
+    .bottom-left,
+    .bottom-right {
+        height: 220px;
+    }
+
+    .clock-overlay {
+        width: 260px;
+        height: 260px;
+        top: 70px;
+    }
+
+    .clock-center {
+        top: 74px;
+        width: 22px;
+        height: 22px;
+    }
+
+    .clock-hand {
+        top: 85px;
+    }
+
+    .hour-hand {
+        height: 110px;
+    }
+
+    .minute-hand {
+        height: 105px;
+    }
+
+    .second-hand {
+        height: 145px;
+    }
+}
+
+@media (max-width: 768px) {
+    .stillcut-section {
+        padding: 70px 20px 90px;
+    }
+
+    .stillcut-layout {
+        width: 100%;
+    }
+
+    .stillcut-row {
+        grid-template-columns: 1fr !important;
+    }
+
+    .top-left,
+    .top-right,
+    .middle-1,
+    .middle-2,
+    .middle-3,
+    .bottom-left,
+    .bottom-right {
+        height: 220px;
+    }
+
+    .clock-overlay {
+        display: none;
+    }
+}
+
+/* =====================================
+   시계 위치 및 초침 두께 수정
+===================================== */
+
+/* 시계 전체 위치 */
+.clock-overlay {
+    top: 90px;
+    left: 52.3%;
+}
+
+/* 노란색 중심 원 위치 */
+.clock-center {
+    top: 0;
+}
+
+/* 모든 시계바늘의 회전 중심 */
+.clock-hand {
+    top: 0;
+    margin-left: 0;
+}
+
+/* 초침을 더 얇게 변경 */
+.second-hand {
+    width: 1.5px;
+}
+
+/* 시계바늘이 섹션 밖으로 나가도 보이도록 설정 */
+.stillcut-section {
+    overflow: visible;
+    z-index: 2;
+}
+
+/* 시계 영역 밖으로 나가는 바늘도 표시 */
+.clock-overlay {
+    overflow: visible;
+    z-index: 5;
+}
+
+/* -------------------------------------
+   15-8. 반응형
+------------------------------------- */
+
+@media (max-width: 900px) {
+    .intro-heading {
+        gap: 10px;
+        max-width: 92%;
+    }
+
+    .intro-dots-line {
+        gap: 7px;
+    }
+
+    .intro-dots-line span {
+        width: 10px;
+        height: 10px;
+    }
+
+    .intro-title {
+        font-size: 26px;
+    }
+
+    .intro-bg,
+    .intro-bg-gradient {
+        max-width: 92%;
+    }
+
+    .intro-content {
+        max-width: 92%;
+        min-height: 760px;
+    }
+
+    .intro-clock {
+        width: 280px;
+        height: 280px;
+        top: 150px;
+    }
+
+    .intro-clock-dots .clock-dot:nth-child(n) {
+        /* 아래 개별 지정값 유지용 */
+    }
+
+    .clock-dot {
+        width: 8px;
+        height: 8px;
+        margin-left: -4px;
+        margin-top: -4px;
+    }
+
+    .intro-clock-dots .clock-dot:nth-child(1)  { transform: rotate(0deg)   translateY(-136px); }
+    .intro-clock-dots .clock-dot:nth-child(2)  { transform: rotate(15deg)  translateY(-136px); }
+    .intro-clock-dots .clock-dot:nth-child(3)  { transform: rotate(30deg)  translateY(-136px); }
+    .intro-clock-dots .clock-dot:nth-child(4)  { transform: rotate(45deg)  translateY(-136px); }
+    .intro-clock-dots .clock-dot:nth-child(5)  { transform: rotate(60deg)  translateY(-136px); }
+    .intro-clock-dots .clock-dot:nth-child(6)  { transform: rotate(75deg)  translateY(-136px); }
+    .intro-clock-dots .clock-dot:nth-child(7)  { transform: rotate(90deg)  translateY(-136px); }
+    .intro-clock-dots .clock-dot:nth-child(8)  { transform: rotate(105deg) translateY(-136px); }
+    .intro-clock-dots .clock-dot:nth-child(9)  { transform: rotate(120deg) translateY(-136px); }
+    .intro-clock-dots .clock-dot:nth-child(10) { transform: rotate(135deg) translateY(-136px); }
+    .intro-clock-dots .clock-dot:nth-child(11) { transform: rotate(150deg) translateY(-136px); }
+    .intro-clock-dots .clock-dot:nth-child(12) { transform: rotate(165deg) translateY(-136px); }
+    .intro-clock-dots .clock-dot:nth-child(13) { transform: rotate(180deg) translateY(-136px); }
+    .intro-clock-dots .clock-dot:nth-child(14) { transform: rotate(195deg) translateY(-136px); }
+    .intro-clock-dots .clock-dot:nth-child(15) { transform: rotate(210deg) translateY(-136px); }
+    .intro-clock-dots .clock-dot:nth-child(16) { transform: rotate(225deg) translateY(-136px); }
+    .intro-clock-dots .clock-dot:nth-child(17) { transform: rotate(240deg) translateY(-136px); }
+    .intro-clock-dots .clock-dot:nth-child(18) { transform: rotate(255deg) translateY(-136px); }
+    .intro-clock-dots .clock-dot:nth-child(19) { transform: rotate(270deg) translateY(-136px); }
+    .intro-clock-dots .clock-dot:nth-child(20) { transform: rotate(285deg) translateY(-136px); }
+    .intro-clock-dots .clock-dot:nth-child(21) { transform: rotate(300deg) translateY(-136px); }
+    .intro-clock-dots .clock-dot:nth-child(22) { transform: rotate(315deg) translateY(-136px); }
+    .intro-clock-dots .clock-dot:nth-child(23) { transform: rotate(330deg) translateY(-136px); }
+    .intro-clock-dots .clock-dot:nth-child(24) { transform: rotate(345deg) translateY(-136px); }
+
+    .top-left-text {
+        top: 105px;
+        left: 25px;
+        width: 200px;
+        font-size: 14px;
+    }
+
+    .top-right-text {
+        top: 210px;
+        right: 20px;
+        width: 215px;
+        font-size: 14px;
+    }
+
+    .bottom-left-text {
+        bottom: 30px;
+        left: 70px;
+        width: 250px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 768px) {
+    .intro-section {
+        padding-bottom: 60px;
+    }
+
+    .intro-heading {
+        flex-direction: column;
+        margin-top: 80px;
+        gap: 14px;
+    }
+
+    .intro-dots-line {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .intro-bg {
+        top: 140px;
+        height: calc(100% - 180px);
+    }
+
+    .top-gradient {
+        top: 140px;
+    }
+
+    .intro-content {
+        min-height: 950px;
+    }
+
+    .intro-clock {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        margin: 110px auto 0;
+    }
+
+    .intro-text {
+        position: relative;
+    }
+
+    .top-left-text,
+    .top-right-text,
+    .bottom-left-text {
+        top: auto;
+        right: auto;
+        bottom: auto;
+        left: auto;
+        width: 86%;
+        margin: 22px auto 0;
+        text-align: center;
+    }
+}
+
+/* 섹션 자체를 더 안정적으로 크게 */
+.intro-section {
+    position: relative;
+    width: 100%;
+    min-height: 980px;
+    overflow: hidden;
+    background-color: #000000;
+    padding: 0;
+}
+
+/* 배경 사진을 화면에 꽉 차게 */
+.intro-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    transform: none;
+    left: 0;
+    top: 0;
+    object-fit: cover;
+    object-position: center;
+    z-index: 0;
+}
+
+/* 사진 위아래 그라데이션도 전체 폭으로 */
+.intro-bg-gradient {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    max-width: none;
+    transform: none;
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* 위쪽 검정 그라데이션 */
+.top-gradient {
+    top: 0;
+    height: 220px;
+    background: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.82) 0%,
+        rgba(0, 0, 0, 0.45) 42%,
+        rgba(0, 0, 0, 0) 100%
+    );
+}
+
+/* 상단 제목 전체 폭 사용 */
+.intro-heading {
+    position: relative;
+    z-index: 3;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 18px 28px 0;
+
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 18px;
+}
+
+/* 점 라인이 끝까지 차게 */
+.intro-dots-line {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: 0;
+}
+
+/* 점 스타일 */
+.intro-dots-line span {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background-color: var(--yellow);
+    flex-shrink: 0;
+}
+
+/* 제목 */
+.intro-title {
+    font-family: var(--font-main);
+    font-weight: var(--font-book);
+    font-size: 30px;
+    line-height: 1;
+    color: #ffffff;
+    white-space: nowrap;
+}
+
+/* 텍스트/시계 전체 콘텐츠 영역 */
+.intro-content {
+    position: relative;
+    z-index: 3;
+    width: 100%;
+    max-width: 1200px;
+    min-height: 820px;
+    margin: 0 auto;
+}
+
+/* 본문 텍스트 */
+.intro-text {
+    position: absolute;
+    color: #ffffff;
+    font-family: var(--font-main);
+    font-weight: var(--font-book);
+    font-size: 18px;
+    line-height: 1.55;
+    letter-spacing: -0.02em;
+}
+
+/* 왼쪽 상단 */
+.top-left-text {
+    top: 185px;
+    left: 75px;
+    width: 255px;
+}
+
+/* 오른쪽 설명 */
+.top-right-text {
+    top: 270px;
+    right: 85px;
+    width: 275px;
+}
+
+/* 왼쪽 하단 */
+.bottom-left-text {
+    bottom: 85px;
+    left: 125px;
+    width: 360px;
+}
+
+/* 시계 전체 */
+.intro-clock {
+    position: absolute;
+    top: 170px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 340px;
+    height: 340px;
+}
+
+/* 개별 점 */
+.clock-dot {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 10px;
+    height: 10px;
+    margin-left: -5px;
+    margin-top: -5px;
+    border-radius: 50%;
+    background-color: var(--yellow);
+}
+
+/* 점 24개 */
+.intro-clock-dots .clock-dot:nth-child(1)  { transform: rotate(0deg)   translateY(-165px); }
+
+.intro-clock-dots .clock-dot:nth-child(2)  { transform: rotate(15deg)  translateY(-165px); }
+
+.intro-clock-dots .clock-dot:nth-child(3)  { transform: rotate(30deg)  translateY(-165px); }
+
+.intro-clock-dots .clock-dot:nth-child(4)  { transform: rotate(45deg)  translateY(-165px); }
+
+.intro-clock-dots .clock-dot:nth-child(5)  { transform: rotate(60deg)  translateY(-165px); }
+
+.intro-clock-dots .clock-dot:nth-child(6)  { transform: rotate(75deg)  translateY(-165px); }
+
+.intro-clock-dots .clock-dot:nth-child(7)  { transform: rotate(90deg)  translateY(-165px); }
+
+.intro-clock-dots .clock-dot:nth-child(8)  { transform: rotate(105deg) translateY(-165px); }
+
+.intro-clock-dots .clock-dot:nth-child(9)  { transform: rotate(120deg) translateY(-165px); }
+
+.intro-clock-dots .clock-dot:nth-child(10) { transform: rotate(135deg) translateY(-165px); }
+
+.intro-clock-dots .clock-dot:nth-child(11) { transform: rotate(150deg) translateY(-165px); }
+
+.intro-clock-dots .clock-dot:nth-child(12) { transform: rotate(165deg) translateY(-165px); }
+
+.intro-clock-dots .clock-dot:nth-child(13) { transform: rotate(180deg) translateY(-165px); }
+
+.intro-clock-dots .clock-dot:nth-child(14) { transform: rotate(195deg) translateY(-165px); }
+
+.intro-clock-dots .clock-dot:nth-child(15) { transform: rotate(210deg) translateY(-165px); }
+
+.intro-clock-dots .clock-dot:nth-child(16) { transform: rotate(225deg) translateY(-165px); }
+
+.intro-clock-dots .clock-dot:nth-child(17) { transform: rotate(240deg) translateY(-165px); }
+
+.intro-clock-dots .clock-dot:nth-child(18) { transform: rotate(255deg) translateY(-165px); }
+
+.intro-clock-dots .clock-dot:nth-child(19) { transform: rotate(270deg) translateY(-165px); }
+
+.intro-clock-dots .clock-dot:nth-child(20) { transform: rotate(285deg) translateY(-165px); }
+
+.intro-clock-dots .clock-dot:nth-child(21) { transform: rotate(300deg) translateY(-165px); }
+
+.intro-clock-dots .clock-dot:nth-child(22) { transform: rotate(315deg) translateY(-165px); }
+
+.intro-clock-dots .clock-dot:nth-child(23) { transform: rotate(330deg) translateY(-165px); }
+
+.intro-clock-dots .clock-dot:nth-child(24) { transform: rotate(345deg) translateY(-165px); }
+
+/* 반응형 간단 보정 (이미지 사이즈 수정 )*/
+@media (max-width: 900px) {
+    .intro-title {
+        font-size: 26px;
+    }
+
+    .intro-dots-line span {
+        width: 10px;
+        height: 10px;
+    }
+
+    .intro-content {
+        min-height: 900px;
+    }
+
+    .intro-clock {
+        width: 290px;
+        height: 290px;
+        top: 200px;
+    }
+
+    .top-left-text {
+        top: 190px;
+        left: 35px;
+        width: 220px;
+        font-size: 15px;
+    }
+
+    .top-right-text {
+        top: 290px;
+        right: 35px;
+        width: 240px;
+        font-size: 15px;
+    }
+
+    .bottom-left-text {
+        bottom: 60px;
+        left: 70px;
+        width: 280px;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    .intro-heading {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding-top: 24px;
+    }
+
+    .intro-title {
+        text-align: center;
+    }
+
+    .intro-content {
+        min-height: 980px;
+    }
+
+    .intro-clock {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        margin: 120px auto 0;
+    }
+
+    .intro-text {
+        position: relative;
+        top: auto;
+        right: auto;
+        bottom: auto;
+        left: auto;
+        width: 86%;
+        margin: 24px auto 0;
+        text-align: center;
+    }
+}
+
+/* =====================================
+   INTRODUCTION 상단 여백 및 그라데이션 수정
+===================================== */
+
+.intro-section {
+
+    /* 제목 위에 충분한 여백 만들기 */
+    padding-top: 240px;
+
+    /* 기본 배경은 검정색 */
+    background-color: #000000;
+}
+
+/* introduction 제목 위치 */
+
+.intro-heading {
+    margin-top: 0;
+    padding-top: 0;
+    padding-bottom: 30px;
+}
+
+/* 배경 사진 시작 위치 */
+
+.intro-bg {
+    top: 280px;
+    bottom: 0;
+
+    width: 100%;
+    height: calc(100% - 280px);
+
+    object-fit: cover;
+}
+
+/* INTRODUCTION 제목 양옆 원형 수정 */
+
+.intro-heading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* 제목과 원형 그룹 사이 간격 */
+    gap: 28px;
+
+    width: 100%;
+    padding-left: 40px;
+    padding-right: 40px;
+
+    overflow: hidden;
+}
+
+/* 원형 그룹 */
+.intro-dots-line {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    /* STORY와 동일한 원형 사이 간격 */
+    gap: 12px;
+
+    width: auto;
+    flex-shrink: 0;
+}
+
+/* 개별 원형 크기 */
+.intro-dots-line span {
+    width: 18px;
+    height: 18px;
+
+    border-radius: 50%;
+    background-color: var(--yellow);
+
+    flex-shrink: 0;
+}
+
+/* 제목이 줄바꿈되지 않도록 설정 */
+.intro-title {
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+/* 화면 움직임 최소화 설정을 사용하는 경우 */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .character-card,
+    .character-title,
+    .character-next:hover::before {
+        animation: none;
+        transition: none;
+    }
+}
+
+/* -------------------------------------
+   16-10. 반응형
+------------------------------------- */
+
+@media (max-width: 1200px) {
+    .relationship-title {
+        font-size: 48px;
+    }
+
+    .relationship-dots-line span {
+        width: 14px;
+        height: 14px;
+    }
+
+    .relationship-content {
+        min-height: 820px;
+    }
+
+    .relationship-clock {
+        transform: scale(0.88);
+        transform-origin: top left;
+    }
+
+    .relationship-label {
+        font-size: 24px;
+    }
+
+    .relationship-text {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 900px) {
+    .relationship-heading {
+        gap: 16px;
+        padding: 0 18px;
+    }
+
+    .relationship-dots-line {
+        gap: 8px;
+    }
+
+    .relationship-dots-line span {
+        width: 12px;
+        height: 12px;
+    }
+
+    .relationship-title {
+        font-size: 36px;
+    }
+
+    .relationship-content {
+        min-height: 1200px;
+    }
+
+    .relationship-highlight {
+        left: 15%;
+        top: 300px;
+        width: 72%;
+        height: 180px;
+    }
+
+    .photo-top {
+        left: 10%;
+        width: 56%;
+        height: 190px;
+    }
+
+    .photo-bottom {
+        left: 28%;
+        width: 62%;
+        height: 260px;
+        top: 590px;
+    }
+
+    .text-right {
+        left: 60%;
+        width: 230px;
+        font-size: 14px;
+    }
+
+    .text-left-bottom {
+        left: 10%;
+        width: 260px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 768px) {
+    .relationship-heading {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .relationship-dots-line {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .relationship-content {
+        min-height: 1300px;
+    }
+
+    .relationship-clock {
+        left: 50%;
+        top: 120px;
+        transform: translateX(-50%) scale(0.8);
+        transform-origin: top center;
+    }
+
+    .relationship-label {
+        left: 50%;
+        top: 300px;
+        transform: translateX(-50%);
+        text-align: center;
+    }
+
+    .relationship-highlight {
+        left: 12%;
+        top: 370px;
+        width: 76%;
+        height: 200px;
+    }
+
+    .photo-top,
+    .photo-bottom {
+        position: relative;
+        left: auto;
+        top: auto;
+        width: 84%;
+        margin: 0 auto 24px;
+    }
+
+    .photo-top {
+        margin-top: 370px;
+        height: 200px;
+    }
+
+    .photo-bottom {
+        height: 260px;
+    }
+
+    .text-right,
+    .text-left-bottom {
+        position: relative;
+        left: auto;
+        top: auto;
+        width: 84%;
+        margin: 0 auto 28px;
+    }
+
+    .relationship-path,
+    .relationship-node {
+        display: none;
+    }
+}
+
+/* 시계 전체를 점선 시작 위치에 맞추기 */
+.relationship-clock {
+    position: absolute;
+    left: 36%;
+    top: 225px;
+
+    /* 하나의 좌표를 회전 중심으로 사용 */
+    width: 0;
+    height: 0;
+
+    transform: none;
+    overflow: visible;
+    z-index: 6;
+}
+
+/* 화면 움직임 최소화 설정 대응 */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .relationship-more .relationship-clock-hand {
+        animation-play-state: paused;
+    }
+}
+
+/* =====================================
+   RELATIONSHIPS 스크롤 인터랙션 최종
+===================================== */
+
+/* 스크롤 감지를 방해하는 overflow 제거 */
+
+.relationship-section,
+.relationship-more,
+.relationship-content {
+    overflow-x: clip;
+    overflow-y: visible;
+}
+
+/* 움직임 최소화 설정 */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .film-end-hand {
+        animation-play-state: paused;
+    }
+}
+

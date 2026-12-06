@@ -1,0 +1,555 @@
+/* =====================================
+   layout.css
+   헤더 및 섹션별 배치, 페이지 구조와 레이아웃
+===================================== */
+/* =====================================
+   03. 상단 헤더
+===================================== */
+
+.header {
+
+    /* 스크롤해도 화면 상단에 고정 */
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    /* 헤더 크기 */
+    width: 100%;
+    height: var(--header-height);
+
+    /* 헤더 내부 좌우 여백 */
+    padding: 0 var(--side-margin);
+
+    /* 로고와 메뉴를 가로로 배치 */
+    display: flex;
+
+    /* 로고는 왼쪽, 메뉴는 오른쪽으로 배치 */
+    justify-content: space-between;
+
+    /* 세로 방향 중앙 정렬 */
+    align-items: center;
+
+    /* 노란색 투명 그라데이션 */
+    /* 위쪽은 투명도 0%, 아래쪽은 불투명도 65% */
+    background: linear-gradient(
+        to bottom,
+        rgba(223, 255, 0, 0) 0%,
+        rgba(223, 255, 0, 0.65) 100%
+    );
+
+    /* 다른 콘텐츠보다 가장 앞에 보이게 설정 */
+    z-index: 100;
+}
+
+/* -------------------------------------
+   03-2. 헤더 오른쪽 메뉴
+------------------------------------- */
+
+.navigation {
+
+    /* 메뉴들을 가로로 배치 */
+    display: flex;
+
+    /* 세로 중앙 정렬 */
+    align-items: center;
+
+    /* 각각의 메뉴 사이 간격 */
+    gap: 27px;
+}
+
+/* =====================================
+   04. 메인 영화 소개 화면
+===================================== */
+
+.hero {
+
+    /* 내부 이미지와 텍스트의 위치 기준점 */
+    position: relative;
+
+    /* 브라우저 화면 전체 너비 */
+    width: 100%;
+
+    /* 브라우저 화면 전체 높이 */
+    height: 100vh;
+
+    /* 영역을 벗어나는 이미지 숨기기 */
+    overflow: hidden;
+
+    /* 기본 배경색 */
+    background-color: var(--black);
+}
+
+/* =====================================
+   05. 메인 화면 텍스트
+===================================== */
+
+.hero-content {
+
+    /* 메인 화면을 기준으로 위치 설정 */
+    position: absolute;
+
+    /* 왼쪽 여백 */
+    left: var(--side-margin);
+
+    /* 화면 하단에서 9%만큼 위에 배치 */
+    bottom: 9%;
+
+    /* 이미지와 그라데이션보다 앞에 배치 */
+    z-index: 2;
+}
+
+/* =====================================
+   06. STORY 섹션
+   첫 화면 아래에 이어지는 두 번째 화면
+===================================== */
+
+.story-section {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    background-color: var(--black);
+    padding: 60px 0 90px;
+    overflow: hidden;
+}
+
+/* -------------------------------------
+   06-1. STORY 제목 영역
+------------------------------------- */
+
+.story-heading {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+    margin-bottom: 80px;
+    padding: 0 40px;
+}
+
+/* -------------------------------------
+   06-2. STORY 본문 전체 레이아웃
+------------------------------------- */
+
+.story-layout {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+
+    position: relative;
+    padding: 0 40px;
+}
+
+/* 좌측/우측 카드 그룹 */
+.story-side {
+    width: 420px;
+    display: flex;
+    flex-direction: column;
+    gap: 58px;
+}
+
+/* -------------------------------------
+   06-4. 가운데 포스터 영역
+------------------------------------- */
+
+.story-poster-wrap {
+    position: relative;
+    width: 360px;
+    height: 520px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* =====================================
+   영화 평점 전체 영역
+===================================== */
+
+.rating-section {
+    width: 100%;
+    background-color: #000000;
+
+    /* 전체 영역 여백 */
+    padding: 65px 4.2% 80px;
+
+    /* 평점 3개를 가로로 배치 */
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+/* =====================================
+   11. STILL CUT / GALLERY 섹션
+===================================== */
+
+.stillcut-section {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+
+    /* 위는 검정, 아래는 노란색으로 내려가는 그라데이션 */
+    background: linear-gradient(
+        to bottom,
+        rgba(223, 255, 0, 0) 0%,
+        rgba(223, 255, 0, 1) 100%
+    );
+
+    padding: 90px 0 120px;
+    overflow: hidden;
+}
+
+/* 전체 레이아웃 폭 */
+.stillcut-layout {
+    position: relative;
+    width: 76%;
+    max-width: 1270px;
+    margin: 0 auto;
+    z-index: 2;
+}
+
+/* 각 줄 공통 */
+.stillcut-row {
+    display: grid;
+    gap: 14px;
+    margin-bottom: 14px;
+}
+
+/* 첫 번째 줄: 2칸 */
+.row-top {
+    grid-template-columns: 1fr 2.1fr;
+}
+
+/* 두 번째 줄: 3칸 */
+.row-middle {
+    grid-template-columns: 1.05fr 0.7fr 1.55fr;
+}
+
+/* 세 번째 줄: 2칸 */
+.row-bottom {
+    grid-template-columns: 2.1fr 1fr;
+    margin-bottom: 0;
+}
+
+/* 각 줄 높이 */
+.top-left,
+.top-right {
+    height: 310px;
+}
+
+.middle-1,
+.middle-2,
+.middle-3 {
+    height: 140px;
+}
+
+.bottom-left,
+.bottom-right {
+    height: 280px;
+}
+
+/* 평점 영역의 레이어 순서 설정 */
+.rating-section {
+    position: relative;
+    z-index: 1;
+}
+
+/* =====================================
+   15. INTRODUCTION 섹션
+===================================== */
+
+.intro-section {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+    background-color: #000000;
+    padding: 0 0 80px;
+}
+
+/* -------------------------------------
+   15-3. 상단 제목
+------------------------------------- */
+
+.intro-heading {
+    position: relative;
+    z-index: 3;
+    width: 100%;
+    max-width: 1000px;
+    margin: 72px auto 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+}
+
+/* -------------------------------------
+   15-4. 내용 전체 레이아웃
+------------------------------------- */
+
+.intro-content {
+    position: relative;
+    z-index: 3;
+    width: 100%;
+    max-width: 1000px;
+    min-height: 650px;
+    margin: 0 auto;
+}
+
+/* =====================================
+   CHARACTERS 등장인물 소개 영역
+===================================== */
+
+.character-section {
+    position: relative;
+    width: 100%;
+    background-color: #000000;
+    overflow: hidden;
+
+    font-family: var(--font-main);
+}
+
+/* 전체 이미지 배치 기준 영역 */
+
+.character-stage {
+    position: relative;
+    width: 100%;
+
+    /* 피그마 원본 화면 비율 유지 */
+    aspect-ratio: 1504 / 1010;
+
+    margin: 0 auto;
+}
+
+/* =====================================
+   16. RELATIONSHIPS 섹션
+===================================== */
+
+.relationship-section {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    background-color: #000000;
+    overflow: hidden;
+    padding: 44px 0 90px;
+}
+
+/* -------------------------------------
+   16-1. 상단 제목
+------------------------------------- */
+
+.relationship-heading {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+    padding: 0 28px;
+    margin-bottom: 52px;
+}
+
+/* -------------------------------------
+   16-2. 전체 내용 영역
+------------------------------------- */
+
+.relationship-content {
+    position: relative;
+    width: 100%;
+    max-width: 1500px;
+    min-height: 900px;
+    margin: 0 auto;
+}
+
+/* =====================================
+   RELATIONSHIPS 추가 영역
+   TIM & JAMES / TIM & KIT KAT
+===================================== */
+
+
+/* -------------------------------------
+   01. 두 관계 소개 화면의 공통 배경
+------------------------------------- */
+
+.relationship-more {
+
+    position: relative;
+    width: 100%;
+
+    padding: 0 0 9vw;
+
+    /* 두 화면 전체에 하나의 그라데이션 적용 */
+
+    background: linear-gradient(
+    to bottom,
+    #000000 0%,
+    rgba(223, 255, 0, 0.08) 12%,
+    rgba(223, 255, 0, 0.25) 35%,
+    rgba(223, 255, 0, 0.50) 65%,
+    rgba(223, 255, 0, 0.80) 92%,
+    rgba(223, 255, 0, 0.55) 100%
+    );
+
+    background-color: #000000;
+
+    overflow: hidden;
+}
+
+/* -------------------------------------
+   02. 각 관계 소개 화면의 크기
+------------------------------------- */
+
+.relationship-more .relationship-content {
+
+    position: relative;
+
+    width: 100%;
+    max-width: none;
+
+    /* 피그마 디자인의 화면 비율 유지 */
+    aspect-ratio: 800 / 536;
+
+    min-height: 0;
+
+    margin: 0 auto;
+
+    /* 개별 배경 없이 전체 그라데이션이 보이게 */
+    background: transparent;
+}
+
+/* =====================================
+   TIMELINE / Tim’s journey Through Time
+===================================== */
+
+.time-journey-section {
+    position: relative;
+    width: 100%;
+    background-color: #000000;
+    overflow: hidden;
+    padding: 0 0 120px;
+}
+
+/* 제목 영역 */
+.time-journey-heading {
+    position: relative;
+    z-index: 3;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
+    padding-top: 46px;
+    padding-left: 28px;
+    padding-right: 28px;
+}
+
+/* 메인 영역 */
+.time-journey-stage {
+    position: relative;
+    width: 100%;
+    max-width: 1440px;
+    height: 980px;
+    margin: 0 auto;
+    z-index: 2;
+}
+
+/* =====================================
+   TIMELINE DETAIL
+===================================== */
+
+.timeline-detail-section {
+    position: relative;
+    width: 100%;
+    background: #000000;
+    padding-top: 52px;
+    padding-bottom: 80px;
+    overflow: hidden;
+}
+
+/* 상단 텍스트 */
+.timeline-detail-header {
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 80px;
+    padding: 0 40px;
+    box-sizing: border-box;
+}
+
+.timeline-detail-right {
+    max-width: 640px;
+}
+
+/* 메인 비주얼 */
+.timeline-detail-visual {
+    position: relative;
+    width: 100%;
+    max-width: none;
+    height: 670px;
+    margin: 0;
+    overflow: hidden;
+    background: #000000;
+}
+
+/* =====================================
+   마지막 영화 정보 섹션
+===================================== */
+
+.film-end-section {
+    position: relative;
+    width: 100%;
+
+    background-color: var(--black);
+
+    padding-top: 15.8vw;
+    padding-bottom: 8vw;
+
+    overflow: hidden;
+}
+
+/* -------------------------------------
+   07. 하단 영화 기본 정보
+------------------------------------- */
+
+.film-end-info {
+
+    width: 71%;
+
+    /* 유리 카드와 텍스트 사이 간격 */
+    margin: 8.3vw auto 0;
+
+    display: grid;
+
+    /* 제목과 설명을 두 열로 배치 */
+    grid-template-columns: 25.5% 1fr;
+
+    column-gap: 0;
+
+    row-gap: 0.65vw;
+
+    font-family: var(--font-main);
+
+    font-size: 1.2vw;
+
+    line-height: 1.3;
+
+    color: var(--white);
+}
+
+/* 마지막 이미지 아래 검은색 여백 제거 */
+.timeline-detail-last {
+    padding-bottom: 0;
+    margin-bottom: 0;
+}
+
+/* 마지막 유리카드 섹션 연결 */
+.film-end-section {
+    margin-top: 0;
+}
+

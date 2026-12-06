@@ -1,0 +1,456 @@
+/* =====================================
+   utility.css
+   공통 도트·정렬·숫자 클래스, 애니메이션 keyframes 및 스크롤 연동
+===================================== */
+/* 제목 양옆 점 그룹 */
+.dot-group {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* 각각의 원형 점 */
+.dot {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background-color: var(--yellow);
+    flex-shrink: 0;
+}
+
+/* 왼쪽, 오른쪽 카드 위치 미세 조정 */
+.left-side {
+    align-items: flex-end;
+}
+
+.right-side {
+    align-items: flex-start;
+}
+
+/* =====================================
+   시계 애니메이션
+   모두 중심점 기준으로 회전
+===================================== */
+
+@keyframes hourSpin {
+    from {
+        transform: translateX(-50%) rotate(25deg);
+    }
+    to {
+        transform: translateX(-50%) rotate(385deg);
+    }
+}
+
+@keyframes minuteSpin {
+    from {
+        transform: translateX(-50%) rotate(-42deg);
+    }
+    to {
+        transform: translateX(-50%) rotate(318deg);
+    }
+}
+
+@keyframes secondSpin {
+    from {
+        transform: translateX(-50%) rotate(196deg);
+    }
+    to {
+        transform: translateX(-50%) rotate(556deg);
+    }
+}
+
+/* =====================================
+   13. 시계 회전 애니메이션
+===================================== */
+
+@keyframes hourSpin {
+    from {
+        transform: rotate(-27deg);
+    }
+    to {
+        transform: rotate(333deg);
+    }
+}
+
+@keyframes minuteSpin {
+    from {
+        transform: rotate(40deg);
+    }
+    to {
+        transform: rotate(400deg);
+    }
+}
+
+@keyframes secondSpin {
+    from {
+        transform: rotate(130deg);
+    }
+    to {
+        transform: rotate(490deg);
+    }
+}
+
+.number-12 {
+    top: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.number-3 {
+    top: 50%;
+    right: 3px;
+    transform: translateY(-50%);
+}
+
+.number-6 {
+    bottom: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.number-9 {
+    top: 50%;
+    left: 6px;
+    transform: translateY(-50%);
+}
+
+/* 시계 회전 애니메이션 */
+@keyframes introHourSpin {
+    from { transform: rotate(42deg); }
+    to   { transform: rotate(402deg); }
+}
+
+@keyframes introMinuteSpin {
+    from { transform: rotate(-55deg); }
+    to   { transform: rotate(305deg); }
+}
+
+@keyframes introSecondSpin {
+    from { transform: rotate(205deg); }
+    to   { transform: rotate(565deg); }
+}
+
+.number-12 {
+    top: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.number-3 {
+    top: 50%;
+    right: 6px;
+    transform: translateY(-50%);
+}
+
+.number-6 {
+    bottom: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.number-9 {
+    top: 50%;
+    left: 6px;
+    transform: translateY(-50%);
+}
+
+/* 제목 등장 애니메이션 */
+
+@keyframes characterTitleFade {
+
+    from {
+        opacity: 0;
+        transform: rotate(-18deg) translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: rotate(-18deg) translateY(0);
+    }
+}
+
+/* 작은 시계바늘 회전 애니메이션 */
+
+@keyframes characterClockSpin {
+
+    from {
+        transform: translateX(-50%) rotate(205deg);
+    }
+
+    to {
+        transform: translateX(-50%) rotate(565deg);
+    }
+}
+
+/* 바늘 회전 애니메이션 */
+/* translateX(-50%)를 같이 넣어야 중심축이 안 틀어짐 */
+@keyframes relHandA {
+    from {
+        transform: translateX(-50%) rotate(-47deg);
+    }
+    to {
+        transform: translateX(-50%) rotate(313deg);
+    }
+}
+
+@keyframes relHandB {
+    from {
+        transform: translateX(-50%) rotate(23deg);
+    }
+    to {
+        transform: translateX(-50%) rotate(383deg);
+    }
+}
+
+@keyframes relHandC {
+    from {
+        transform: translateX(-50%) rotate(198deg);
+    }
+    to {
+        transform: translateX(-50%) rotate(558deg);
+    }
+}
+
+/* -------------------------------------
+   08. 시계바늘 회전 애니메이션
+   JavaScript 없이 CSS로 회전
+------------------------------------- */
+
+@keyframes relationshipMinute {
+
+    from {
+        transform: translateX(-50%) rotate(132deg);
+    }
+
+    to {
+        transform: translateX(-50%) rotate(492deg);
+    }
+}
+
+@keyframes relationshipHour {
+
+    from {
+        transform: translateX(-50%) rotate(205deg);
+    }
+
+    to {
+        transform: translateX(-50%) rotate(565deg);
+    }
+}
+
+@keyframes relationshipSecond {
+
+    from {
+        transform: translateX(-50%) rotate(25deg);
+    }
+
+    to {
+        transform: translateX(-50%) rotate(385deg);
+    }
+}
+
+/* 위쪽 점선 그리기 */
+
+@keyframes scrollDrawTop {
+
+    0% {
+        clip-path: inset(0 100% 0 0);
+    }
+
+    55% {
+        clip-path: inset(0 0 calc(100% - 4px) 0);
+    }
+
+    100% {
+        clip-path: inset(0 0 0 0);
+    }
+}
+
+/* 아래쪽 점선 그리기 */
+
+@keyframes scrollDrawBottom {
+
+    0% {
+        clip-path: inset(0 0 100% 0);
+    }
+
+    55% {
+        clip-path: inset(0 0 0 calc(100% - 4px));
+    }
+
+    100% {
+        clip-path: inset(0 0 0 0);
+    }
+}
+
+/* 위쪽 점선 스크롤 연동 */
+
+@supports (animation-timeline: view()) {
+
+    .relationship-section .relationship-content
+    > .path-top-horizontal {
+
+        animation: scrollDrawTop 1ms linear both;
+
+        animation-timeline: view();
+
+        animation-range: entry 0% entry 100%;
+    }
+
+
+    /* 아래쪽 점선 스크롤 연동 */
+
+    .relationship-section .relationship-content
+    > .path-bottom-left-horizontal {
+
+        animation: scrollDrawBottom 1ms linear both;
+
+        animation-timeline: view();
+
+        animation-range: entry 0% entry 100%;
+    }
+
+}
+
+/* 점선이 그려지는 스크롤 시점 늦추기 */
+
+.relationship-section .relationship-content
+> .path-top-horizontal {
+
+    animation-range: cover 30% cover 60%;
+}
+
+.relationship-section .relationship-content
+> .path-bottom-left-horizontal {
+
+    animation-range: cover 30% cover 60%;
+}
+
+@keyframes timeDotSpin {
+    from {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+
+/* =====================================
+   사진 위치 및 밝기 변화
+   회전값 사용하지 않음
+===================================== */
+
+@keyframes timelineSlide {
+
+    /* 맨 위 : 가장 밝고 앞쪽 */
+
+    0%, 11%, 100% {
+        left: 50%;
+        top: 30%;
+
+        filter: brightness(1);
+        opacity: 1;
+
+        z-index: 6;
+    }
+
+
+    /* 오른쪽 위 */
+
+    16.6667%, 27.6667% {
+        left: 87%;
+        top: 42%;
+
+        filter: brightness(0.65);
+        opacity: 0.85;
+
+        z-index: 4;
+    }
+
+
+    /* 오른쪽 아래 */
+
+    33.3333%, 44.3333% {
+        left: 92%;
+        top: 58%;
+
+        filter: brightness(0.4);
+        opacity: 0.7;
+
+        z-index: 2;
+    }
+
+
+    /* 맨 아래 : 가장 어둡고 뒤쪽 */
+
+    50%, 61% {
+        left: 50%;
+        top: 72%;
+
+        filter: brightness(0.25);
+        opacity: 0.6;
+
+        z-index: 1;
+    }
+
+
+    /* 왼쪽 아래 */
+
+    66.6667%, 77.6667% {
+        left: 8%;
+        top: 58%;
+
+        filter: brightness(0.4);
+        opacity: 0.7;
+
+        z-index: 2;
+    }
+
+
+    /* 왼쪽 위 */
+
+    83.3333%, 94.3333% {
+        left: 13%;
+        top: 42%;
+
+        filter: brightness(0.65);
+        opacity: 0.85;
+
+        z-index: 4;
+    }
+}
+
+/* -------------------------------------
+   06. 시계 회전 애니메이션
+------------------------------------- */
+
+@keyframes filmEndHour {
+    from {
+        transform: translateX(-50%) rotate(100deg);
+    }
+
+    to {
+        transform: translateX(-50%) rotate(460deg);
+    }
+}
+
+@keyframes filmEndMinute {
+    from {
+        transform: translateX(-50%) rotate(28deg);
+    }
+
+    to {
+        transform: translateX(-50%) rotate(388deg);
+    }
+}
+
+@keyframes filmEndSecond {
+    from {
+        transform: translateX(-50%) rotate(-80deg);
+    }
+
+    to {
+        transform: translateX(-50%) rotate(280deg);
+    }
+}
+
